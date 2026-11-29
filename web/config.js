@@ -8,5 +8,7 @@ export const CONFIG = {
     'https://www.googleapis.com/auth/calendar.app.created',
     'https://www.googleapis.com/auth/calendar.freebusy',
     'https://www.googleapis.com/auth/calendar.calendarlist.readonly',
+    // Lettura degli eventi di tutti i calendari, per mostrarli nel calendario (decisione del 29 novembre 2026).
+    'https://www.googleapis.com/auth/calendar.events.readonly',
   ].join(' '),
 };

@@ -162,7 +162,7 @@ export function vistaDati(ridisegna) {
       h('h2', {}, 'Google Calendar'),
       googleCollegato()
         ? h('div', {},
-          h('p', {}, `Collegato. Alfred scrive solo sul calendario «${S.sinc.calendario_nome}»; degli altri legge soltanto gli orari occupati.`),
+          h('p', {}, `Collegato. Alfred scrive solo sul calendario «${S.sinc.calendario_nome}»; gli eventi degli altri calendari li legge soltanto per mostrarli, senza salvarli e senza modificarli.`),
           h('dl', { class: 'coppie' },
             h('dt', {}, 'Ultimo allineamento riuscito'), h('dd', {}, S.sinc.ultimo_riuscito ? dataOraTesto(S.sinc.ultimo_riuscito) : 'mai'),
             S.sinc.ultimo_errore ? [h('dt', {}, 'Ultimo errore'), h('dd', { class: 'errore-testo' }, `${S.sinc.ultimo_errore} (${dataOraTesto(S.sinc.ultimo_errore_il)})`)] : null),
@@ -175,7 +175,7 @@ export function vistaDati(ridisegna) {
             } }, 'Aggiorna da Google'),
             h('button', { onclick: collegaGoogle }, 'Ricollega Google')))
         : h('div', {},
-          h('p', {}, 'Non collegato. Collegando Google, Alfred chiede tre permessi: vedere l\'elenco dei calendari, vedere gli orari occupati, gestire solo i calendari creati da Alfred.'),
+          h('p', {}, 'Non collegato. Collegando Google, Alfred chiede quattro permessi: vedere l\'elenco dei calendari, vedere gli orari occupati, vedere gli eventi (solo lettura), gestire solo i calendari creati da Alfred.'),
           h('div', { class: 'azioni sinistra' }, h('button', { class: 'primario', onclick: collegaGoogle }, 'Collega Google Calendar')))),
 
     h('section', { class: 'riquadro' },

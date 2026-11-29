@@ -252,6 +252,52 @@ dialog::backdrop { background: #0008; }
 .evento.b-saltato { background: color-mix(in srgb, var(--colore) 30%, var(--superficie)); color: var(--testo); text-decoration: line-through; }
 .evento.b-saltato small { color: var(--testo-tenue); }
 .evento.b-svolto { opacity: .75; }
+/* calendario completo: viste, legenda, eventi di Google, giornata intera, mese */
+.scelta-vista { display: inline-flex; border: 1px solid var(--bordo); border-radius: 8px; overflow: hidden; }
+.scelta-vista button { border: 0; border-radius: 0; background: var(--superficie); }
+.scelta-vista button.attiva { background: var(--accento); color: var(--accento-testo); font-weight: 600; }
+.titolo-periodo { font-weight: 600; font-size: 1.05rem; margin: .2rem 0; text-transform: capitalize; }
+.legenda-calendari { display: flex; flex-wrap: wrap; gap: .3rem .9rem; margin: .1rem 0 .5rem; font-size: .85rem; }
+.voce-legenda { display: inline-flex; align-items: center; gap: .35rem; cursor: pointer; color: var(--testo); }
+.voce-legenda input { width: auto; min-height: 0; margin: 0; }
+.voce-legenda.spenta { color: var(--testo-tenue); text-decoration: line-through; }
+.testa-giorno { border: 0; border-radius: 0; background: transparent; padding: .4rem; font-size: .85rem; border-bottom: 1px solid var(--bordo); color: var(--testo-tenue); min-height: 0; }
+.testa-giorno.oggi { color: var(--accento); font-weight: 700; }
+.evento.google { background: color-mix(in srgb, var(--colore) 22%, var(--superficie)); color: var(--testo); border-left: 3px solid var(--colore); border-radius: 4px 6px 6px 4px; }
+.evento.google small { color: var(--testo-tenue); }
+.evento.google:hover { background: color-mix(in srgb, var(--colore) 34%, var(--superficie)); }
+.evento strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fascia-giornata { display: grid; border-bottom: 1px solid var(--bordo); }
+.fascia-giornata > span { font-size: .68rem; text-align: right; padding: .3rem .4rem 0 0; }
+.fascia-giornata > div { border-left: 1px solid var(--bordo); padding: 2px; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.evento.giornata { position: static; width: 100%; padding: 2px 6px; }
+.linea-adesso { position: absolute; left: 0; right: 0; height: 2px; background: var(--errore); z-index: 2; pointer-events: none; }
+.linea-adesso::before { content: ''; position: absolute; left: -4px; top: -4px; width: 10px; height: 10px; border-radius: 50%; background: var(--errore); }
+.mese { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border: 1px solid var(--bordo); border-radius: var(--raggio); background: var(--superficie); overflow: hidden; }
+.mese-testa { text-align: center; font-size: .8rem; color: var(--testo-tenue); padding: .35rem; border-bottom: 1px solid var(--bordo); }
+.casella { min-height: 104px; border-top: 1px solid var(--bordo); border-left: 1px solid var(--bordo); padding: .25rem; display: flex; flex-direction: column; gap: 2px; cursor: pointer; min-width: 0; }
+.casella:nth-child(7n + 1) { border-left: 0; }
+.casella:hover { background: var(--superficie-2); }
+.casella.fuori { opacity: .5; }
+.casella .numero { font-size: .8rem; font-weight: 600; align-self: flex-start; padding: 0 .3rem; border-radius: 99px; }
+.casella.oggi .numero { background: var(--accento); color: var(--accento-testo); }
+.voce-mese { font-size: .72rem; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; border-radius: 4px; padding: 1px 4px; background: color-mix(in srgb, var(--colore) 20%, transparent); border-left: 3px solid var(--colore); }
+.voce-mese.alfred { background: var(--colore); color: #fff; }
+.voce-mese.alfred small { color: #ffffffd9; }
+.casella .altri { font-size: .7rem; }
+.puntini { display: flex; flex-wrap: wrap; gap: 2px; }
+.puntini .pallino { width: 7px; height: 7px; }
+/* pallino del colore con tavolozza */
+.scelta-colore { position: relative; display: inline-flex; align-items: center; }
+.pallino-scelta { width: 1.05em; height: 1.05em; min-height: 0; padding: 0; border-radius: 50%; background: var(--colore); border: 2px solid var(--superficie); box-shadow: 0 0 0 1px var(--bordo); cursor: pointer; flex: none; }
+.pallino-scelta:hover { background: var(--colore); box-shadow: 0 0 0 2px var(--accento); }
+.tavolozza { display: none; position: absolute; top: calc(100% + 6px); left: 0; z-index: 20; background: var(--superficie); border: 1px solid var(--bordo); border-radius: 10px; padding: .5rem; box-shadow: 0 10px 30px #0004; grid-template-columns: repeat(6, 28px); gap: 6px; }
+.scelta-colore.aperta .tavolozza { display: grid; }
+.campione { width: 28px; height: 28px; min-height: 0; padding: 0; border-radius: 50%; background: var(--colore); border: 2px solid transparent; }
+.campione:hover { background: var(--colore); transform: scale(1.1); }
+.campione.scelto { border-color: var(--testo); box-shadow: inset 0 0 0 2px var(--superficie); }
+h1 .scelta-colore { font-size: .8em; margin-right: .1em; }
+
 .agenda { display: flex; flex-direction: column; gap: .8rem; }
 .agenda-giorno h3 { border-bottom: 1px solid var(--bordo); padding-bottom: .2rem; }
 .agenda-giorno.oggi h3 { color: var(--accento); }

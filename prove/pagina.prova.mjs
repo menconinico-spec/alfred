@@ -5,8 +5,10 @@ import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
 import {
   sessioneDiProva, eliminaUtenteDiProva, archivioCome, apriBrowser, apriPagina, clicca, pausa, testo, foto,
-  esito, tutteRiuscite, MAC, IPHONE, RISULTATI, URL_SB, segreti,
+  esito, tutteRiuscite, MAC, IPHONE, RISULTATI, URL_SB, segreti, funzioneFinta, archivioDiServizio,
 } from './attrezzi.mjs';
+import { giornoRoma, istanteDi, aggiungiGiorni } from '../web/js/fuso.js';
+import { COLORI } from '../web/js/stato.js';
 
 const browser = await apriBrowser();
 let sessione;
@@ -315,6 +317,118 @@ try {
     `panoramica: «${cerca(panoramica, /Entrate effettive [\d.,]+ €/)}», «${cerca(panoramica, /Uscite effettive [\d.,]+ €/)}», previsto a parte «${cerca(panoramica, /entrate [\d.,]+ €, uscite [\d.,]+ €/)}», «${cerca(panoramica, /Febbraio [^A-Z]*%/)}», «${cerca(panoramica, /Previsti con data passata \(\d+\)/)}», obiettivo «${cerca(panoramica, /ultimi 3 mesi conclusi: [\d.,]+ € \(\d+%\)/)}», ${cerca(panoramica, /\d+ avvisi/)}, «${cerca(panoramica, /Aprile nessuna riga/)}»; ` +
     `debito creato con la sola rata: pagina «${cerca(paginaDebiti, /Residuo totale [^R]*/).trim()}», archivio residuo=${debitoArchivio.residuo} tasso=${debitoArchivio.tasso} rata=${debitoArchivio.rata}; ricorrenti «${cerca(paginaRicorrenti, /Uscite ricorrenti: [\d.,]+ € al mese/)}»; conto «saldo non indicato»: ${/saldo non indicato/.test(paginaConti)}, archivio saldo=${contoArchivio.saldo}; ` +
     `percorso «${cerca(paginaPercorso, /\d su 6 fatte/)}», archivio tappe=${JSON.stringify(tappeArchivio)}; dopo la seconda lettura: ${righeDopo} movimenti (attesi 7), ${lettureDopo.length} letture, impegni fissi «${cerca(panoramicaDopo, /Totale [\d.,]+ €/)}»; su iPhone esce dallo schermo: ${sborda14.some(Boolean)}`);
+
+  // ---------- 15: calendario completo con una funzione «calendario» finta (nessun contatto con Google) ----------
+  {
+    const oggi = giornoRoma(new Date());
+    const alle = (ore) => istanteDi(oggi, ore).toISOString();
+    await archivioDiServizio('sincronizzazione', 'POST', { proprietario: sessione.user.id, calendario_id: 'finto', calendario_nome: 'Alfred prova', ultimo_riuscito: new Date().toISOString() });
+    const att = (await db('attivita?titolo=like.Scrivere*&select=id'))[0];
+    await db('blocchi', 'POST', { attivita_id: att.id, inizio: alle('22:00'), fine: alle('22:45'), stato: 'in_calendario', google_evento_id: 'finto15' });
+    const ageplus = (await db('progetti?nome=eq.Age%2B&select=id,colore_google'))[0];
+    const calendari = [
+      { cal: 'c0', nome: 'Personale (prova)', colore: '#9fc6e7', principale: true, non_letto: false },
+      { cal: 'c1', nome: 'Lavoro (prova)', colore: '#f691b2', principale: false, non_letto: false },
+    ];
+    const eventiFinti = [
+      { id: '0-a', cal: 'c0', titolo: 'Riunione (prova)', luogo: 'Perugia', link: 'https://calendar.google.com/', colore: null, inizio: alle('10:00'), fine: alle('11:00'), giornata: false },
+      { id: '1-b', cal: 'c1', titolo: 'Chiamata sovrapposta (prova)', luogo: null, link: null, colore: 11, inizio: alle('10:30'), fine: alle('11:30'), giornata: false },
+      { id: '0-c', cal: 'c0', titolo: 'Compleanno (prova)', luogo: null, link: null, colore: null, inizio: oggi, fine: aggiungiGiorni(oggi, 1), giornata: true },
+    ];
+    let permesso = true;
+    const risposte = {
+      eventi: () => (permesso ? { calendari, eventi: eventiFinti } : { errore: 'permesso nuovo richiesto', codice: 'google_permesso_eventi', _stato: 409 }),
+      occupato: { occupati: [{ inizio: alle('10:00'), fine: alle('11:30') }], calendari_letti: 2, calendari_non_letti: 0 },
+      sincronizza: { modifiche: [], eventi_letti: 0, eventi_non_di_alfred: 0 },
+      segnale: { attivo: false },
+      ricolora_progetto: { ricolorati: 0 },
+    };
+    const c15 = await apriPagina(browser, { sessione, percorso: '#/calendario', prima: (p) => funzioneFinta(p, risposte) });
+    const p15 = c15.pagina;
+    await p15.evaluate(() => localStorage.removeItem('alfred-vista-calendario'));
+    await p15.waitForFunction(() => document.body.innerText.includes('Riunione (prova)'), { timeout: 20000 });
+    await pausa(p15, 300);
+    await foto(p15, '15-calendario-settimana-mac');
+    const settimana = await p15.evaluate(() => {
+      const ev = (t) => [...document.querySelectorAll('.evento')].find((e) => e.textContent.includes(t));
+      const r = (t) => ev(t)?.getBoundingClientRect();
+      return {
+        riunione: !!ev('Riunione (prova)'), sovrapposta: !!ev('Chiamata sovrapposta'),
+        affiancate: r('Riunione (prova)') && r('Chiamata sovrapposta') && Math.abs(r('Riunione (prova)').left - r('Chiamata sovrapposta').left) > 10,
+        coloreSovrapposta: getComputedStyle(ev('Chiamata sovrapposta')).getPropertyValue('--colore').trim(),
+        giornata: !!document.querySelector('.fascia-giornata')?.innerText.includes('Compleanno (prova)'),
+        bloccoAlfred: ev('Scrivere la scaletta')?.classList.contains('alfred'),
+        coloreBlocco: getComputedStyle(ev('Scrivere la scaletta')).getPropertyValue('--colore').trim(),
+        legenda: document.querySelector('.legenda-calendari')?.innerText.replace(/\s+/g, ' '),
+      };
+    });
+    // Dettaglio di un evento di Google
+    await clicca(p15, '.evento.google', 'Riunione (prova)');
+    const dettaglio = await testo(p15, 'dialog[open]');
+    const link = await p15.$eval('dialog[open] a', (a) => a.href).catch(() => null);
+    await p15.keyboard.press('Escape'); await pausa(p15, 200);
+    // Calendario nascosto dalla legenda
+    await clicca(p15, '.voce-legenda', 'Lavoro (prova)'); await pausa(p15, 200);
+    const nascosta = await p15.evaluate(() => ![...document.querySelectorAll('.evento')].some((e) => e.textContent.includes('Chiamata sovrapposta')));
+    await clicca(p15, '.voce-legenda', 'Lavoro (prova)'); await pausa(p15, 200);
+    // Mese e giorno
+    await clicca(p15, '.scelta-vista button', 'Mese');
+    await p15.waitForSelector('.mese'); await pausa(p15, 300);
+    await foto(p15, '15-calendario-mese-mac');
+    const mese = await testo(p15, '.mese');
+    await clicca(p15, '.scelta-vista button', 'Giorno');
+    await p15.waitForSelector('.settimana.un-giorno'); await pausa(p15, 300);
+    await foto(p15, '15-calendario-giorno-mac');
+    const giorno = await testo(p15, '.settimana');
+    // Permesso non ancora concesso: si torna agli orari occupati e si spiega come ricollegare
+    permesso = false;
+    await p15.evaluate(() => localStorage.setItem('alfred-vista-calendario', 'settimana'));
+    await p15.reload({ waitUntil: 'networkidle0' });
+    await p15.waitForFunction(() => document.body.innerText.includes('permesso nuovo'), { timeout: 20000 }); await pausa(p15, 300);
+    await foto(p15, '15-calendario-senza-permesso');
+    const senzaPermesso = await p15.evaluate(() => ({
+      ricollega: [...document.querySelectorAll('main button')].some((b) => b.textContent.includes('Ricollega Google')),
+      occupati: document.querySelectorAll('.evento.occupato').length,
+      titoli: document.body.innerText.includes('Riunione (prova)'),
+      fasciaRossa: !!document.querySelector('.fascia.errore'),
+    }));
+    permesso = true;
+    // Colore del progetto: un clic sul pallino apre la tavolozza, un clic su un colore lo cambia
+    await p15.goto(p15.url().replace(/#.*/, `#/progetto/${ageplus.id}`)); await p15.waitForSelector('.bacheca');
+    const tendina = await p15.evaluate(() => !!document.querySelector('.testata select'));
+    await p15.click('h1 .pallino-scelta'); await pausa(p15, 150);
+    const tavolozzaAperta = await p15.evaluate(() => getComputedStyle(document.querySelector('h1 .tavolozza')).display !== 'none' && document.querySelectorAll('h1 .campione').length);
+    await foto(p15, '15-tavolozza-colori');
+    await p15.click('h1 .campione[title="Pomodoro"]'); await pausa(p15, 500);
+    const coloreDopo = (await db(`progetti?id=eq.${ageplus.id}&select=colore_google`))[0].colore_google;
+    const tavolozzaChiusa = await p15.evaluate(() => getComputedStyle(document.querySelector('h1 .tavolozza')).display === 'none');
+    await c15.contesto.close();
+    // iPhone: giorno e mese non escono dallo schermo
+    const t15 = await apriPagina(browser, { sessione, schermo: IPHONE, percorso: '#/calendario', prima: (p) => funzioneFinta(p, risposte) });
+    await t15.pagina.evaluate(() => localStorage.removeItem('alfred-vista-calendario'));
+    await t15.pagina.waitForFunction(() => document.body.innerText.includes('Riunione (prova)'), { timeout: 20000 }); await pausa(t15.pagina, 300);
+    await foto(t15.pagina, '15-calendario-giorno-iphone');
+    const sbordaT = [await t15.pagina.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1)];
+    await clicca(t15.pagina, '.scelta-vista button', 'Mese'); await pausa(t15.pagina, 300);
+    await foto(t15.pagina, '15-calendario-mese-iphone');
+    sbordaT.push(await t15.pagina.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1));
+    await clicca(t15.pagina, '.scelta-vista button', 'Settimana'); await pausa(t15.pagina, 300);
+    sbordaT.push(await t15.pagina.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1));
+    const errori15 = [...c15.errori, ...t15.errori];
+    await t15.contesto.close();
+    errori.push(...errori15);
+    esito('15', 'Calendario completo: eventi di tutti i calendari con titoli, blocchi nel colore del progetto, viste giorno/settimana/mese, colore dal pallino',
+      settimana.riunione && settimana.sovrapposta && settimana.affiancate && settimana.coloreSovrapposta === COLORI[11][1] && settimana.giornata
+        && settimana.bloccoAlfred && settimana.coloreBlocco === COLORI[ageplus.colore_google][1]
+        && /Perugia/.test(dettaglio) && /Personale \(prova\)/.test(dettaglio) && link === 'https://calendar.google.com/' && nascosta
+        && /Riunione \(prova\)/.test(mese) && /Compleanno \(prova\)/.test(mese) && /Riunione \(prova\)/.test(giorno) && /Scrivere la scaletta/.test(giorno)
+        && senzaPermesso.ricollega && senzaPermesso.occupati > 0 && !senzaPermesso.titoli && !senzaPermesso.fasciaRossa
+        && !tendina && tavolozzaAperta === 11 && coloreDopo === 11 && tavolozzaChiusa && !sbordaT.some(Boolean),
+      `settimana: eventi con titolo ${settimana.riunione && settimana.sovrapposta}, sovrapposti affiancati ${settimana.affiancate}, colore dell'evento ${settimana.coloreSovrapposta} (atteso ${COLORI[11][1]}), giornata intera in alto ${settimana.giornata}, blocco di Alfred nel colore del progetto ${settimana.coloreBlocco} (atteso ${COLORI[ageplus.colore_google][1]}); legenda «${settimana.legenda}»; ` +
+      `dettaglio con luogo, calendario e collegamento: ${/Perugia/.test(dettaglio) && !!link}; calendario nascosto dalla legenda: ${nascosta}; mese e giorno mostrano gli impegni: ${/Riunione/.test(mese) && /Riunione/.test(giorno)}; ` +
+      `senza il permesso nuovo: pulsante «Ricollega Google» ${senzaPermesso.ricollega}, ${senzaPermesso.occupati} riquadri occupati, titoli nascosti ${!senzaPermesso.titoli}, nessuna fascia rossa ${!senzaPermesso.fasciaRossa}; ` +
+      `tendina dei colori assente ${!tendina}, tavolozza con ${tavolozzaAperta} colori, colore salvato ${coloreDopo} (Pomodoro = 11), tavolozza richiusa ${tavolozzaChiusa}; iPhone giorno/mese/settimana dentro lo schermo: ${!sbordaT.some(Boolean)}`);
+  }
 
   // ---------- 10b: disposizione Mac e iPhone ----------
   const larghezze = async (p) => p.evaluate(() => ({

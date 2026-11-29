@@ -1,6 +1,6 @@
 # Manutenzione di Alfred
 
-Aggiornato: 11 novembre 2026.
+Aggiornato: 29 novembre 2026.
 
 ## Da cosa dipende
 
@@ -25,12 +25,15 @@ Nessun piano a pagamento attivo. Nessuna carta di pagamento inserita.
 ## Come si allinea con Google
 
 - All'apertura della pagina, al ritorno sulla pagina dopo più di cinque minuti, e con «Aggiorna da Google».
+- Pagina del calendario aperta e in primo piano: gli eventi di tutti i calendari si rileggono ogni due minuti circa, i blocchi di Alfred ogni sei minuti circa. Non è «in tempo reale»: una modifica fatta in Google compare entro un paio di minuti.
 - A pagina chiusa non succede nulla: uno spostamento fatto in Google si vede alla prossima apertura.
 - Ultimo allineamento riuscito e ultimo errore sono in alto in ogni pagina e in «Dati e collegamenti».
 
 ## Problemi noti e limiti
 
-- **L'autorizzazione di Google scade ogni 7 giorni.** L'app Google è rimasta in stato «Test» perché la console non ha consentito di pubblicarla (pulsante «Pubblica app» bloccato). Alla scadenza Alfred mostra che Google va ricollegato: si rientra da «Dati e collegamenti». Resta da risolvere.
+- **L'autorizzazione di Google scade ogni 7 giorni.** L'app Google resta in stato «Test» per decisione dell'utilizzatore (22 novembre 2026, confermata il 29 novembre). Alla scadenza Alfred mostra che Google va ricollegato: «Dati e collegamenti» → «Ricollega Google» (non «Aggiorna da Google»).
+- Calendario: per vedere i titoli degli eventi serve aver ricollegato Google dopo il 29 novembre 2026 (permesso di lettura degli eventi). Senza, la pagina mostra gli orari occupati in grigio e il pulsante «Ricollega Google».
+- Calendario: cambiare il colore di un progetto ricolora in Google i suoi blocchi già scritti; gli eventi degli altri calendari hanno il colore del loro calendario in Google (o quello scelto per il singolo evento).
 - Uno dei 9 calendari dell'account non restituisce gli orari occupati: è «Festività in Italia», un calendario di sola consultazione di Google (accertato l'11 novembre 2026 con l'azione `calendari_non_letti` della funzione). Non contiene impegni: nessun effetto sulle proposte, che però non evitano i giorni festivi.
 - Proposta, scrittura, allineamento e spostamento sono provati con Google reale. Non provati con Google reale: blocco rimosso in Google, blocco trasformato in giornata intera, conferma di fine su un blocco davvero terminato (provata solo con un blocco inserito nell'archivio).
 - La prova nel browser `pagina.prova.mjs` a volte si interrompe all'avvio per un'attesa scaduta (due volte su una decina di esecuzioni); rieseguita, riesce. Causa non accertata: la prova ora stampa cosa mostra la pagina quando succede.
@@ -58,6 +61,8 @@ Nessun piano a pagamento attivo. Nessuna carta di pagamento inserita.
 - Ogni tanto: aggiornare l'interfaccia Supabase (installata 2.122, disponibile 3.1).
 
 ## Registro delle manutenzioni
+
+- 29 novembre 2026: calendario completo (viste giorno, settimana, mese; eventi di tutti i calendari con titolo, letti e mai salvati; legenda per nascondere i calendari; eventi sovrapposti affiancati; linea dell'ora attuale); colore del progetto scelto dal pallino, con ricolorazione dei blocchi già in Google; nuovo permesso Google di lettura degli eventi.
 
 - 14 novembre 2026: strumento Finanze (panoramica dei fogli, conti, ricorrenti, debiti, obiettivi, percorso a tappe), programma di lettura dei fogli, comando `/finanze`; lettura dell'archivio a blocchi di mille righe.
 - 11 novembre 2026: prima installazione (struttura dei dati, funzione riservata, pagina, pubblicazione).

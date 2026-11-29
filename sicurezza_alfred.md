@@ -1,6 +1,6 @@
 # Sicurezza di Alfred
 
-Aggiornato: 11 novembre 2026. Descrive solo ciò che esiste. Dove una misura non è ancora stata provata, è scritto.
+Aggiornato: 29 novembre 2026. Descrive solo ciò che esiste. Dove una misura non è ancora stata provata, è scritto.
 
 ## Chi può entrare
 
@@ -32,10 +32,11 @@ Aggiornato: 11 novembre 2026. Descrive solo ciò che esiste. Dove una misura non
 
 ## Google Calendar
 
-- Permessi richiesti: elenco dei calendari, orari occupati, gestione dei soli calendari creati da Alfred.
-- La funzione riservata scrive solo sul calendario che ha creato lei («Alfred prova») e degli altri chiede solo gli intervalli occupati.
-- Provato l'11 novembre 2026: Google ha concesso solo `calendar.app.created`, `calendar.calendarlist.readonly` e `calendar.freebusy`. Nessuno di questi consente di leggere titoli o di scrivere eventi su calendari non creati da Alfred. Non è stato tentato di proposito un evento fuori da «Alfred prova»: sarebbe stato contro le regole dell'incarico.
-- La funzione restituisce alla pagina solo inizio e fine degli orari occupati (provato).
+- Permessi richiesti: elenco dei calendari, orari occupati, lettura degli eventi (`calendar.events.readonly`, aggiunto il 29 novembre 2026 su decisione dell'utilizzatore), gestione dei soli calendari creati da Alfred.
+- La funzione riservata scrive solo sul calendario che ha creato lei («Alfred prova»). Degli altri legge gli eventi (titolo, orari, luogo, collegamento all'evento; non descrizioni né invitati) e li passa alla pagina solo per mostrarli: non li salva nell'archivio. L'identificativo Google dei calendari (spesso un indirizzo email) non esce dalla funzione: la pagina riceve un codice di comodo, il nome e il colore.
+- Il permesso di lettura degli eventi non consente di scrivere. Non provato con Google reale finché l'utilizzatore non ricollega Google concedendolo: fino ad allora la funzione risponde «permesso nuovo richiesto» (provato il 29 novembre 2026) e la pagina mostra gli orari occupati.
+- Provato l'11 novembre 2026: Google ha concesso solo `calendar.app.created`, `calendar.calendarlist.readonly` e `calendar.freebusy`. Nessuno di questi consente di scrivere eventi su calendari non creati da Alfred. Non è stato tentato di proposito un evento fuori da «Alfred prova»: sarebbe stato contro le regole dell'incarico.
+- Per le proposte di blocco la funzione restituisce solo inizio e fine degli orari occupati (provato). La nuova azione `ricolora_progetto` cambia solo il colore dei blocchi di Alfred già scritti su «Alfred prova».
 - Su autorizzazione dell'utilizzatore (11 novembre 2026) la funzione ha anche un'azione di controllo, `calendari_non_letti`, che legge i nomi dei calendari, mai gli eventi. La pagina non la usa.
 
 ## Che cosa può fare un estraneo
@@ -51,6 +52,7 @@ Il codice è pubblico su GitHub. Non contiene chiavi segrete né dati personali;
 ## Rischi residui
 
 - Chi entra nell'account Google dell'utilizzatore entra anche in Alfred.
+- Con la lettura degli eventi, chi entrasse in Alfred vedrebbe anche i titoli degli impegni di tutti i calendari (prima solo gli orari occupati).
 - Chi ha accesso al Mac può leggere `.env.segreti`. La chiave di servizio scavalca le regole sulle righe.
 - La chiave di rinnovo di Google è conservata in chiaro nell'archivio, protetta dai permessi e non da una cifratura aggiuntiva.
 - Il piano gratuito di Supabase non fa copie automatiche: l'unica copia è quella esportata a mano.

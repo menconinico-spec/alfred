@@ -120,3 +120,43 @@ export function riga(etichetta, campo, aiuto) {
 }
 
 export const eTelefono = () => window.matchMedia('(max-width: 760px)').matches;
+
+/**
+ * Pallino del colore: un clic apre la tavolozza, un clic su un colore lo sceglie.
+ * `colori` è { numero: [nome, codice] }; `alCambio(numero)` riceve il colore scelto.
+ */
+export function sceltaColore({ valore, colori, alCambio, etichetta = 'Cambia colore' }) {
+  let attuale = valore;
+  const tavolozza = h('div', { class: 'tavolozza', role: 'listbox', 'aria-label': 'Colori' });
+  const pallino = h('button', {
+    type: 'button', class: 'pallino-scelta', 'aria-label': etichetta, title: `${colori[attuale]?.[0] || ''} · ${etichetta}`,
+    'aria-haspopup': 'listbox', style: `--colore:${colori[attuale]?.[1]}`,
+  });
+  const contenitore = h('span', { class: 'scelta-colore' }, pallino, tavolozza);
+  const chiudi = () => { contenitore.classList.remove('aperta'); document.removeEventListener('click', fuori, true); };
+  const fuori = (e) => { if (!contenitore.contains(e.target)) chiudi(); };
+  const disegna = () => tavolozza.replaceChildren(...Object.entries(colori).map(([k, [nome, codice]]) =>
+    h('button', {
+      type: 'button', class: `campione ${+k === +attuale ? 'scelto' : ''}`, role: 'option', 'aria-selected': String(+k === +attuale),
+      title: nome, 'aria-label': nome, style: `--colore:${codice}`,
+      onclick: (e) => {
+        e.stopPropagation();
+        chiudi();
+        if (+k === +attuale) return;
+        attuale = +k;
+        pallino.style.setProperty('--colore', codice);
+        pallino.title = `${nome} · ${etichetta}`;
+        alCambio(+k);
+      },
+    })));
+  pallino.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (contenitore.classList.contains('aperta')) return chiudi();
+    disegna();
+    contenitore.classList.add('aperta');
+    document.addEventListener('click', fuori, true);
+  });
+  contenitore.addEventListener('keydown', (e) => { if (e.key === 'Escape') { e.stopPropagation(); chiudi(); pallino.focus(); } });
+  contenitore.valore = () => attuale;
+  return contenitore;
+}

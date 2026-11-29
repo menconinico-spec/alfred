@@ -1,6 +1,6 @@
 # Installazione di Alfred
 
-Aggiornato: 11 novembre 2026.
+Aggiornato: 29 novembre 2026.
 
 ## Dove si trova
 
@@ -19,6 +19,7 @@ Aggiornato: 11 novembre 2026.
 - Finanze: i fogli stanno in Lavoro → Documenti → Flusso di cassa («Flusso di cassa <anno>.xlsx»). Per farli leggere: aprire Claude Code sul Mac e scrivere `/finanze`. Il comando sta in `~/.claude/skills/finanze/`, il programma in `finanze/leggi_fogli.py` (serve python3 con openpyxl). I fogli vuoti di un nuovo anno si creano con `python3 ../strumenti_finanze/crea_fogli.py "<cartella>" <anno>` (non sovrascrive file esistenti).
 - Google mostra l'avviso «app non verificata»: è atteso, l'app è privata.
 - Ogni 7 giorni Google chiede di rifare il collegamento, perché l'app Google è in stato «Test» (vedi manutenzione).
+- Dal 29 novembre 2026 il collegamento chiede quattro permessi: elenco dei calendari, orari occupati, lettura degli eventi, gestione dei soli calendari creati da Alfred.
 
 ## Collegare Google (fatto l'11 novembre 2026; qui come promemoria)
 

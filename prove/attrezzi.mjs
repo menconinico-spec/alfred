@@ -63,7 +63,7 @@ export const MAC = { width: 1440, height: 900, deviceScaleFactor: 1 };
 export const IPHONE = { width: 393, height: 852, deviceScaleFactor: 2, isMobile: true, hasTouch: true };
 
 /** Apre la pagina di Alfred. Con `sessione` l'utente risulta già entrato. */
-export async function apriPagina(browser, { sessione = null, schermo = MAC, percorso = '' } = {}) {
+export async function apriPagina(browser, { sessione = null, schermo = MAC, percorso = '', prima = null } = {}) {
   const contesto = await browser.createBrowserContext();
   const pagina = await contesto.newPage();
   await pagina.setViewport(schermo);
@@ -74,6 +74,7 @@ export async function apriPagina(browser, { sessione = null, schermo = MAC, perc
     await pagina.evaluateOnNewDocument((chiave, valore) => localStorage.setItem(chiave, valore),
       `sb-${RIF}-auth-token`, JSON.stringify(sessione));
   }
+  if (prima) await prima(pagina);
   await pagina.goto(PAGINA + percorso, { waitUntil: 'networkidle0' });
   return { pagina, errori, contesto };
 }
@@ -137,3 +138,24 @@ export function funzioneCome(sessione) {
 export const archivioDiServizio = async (percorso, metodo = 'GET', corpo) => json(await fetch(`${URL_SB}/rest/v1/${percorso}`, {
   method: metodo, headers: { ...servizio, Prefer: 'return=representation' }, body: corpo ? JSON.stringify(corpo) : undefined,
 }));
+
+/**
+ * Fa rispondere alla pagina una funzione «calendario» finta, senza contattare Google.
+ * `risposte` è { azione: corpo | (parametri) => corpo }; un corpo con `_stato` viene restituito con quello stato.
+ */
+export async function funzioneFinta(pagina, risposte) {
+  const chiamate = [];
+  const intestazioni = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'authorization, apikey, content-type, x-client-info', 'Access-Control-Allow-Methods': 'POST, OPTIONS', 'Content-Type': 'application/json' };
+  await pagina.setRequestInterception(true);
+  pagina.on('request', (r) => {
+    if (!r.url().includes('/functions/v1/calendario')) return r.continue();
+    if (r.method() === 'OPTIONS') return r.respond({ status: 200, headers: intestazioni, body: 'ok' });
+    const parametri = JSON.parse(r.postData() || '{}');
+    chiamate.push(parametri);
+    const voce = risposte[parametri.azione];
+    const corpo = typeof voce === 'function' ? voce(parametri) : (voce ?? { errore: 'azione non prevista nella prova', codice: 'richiesta', _stato: 400 });
+    const { _stato = 200, ...resto } = corpo;
+    return r.respond({ status: _stato, headers: intestazioni, body: JSON.stringify(resto) });
+  });
+  return chiamate;
+}

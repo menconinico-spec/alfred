@@ -3,7 +3,9 @@
 // Garanzie:
 // - scrive soltanto nel calendario che ha creato lei stessa ("Alfred prova"),
 //   il cui identificativo è custodito nell'archivio e non arriva mai dalla pagina;
-// - degli altri calendari legge solo gli orari occupati (nessun titolo, nessun dettaglio);
+// - degli altri calendari legge gli eventi (titolo, orari, luogo, collegamento) solo per mostrarli nella pagina:
+//   non li salva nell'archivio e non li modifica (decisione dell'utilizzatore del 29 novembre 2026);
+//   per le proposte di blocco usa gli orari occupati;
 // - ogni blocco ha un identificativo fisso, quindi ripetere un'operazione non crea duplicati;
 // - la chiave di rinnovo di Google resta nell'archivio, in una tabella che la pagina non può leggere.
 
@@ -251,6 +253,91 @@ async function calendariNonLetti(uid: string) {
   return { calendari: elenco.length, non_letti: nonLetti };
 }
 
+const PERMESSO_EVENTI = "calendar.events.readonly";
+
+/** Testo della data o dell'ora di un evento Google, e se dura tutto il giorno. */
+const estremi = (ev: any) => ({
+  inizio: ev.start?.dateTime ?? ev.start?.date, fine: ev.end?.dateTime ?? ev.end?.date,
+  giornata: !ev.start?.dateTime,
+});
+
+/**
+ * Eventi di tutti i calendari visibili (tranne «Alfred prova», i cui blocchi la pagina conosce già), per mostrarli.
+ * Nulla viene salvato nell'archivio. Gli eventi rifiutati e quelli cancellati non compaiono.
+ * Ai calendari si dà un codice di comodo: il loro identificativo Google (spesso un indirizzo email) non esce dalla funzione.
+ */
+async function eventi(uid: string, p: any) {
+  const da = new Date(p.da), a = new Date(p.a);
+  if (isNaN(+da) || isNaN(+a) || a <= da || +a - +da > 62 * 86400000) {
+    throw new Errore("richiesta", "Periodo non valido");
+  }
+  const gettone = await gettoneGoogle(uid);
+  if (!permessiConcessi.includes(PERMESSO_EVENTI)) {
+    throw new Errore("google_permesso_eventi",
+      "Per mostrare gli eventi di tutti i calendari Google chiede un permesso nuovo: apri «Dati e collegamenti» e premi «Ricollega Google»", 409);
+  }
+  const prova = await calendarioDiProva(uid, gettone);
+  const calendari = (await elencoCalendari(gettone)).filter((c) => c.id !== prova && !c.hidden && !c.deleted);
+  const letti = await Promise.all(calendari.map(async (c, i) => {
+    const voci: any[] = [];
+    let pagina = "";
+    do {
+      const q = new URLSearchParams({
+        timeMin: da.toISOString(), timeMax: a.toISOString(), singleEvents: "true", orderBy: "startTime",
+        maxResults: "250", timeZone: FUSO,
+        fields: "nextPageToken,items(id,status,summary,location,htmlLink,colorId,start,end,attendees(self,responseStatus))",
+      });
+      if (pagina) q.set("pageToken", pagina);
+      const r = await google(gettone, "GET", `/calendars/${encodeURIComponent(c.id)}/events?${q}`);
+      if (!r.ok) return { errore: true, voci: [] as any[] };
+      for (const ev of r.dati?.items ?? []) {
+        if (ev.status === "cancelled") continue;
+        if ((ev.attendees ?? []).some((x: any) => x.self && x.responseStatus === "declined")) continue;
+        voci.push({
+          id: `${i}-${ev.id}`, cal: `c${i}`, titolo: ev.summary ?? "(senza titolo)", luogo: ev.location ?? null,
+          link: ev.htmlLink ?? null, colore: ev.colorId ? Number(ev.colorId) : null, ...estremi(ev),
+        });
+      }
+      pagina = r.dati?.nextPageToken ?? "";
+    } while (pagina);
+    return { errore: false, voci };
+  }));
+  await segnaRiuscito(uid);
+  return {
+    calendari: calendari.map((c, i) => ({
+      cal: `c${i}`, nome: c.summaryOverride ?? c.summary ?? "(senza nome)", colore: c.backgroundColor ?? "#9e9e9e",
+      principale: !!c.primary, non_letto: letti[i].errore,
+    })),
+    eventi: letti.flatMap((x) => x.voci),
+  };
+}
+
+/** Riporta sui blocchi già scritti in Google il colore attuale del progetto. Cambia solo il colore. */
+async function ricoloraProgetto(uid: string, p: any) {
+  if (!/^[0-9a-f-]{36}$/.test(p.progetto_id ?? "")) throw new Errore("richiesta", "Progetto non indicato");
+  const progetto = (await archivio(`progetti?id=eq.${p.progetto_id}&proprietario=eq.${uid}&select=colore_google`))?.[0];
+  if (!progetto) throw new Errore("richiesta", "Progetto non trovato", 404);
+  const blocchi = await archivio(
+    `blocchi?proprietario=eq.${uid}&stato=eq.in_calendario&google_evento_id=not.is.null` +
+      `&select=id,google_evento_id,attivita!inner(sottoschede!inner(schede!inner(progetto_id)))` +
+      `&attivita.sottoschede.schede.progetto_id=eq.${p.progetto_id}`,
+  );
+  if (!blocchi?.length) return { ricolorati: 0 };
+  const gettone = await gettoneGoogle(uid);
+  const cal = await calendarioDiProva(uid, gettone);
+  let ricolorati = 0;
+  for (const b of blocchi) {
+    const r = await google(gettone, "PATCH", `/calendars/${encodeURIComponent(cal)}/events/${b.google_evento_id}`,
+      { colorId: String(progetto.colore_google) });
+    if (r.ok) {
+      ricolorati++;
+      await aggiornaBlocco(uid, b.id, { google_etag: r.dati.etag });
+    }
+  }
+  await segnaRiuscito(uid);
+  return { ricolorati, totale: blocchi.length };
+}
+
 async function creaBlocco(uid: string, p: any) {
   const b = await bloccoDi(uid, p.blocco_id);
   if (b.stato !== "da_scrivere") return { blocco: b, gia_scritto: true };
@@ -418,6 +505,7 @@ async function segnale() {
 const AZIONI: Record<string, (uid: string, p: any) => Promise<unknown>> = {
   collega, occupato, crea_blocco: creaBlocco, sposta_blocco: spostaBlocco,
   togli_blocco: togliBlocco, sincronizza, calendari_non_letti: calendariNonLetti, segnale,
+  eventi, ricolora_progetto: ricoloraProgetto,
 };
 
 Deno.serve(async (richiesta) => {

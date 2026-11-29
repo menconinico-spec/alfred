@@ -54,3 +54,20 @@ export async function occupati(da, a) {
   memoriaOccupati.set(chiave, { quando: Date.now(), dati });
   return dati;
 }
+
+const memoriaEventi = new Map();
+
+/**
+ * Eventi di tutti i calendari Google nel periodo (titoli compresi), solo da mostrare: non vengono salvati.
+ * Tenuti in memoria per due minuti; `svuotaEventi()` li fa rileggere subito.
+ */
+export async function eventi(da, a) {
+  const chiave = `${da.toISOString()}|${a.toISOString()}`;
+  const nota = memoriaEventi.get(chiave);
+  if (nota && Date.now() - nota.quando < 120000) return nota.dati;
+  const dati = await chiama('eventi', { da: da.toISOString(), a: a.toISOString() });
+  memoriaEventi.set(chiave, { quando: Date.now(), dati });
+  return dati;
+}
+
+export function svuotaEventi() { memoriaEventi.clear(); memoriaOccupati.clear(); }

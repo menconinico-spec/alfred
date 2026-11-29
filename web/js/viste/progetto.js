@@ -1,6 +1,7 @@
 // Pagina di un progetto (direzione in alto, schede sotto) e pagina di una scheda aperta.
 
-import { h, apriFinestra, conferma, avviso, modificabile, riga } from '../ui.js';
+import { h, apriFinestra, conferma, avviso, modificabile, riga, sceltaColore } from '../ui.js';
+import { chiama, googleCollegato } from '../google.js';
 import {
   S, crea, modifica, elimina, sposta, trova, schedeDi, sottoschedeDi, attivitaDi, prossimaPosizione,
   creaProgetto, attivitaDelProgetto,
@@ -81,11 +82,9 @@ export function vistaProgetto(progettoId) {
 
   return h('div', { class: 'pagina progetto', style: `--colore:${colore(p)}` },
     h('header', { class: 'testata' },
-      h('h1', {}, h('span', { class: 'pallino' }), modificabile(p.nome, (v) => modifica('progetti', p.id, { nome: v }), { obbligatorio: true })),
+      h('h1', {}, sceltaColore({ valore: p.colore_google, colori: COLORI, etichetta: 'Cambia il colore del progetto', alCambio: (n) => cambiaColore(p, n) }),
+        modificabile(p.nome, (v) => modifica('progetti', p.id, { nome: v }), { obbligatorio: true })),
       h('div', { class: 'testata-azioni' },
-        h('label', { class: 'colore-scelta' }, 'Colore ',
-          h('select', { onchange: (e) => modifica('progetti', p.id, { colore_google: +e.target.value }) },
-            Object.entries(COLORI).map(([k, [nome]]) => h('option', { value: k, selected: +k === p.colore_google }, nome)))),
         h('label', { class: 'colore-scelta' }, 'Ore a settimana ',
           h('input', { type: 'number', min: 0, step: 0.5, class: 'corto', value: p.limite_ore_settimana ?? '', placeholder: 'nessun limite',
             onchange: (e) => modifica('progetti', p.id, { limite_ore_settimana: e.target.value === '' ? null : Math.max(0, +e.target.value) }) })),
@@ -135,13 +134,27 @@ async function eliminaProgetto(p) {
   try { await elimina('progetti', p.id); location.hash = '#/calendario'; } catch (err) { avviso(err.message, 'errore'); }
 }
 
+/**
+ * Cambia il colore del progetto in Alfred e, se Google è collegato, anche sui suoi blocchi già scritti in calendario.
+ */
+async function cambiaColore(p, numero) {
+  try {
+    await modifica('progetti', p.id, { colore_google: numero });
+  } catch { return; }
+  if (!googleCollegato()) return;
+  try {
+    const r = await chiama('ricolora_progetto', { progetto_id: p.id });
+    if (r.ricolorati) avviso(`Colore cambiato anche su ${r.ricolorati === 1 ? 'un blocco' : `${r.ricolorati} blocchi`} in Google Calendar.`);
+  } catch (e) { avviso(`Colore cambiato in Alfred, ma non sui blocchi già in Google: ${e.message}`, 'errore'); }
+}
+
 /** Finestra per creare un nuovo progetto. */
 export function apriNuovoProgetto() {
   const usati = new Set(S.progetti.map((x) => x.colore_google));
   const libero = Object.keys(COLORI).map(Number).find((k) => !usati.has(k)) ?? 1;
   const c = {
     nome: h('input', { type: 'text', required: true, placeholder: 'Nome del progetto' }),
-    colore: h('select', {}, Object.entries(COLORI).map(([k, [nome]]) => h('option', { value: k, selected: +k === libero }, nome))),
+    colore: sceltaColore({ valore: libero, colori: COLORI, alCambio: () => {}, etichetta: 'Scegli il colore' }),
     limite: h('input', { type: 'number', min: 0, step: 0.5, placeholder: 'nessun limite' }),
   };
   const f = apriFinestra({
@@ -151,13 +164,13 @@ export function apriNuovoProgetto() {
       const nome = c.nome.value.trim();
       if (!nome) return;
       try {
-        const nuovo = await creaProgetto({ nome, colore_google: +c.colore.value, limite_ore_settimana: c.limite.value === '' ? null : +c.limite.value });
+        const nuovo = await creaProgetto({ nome, colore_google: c.colore.valore(), limite_ore_settimana: c.limite.value === '' ? null : +c.limite.value });
         f.chiudi();
         location.hash = `#/progetto/${nuovo.id}`;
       } catch (err) { avviso(err.message, 'errore'); }
     } },
       riga('Nome', c.nome),
-      h('div', { class: 'griglia-campi' }, riga('Colore (lo stesso in Google Calendar)', c.colore), riga('Limite di ore a settimana', c.limite)),
+      h('div', { class: 'griglia-campi' }, h('div', { class: 'riga' }, h('span', { class: 'etichetta' }, 'Colore (lo stesso in Google Calendar)'), h('div', {}, c.colore)), riga('Limite di ore a settimana', c.limite)),
       h('p', { class: 'nota' }, 'Il progetto nasce con la scheda fissa «Base del progetto» (Processi, Idee, Link utili). Tutto si può cambiare dopo.'),
       h('div', { class: 'azioni' },
         h('button', { type: 'button', onclick: () => f.chiudi() }, 'Annulla'),
