@@ -45,6 +45,11 @@ Aggiornato: 29 novembre 2026. Descrive solo ciò che esiste. Dove una misura non
 - Alfred è una pagina web: non ha alcun accesso al Mac. Un attacco ad Alfred non può toccare file o programmi del computer.
 - La protezione più efficace resta quella dell'account Google: verifica in due passaggi attiva.
 
+## Accoglienza e widget
+
+- I brani dell'accoglienza non sono online: stanno nella cartella privata `accoglienza/` sul Mac e dentro `Alfred.app`. Il brano «Rocky» è protetto da diritti: solo uso personale.
+- Il widget usa lo stesso accesso della pagina (stesso browser): non ha chiavi proprie.
+
 ## Codice pubblico
 
 Il codice è pubblico su GitHub. Non contiene chiavi segrete né dati personali; prima di ogni salvataggio c'è un controllo. Contiene l'indirizzo dell'archivio e la chiave pubblica.

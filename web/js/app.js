@@ -13,6 +13,7 @@ import { vistaElenco, vistaTempo, vistaDati, collegaGoogle, testoCronologia } fr
 import { apriEsito } from './viste/attivita.js';
 import { vistaAbitudini } from './viste/abitudini.js';
 import { vistaFinanze } from './viste/finanze.js';
+import { apriAccoglienza, accoglienzaDovuta } from './viste/accoglienza.js';
 
 const radice = document.getElementById('alfred');
 let sessione = null;
@@ -55,7 +56,7 @@ function barraLaterale() {
   const daPianificare = listaDaPianificare().length;
   const chiudi = () => { cassettoAperto = false; };
   return h('nav', { class: `laterale-barra ${cassettoAperto ? 'aperta' : ''}`, 'aria-label': 'Navigazione' },
-    h('div', { class: 'marchio' }, 'Alfred'),
+    h('button', { class: 'marchio', title: 'Riepilogo del giorno', onclick: () => { chiudi(); apriAccoglienza(); } }, 'Alfred'),
     h('div', { class: 'gruppo' },
       h('h2', {}, 'Strumenti'),
       STRUMENTI.map(([href, nome, segno]) => h('a', { href, class: attiva(href), onclick: chiudi },
@@ -203,6 +204,8 @@ async function avvia() {
   } catch { disegna(); return; }
   segnalaAccesso();
   disegna();
+  // Prima apertura della giornata (o richiesta da Alfred.app): saluto e riepilogo del giorno.
+  if (accoglienzaDovuta()) apriAccoglienza();
   allinea();
 }
 

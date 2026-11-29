@@ -8,6 +8,9 @@ Gestionale personale di un solo utilizzatore, non tecnico. Scrivi a lui in itali
   - `js/fuso.js`, `js/proposta.js`, `js/stato.js`: regole pure (fuso Europe/Rome, proposta di blocco, stati e tempo). Provate da `prove/regole.test.mjs`.
   - `js/abitudini.js`: regole pure delle abitudini (prevista, fatta, serie, andamento del mese). Provate da `prove/abitudini.test.mjs`. Pagina in `js/viste/abitudini.js`; tabelle `abitudini` e `abitudini_registrazioni` (nessuna riga = nessun dato, mai uno zero).
   - `js/finanze.js`: regole pure delle finanze (somme per mese e gestione, crescita, impegni fissi, obiettivi; effettivo e previsto mai sommati, dato mancante = `null`). Provate da `prove/finanze.test.mjs`. Pagina in `js/viste/finanze.js`; testi del percorso a tappe in `js/finanze_percorso.js` (solo metodi pubblicati, nessuna citazione). Tabelle `fin_*`.
+  - `js/riepilogo.js`: regole pure del riepilogo del giorno (priorità dalla matrice, da fare oggi, rimaste indietro, completamento del giorno e della settimana = blocchi svolti sul totale programmato, `null` se nulla in programma; fasce dell'accoglienza). Provate da `prove/riepilogo.test.mjs`. Pezzi grafici comuni in `js/viste/oggi.js`.
+  - `js/viste/accoglienza.js`: schermata di benvenuto stile Jarvis con riepilogo del giorno; alla prima apertura della giornata per dispositivo (`localStorage` `alfred-accoglienza`) o quando Alfred.app passa `?app=mac&accoglienza=1`. Voce della pagina solo dopo un tocco e mai se aperta da Alfred.app; la pagina non suona musica. Si riapre dal marchio «Alfred» della barra laterale.
+  - `widget.html`, `widget.css`, `js/widget.js`: widget della giornata (stesso accesso della pagina), una colonna fino a 700 punti, due oltre; misure piccola/media/grande con − e +; misura e posizione in `localStorage`.
   - `js/archivio.js`: unico accesso a Supabase, copia dei dati in memoria, esportazione e ripristino.
   - `js/google.js`: chiamate alla funzione riservata. La pagina non parla mai con Google.
   - `js/viste/`: una pagina per file (`progetto`, `attivita`, `matrice`, `calendario`, `altre`). Il calendario ha viste giorno, settimana e mese; gli eventi Google si rileggono ogni due minuti circa a pagina aperta; i calendari nascosti dalla legenda sono ricordati sul dispositivo. Il colore del progetto si sceglie dal pallino (`sceltaColore` in `ui.js`). La pagina del progetto è una tela a 12 colonne: ogni blocco ha larghezza e altezza salvate (`schede.larghezza/altezza`, `progetti.disposizione` per i riquadri fissi); le schede hanno `tipo` `scheda` o `nota`.
@@ -16,7 +19,7 @@ Gestionale personale di un solo utilizzatore, non tecnico. Scrivi a lui in itali
 - `supabase/migrations/`: struttura dei dati e regole di sicurezza sulle righe.
 - `supabase/functions/calendario/`: unica funzione riservata; è il solo punto che contatta Google Calendar.
 - `avviso/avviso_pausa.gs`: script dell'avviso di pausa, installato a mano dall'utilizzatore su script.google.com. Riceve il segnale dall'azione `segnale` della funzione riservata (indirizzo nel segreto `AVVISO_PAUSA_URL`).
-- `app-mac/crea_app.sh`: crea `Alfred.app` sulla scrivania.
+- `app-mac/crea_app.sh`: crea sulla scrivania `Alfred.app` (con accoglienza: voce del Mac `say`, voce `Reed` o `ALFRED_VOCE`, e 30 secondi di musica con `app-mac/suona.swift`; 6–19 Rocky, 19–22 classica, dopo le 22 nulla; una volta al giorno, segnata in `~/Library/Application Support/Alfred/ultima-accoglienza`; `ALFRED_PROVA=1` fa una prova a vuoto) e `Alfred Widget.app`. I brani stanno nella cartella privata `../accoglienza/` (fuori da questo archivio, mai su GitHub: uno è protetto da diritti) e vengono copiati nell'app.
 - `supabase/config.toml`: impostazioni di accesso (indirizzi ammessi, iscrizioni disattivate).
 - `prove/`: prove automatiche. I risultati (immagini, copia di prova) vanno in `prove/risultati/`, escluso dal versionamento.
 - `.env.segreti`: chiavi locali, escluso dal versionamento. Non stamparne mai il contenuto.
@@ -39,7 +42,7 @@ Gestionale personale di un solo utilizzatore, non tecnico. Scrivi a lui in itali
 ```
 npm run prove                      # regole di calcolo
 npm run pagina                     # pagina in locale su http://127.0.0.1:8765/
-node prove/pagina.prova.mjs        # prove nel browser (serve la pagina in locale, oppure ALFRED_PAGINA=<indirizzo>); la prova 14 usa python3 con openpyxl; la prova 15 usa una funzione «calendario» finta (`funzioneFinta` in attrezzi.mjs)
+node prove/pagina.prova.mjs        # prove nel browser (serve la pagina in locale, oppure ALFRED_PAGINA=<indirizzo>); la prova 14 usa python3 con openpyxl; le prove 15 e 16 usano una funzione «calendario» finta (`funzioneFinta` in attrezzi.mjs); `apriPagina` segna l'accoglienza come già vista, salvo `conAccoglienza: true`
 node prove/google.prova.mjs fase1  # prove con Google reale; poi spostamento a mano in Google e `fase2` (che ripulisce)
 supabase db push --linked          # applica nuove migrazioni
 supabase functions deploy calendario --use-api   # pubblica la funzione (Docker non è installato)

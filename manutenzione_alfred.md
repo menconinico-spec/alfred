@@ -45,7 +45,10 @@ Nessun piano a pagamento attivo. Nessuna carta di pagamento inserita.
 - Un blocco trasformato in Google in evento di giornata intera viene solo segnalato.
 - Segnare un'attività come completata non toglie i suoi blocchi futuri dal calendario.
 - Senza rete la pagina si apre ma non salva: non c'è una coda di modifiche da inviare dopo.
-- I riepiloghi delle 8:00 e delle 19:00 non esistono.
+- Riepilogo del giorno: compare nell'accoglienza e nel widget, non arriva come messaggio (Telegram non è costruito). Le percentuali contano i blocchi in calendario: un'attività senza blocco non entra nella percentuale; un blocco finito e non confermato conta nel totale ma non tra i fatti.
+- Accoglienza: una volta al giorno per dispositivo (e una volta al giorno per Alfred.app, che tiene il suo segno a parte). Per riascoltarla dal Mac: cancellare `~/Library/Application Support/Alfred/ultima-accoglienza` e riaprire Alfred.app. Dalla pagina si rivede (senza musica) toccando «Alfred» nella barra laterale.
+- Accoglienza fuori da Alfred.app (iPhone, browser): solo voce del dispositivo dopo un tocco, nessuna musica. Le frasi stanno in due posti: `js/riepilogo.js` e `app-mac/crea_app.sh` (se si cambiano, cambiarle in entrambi e ricreare l'app).
+- Widget: si aggiorna da solo (eventi ogni 2 minuti, dati ogni 5); la spunta delle abitudini funziona anche da lì; per tutto il resto il pulsante ↗ apre Alfred. Su iPhone non c'è ancora un widget (previsto con l'app Scriptable).
 - Finanze: i movimenti arrivano solo dai fogli Excel e solo quando si lancia `/finanze` in Claude Code sul Mac; dalla pagina e da iPhone si guardano ma non si aggiornano. Se la lettura si interrompe a metà, rilanciarla rimette tutto a posto.
 - Finanze: un foglio salvato con Numbers (file `.numbers`) non viene letto: va esportato in Excel con lo stesso nome. Il programma lo segnala fra gli avvisi.
 - Finanze: Alfred non è collegato alle banche. Saldi dei conti, residui e tassi dei debiti sono scritti a mano; dove mancano resta «non indicato». Non calcola imposte.
@@ -61,6 +64,8 @@ Nessun piano a pagamento attivo. Nessuna carta di pagamento inserita.
 - Ogni tanto: aggiornare l'interfaccia Supabase (installata 2.122, disponibile 3.1).
 
 ## Registro delle manutenzioni
+
+- 29 novembre 2026 (sera): accoglienza stile Jarvis con riepilogo del giorno (attività di oggi per priorità, rimaste indietro, completamento del giorno e della settimana, impegni in calendario, abitudini); voce e musica suonate da Alfred.app dal Mac; widget della giornata con tre misure e `Alfred Widget.app`.
 
 - 29 novembre 2026: calendario completo (viste giorno, settimana, mese; eventi di tutti i calendari con titolo, letti e mai salvati; legenda per nascondere i calendari; eventi sovrapposti affiancati; linea dell'ora attuale); colore del progetto scelto dal pallino, con ricolorazione dei blocchi già in Google; nuovo permesso Google di lettura degli eventi.
 

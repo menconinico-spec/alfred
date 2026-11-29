@@ -9,6 +9,8 @@ import {
 } from './attrezzi.mjs';
 import { giornoRoma, istanteDi, aggiungiGiorni } from '../web/js/fuso.js';
 import { COLORI } from '../web/js/stato.js';
+import { fasciaAccoglienza } from '../web/js/riepilogo.js';
+import { partiRoma } from '../web/js/fuso.js';
 
 const browser = await apriBrowser();
 let sessione;
@@ -428,6 +430,76 @@ try {
       `dettaglio con luogo, calendario e collegamento: ${/Perugia/.test(dettaglio) && !!link}; calendario nascosto dalla legenda: ${nascosta}; mese e giorno mostrano gli impegni: ${/Riunione/.test(mese) && /Riunione/.test(giorno)}; ` +
       `senza il permesso nuovo: pulsante «Ricollega Google» ${senzaPermesso.ricollega}, ${senzaPermesso.occupati} riquadri occupati, titoli nascosti ${!senzaPermesso.titoli}, nessuna fascia rossa ${!senzaPermesso.fasciaRossa}; ` +
       `tendina dei colori assente ${!tendina}, tavolozza con ${tavolozzaAperta} colori, colore salvato ${coloreDopo} (Pomodoro = 11), tavolozza richiusa ${tavolozzaChiusa}; iPhone giorno/mese/settimana dentro lo schermo: ${!sbordaT.some(Boolean)}`);
+  }
+
+  // ---------- 16: accoglienza e widget (dati fittizi, funzione «calendario» finta) ----------
+  {
+    const oggi = giornoRoma(new Date());
+    const alle = (ore) => istanteDi(oggi, ore).toISOString();
+    const risposte = {
+      eventi: { calendari: [{ cal: 'c0', nome: 'Personale (prova)', colore: '#9fc6e7', principale: true, non_letto: false }],
+        eventi: [{ id: '0-a', cal: 'c0', titolo: 'Riunione (prova)', luogo: null, link: null, colore: null, inizio: alle('10:00'), fine: alle('11:00'), giornata: false }] },
+      sincronizza: { modifiche: [], eventi_letti: 0, eventi_non_di_alfred: 0 }, segnale: { attivo: false },
+      occupato: { occupati: [], calendari_letti: 1, calendari_non_letti: 0 },
+    };
+    const f = fasciaAccoglienza(partiRoma(new Date()).ora);
+    // Prima apertura della giornata dal browser
+    const a16 = await apriPagina(browser, { sessione, conAccoglienza: true, prima: (p) => funzioneFinta(p, risposte) });
+    const p16 = a16.pagina;
+    await p16.waitForSelector('.accoglienza', { timeout: 20000 });
+    await p16.evaluate(() => document.querySelector('.acc-nucleo').click());
+    await p16.waitForFunction(() => document.querySelector('.accoglienza.con-riepilogo') && document.body.innerText.includes('Riunione (prova)'), { timeout: 20000 });
+    await pausa(p16, 700);
+    await foto(p16, '16-accoglienza-mac');
+    const acc = await p16.evaluate(() => ({
+      testo: document.querySelector('.accoglienza').innerText,
+      ascolta: !!document.querySelector('.acc-ascolta'),
+      anelli: document.querySelectorAll('.acc-anelli .anello').length,
+    }));
+    await clicca(p16, '.acc-entra', 'Entra in Alfred'); await pausa(p16, 500);
+    const chiusa = await p16.evaluate(() => !document.querySelector('.accoglienza'));
+    await p16.reload({ waitUntil: 'networkidle0' }); await p16.waitForSelector('.bacheca'); await pausa(p16, 400);
+    const nonRipetuta = await p16.evaluate(() => !document.querySelector('.accoglienza'));
+    // Aperta da Alfred.app: niente voce dalla pagina (la fa il Mac), riepilogo subito
+    await p16.goto(p16.url().replace(/[?#].*/, '') + '?app=mac&accoglienza=1', { waitUntil: 'networkidle0' });
+    await p16.waitForSelector('.accoglienza.con-riepilogo', { timeout: 20000 }); await pausa(p16, 300);
+    const daApp = await p16.evaluate(() => ({ ascolta: !!document.querySelector('.acc-ascolta'), pulito: !location.search }));
+    await a16.contesto.close();
+    // iPhone
+    const t16 = await apriPagina(browser, { sessione, schermo: IPHONE, conAccoglienza: true, prima: (p) => funzioneFinta(p, risposte) });
+    await t16.pagina.waitForSelector('.accoglienza', { timeout: 20000 });
+    await t16.pagina.evaluate(() => document.querySelector('.acc-nucleo').click()); await pausa(t16.pagina, 900);
+    await foto(t16.pagina, '16-accoglienza-iphone');
+    const accSborda = await t16.pagina.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+    await t16.contesto.close();
+    // Widget nelle tre misure
+    const misure = {};
+    for (const [nome, l, a] of [['media', 420, 720], ['grande', 900, 800], ['piccola', 340, 470]]) {
+      const w = await apriPagina(browser, { sessione, schermo: { width: l, height: a, deviceScaleFactor: 1 }, percorso: 'widget.html', prima: (p) => funzioneFinta(p, risposte) });
+      await w.pagina.waitForFunction(() => document.body.innerText.includes('Riunione (prova)') || document.querySelector('.w-griglia:not(.grande) .w-sezione'), { timeout: 20000 });
+      await pausa(w.pagina, 500);
+      await foto(w.pagina, `16-widget-${nome}`);
+      misure[nome] = await w.pagina.evaluate(() => {
+        const vis = (sel) => { const e = document.querySelector(sel); return !!e && getComputedStyle(e).display !== 'none'; };
+        return { grande: !!document.querySelector('.w-griglia.grande'), dafare: vis('.w-dafare'), abitudini: vis('.w-abitudini'), giornata: vis('.w-giornata'), ore: vis('.w-ore'),
+          scaletta: document.body.innerText.includes('Scrivere la scaletta'), sborda: document.documentElement.scrollWidth > window.innerWidth + 1 };
+      });
+      errori.push(...w.errori);
+      await w.contesto.close();
+    }
+    errori.push(...a16.errori, ...t16.errori);
+    const saluto = new RegExp(f.saluto, "i");
+    esito('16', 'Accoglienza (saluto, riepilogo del giorno, una volta al giorno) e widget nelle tre misure',
+      saluto.test(acc.testo) && /Da fare oggi/i.test(acc.testo) && /Scrivere la scaletta/.test(acc.testo) && /Rimaste indietro/i.test(acc.testo)
+        && /Riunione \(prova\)/.test(acc.testo) && /Abitudini di oggi/i.test(acc.testo) && acc.anelli === 3 && acc.ascolta === !!f.frase
+        && chiusa && nonRipetuta && !daApp.ascolta && daApp.pulito && !accSborda
+        && misure.media.dafare && misure.media.abitudini && misure.media.giornata && misure.media.scaletta && !misure.media.grande
+        && misure.grande.grande && misure.grande.ore && misure.grande.giornata
+        && misure.piccola.dafare && !misure.piccola.giornata && !misure.piccola.ore
+        && !Object.values(misure).some((m) => m.sborda),
+      `accoglienza: saluto «${f.saluto}» ${saluto.test(acc.testo)}, attività di oggi e impegni di Google nel riepilogo ${/Scrivere la scaletta/.test(acc.testo) && /Riunione/.test(acc.testo)}, ${acc.anelli} indicatori, pulsante della voce ${acc.ascolta} (atteso ${!!f.frase} a quest'ora); ` +
+      `si chiude ${chiusa} e non si ripete nello stesso giorno ${nonRipetuta}; aperta da Alfred.app senza voce della pagina ${!daApp.ascolta}; iPhone dentro lo schermo ${!accSborda}; ` +
+      `widget: media ${JSON.stringify(misure.media)}, grande ${JSON.stringify(misure.grande)}, piccola ${JSON.stringify(misure.piccola)}`);
   }
 
   // ---------- 10b: disposizione Mac e iPhone ----------
