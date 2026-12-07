@@ -8,35 +8,17 @@ import { partiRoma, giornoRoma, giornoTesto, oraTesto } from '../fuso.js';
 import { fasciaAccoglienza } from '../riepilogo.js';
 import { datiDiOggi, anello, listaDaFare, listaIndietro, impegniDiOggi, listaImpegni, abitudiniDiOggi } from './oggi.js';
 import { apriAttivita } from './attivita.js';
+import { daApp, parla } from './voce.js';
 
 const CHIAVE_GIORNO = 'alfred-accoglienza';
 
-// Aperta da Alfred.app? L'app passa ?app=mac (e &accoglienza=1 quando ha appena suonato il saluto).
-const parametri = new URLSearchParams(location.search);
-if (parametri.get('app') === 'mac') sessionStorage.setItem('alfred-da-app', 'mac');
-const daApp = () => sessionStorage.getItem('alfred-da-app') === 'mac';
-const chiestaDallApp = parametri.get('accoglienza') === '1';
+// Aperta da Alfred.app? L'app passa ?app=mac (e &accoglienza=1 quando ha appena fatto il saluto).
+const chiestaDallApp = new URLSearchParams(location.search).get('accoglienza') === '1';
 
 /** Vero se l'accoglienza va mostrata ora: richiesta dall'app, oppure prima apertura di oggi su questo dispositivo. */
 export function accoglienzaDovuta() {
   if (chiestaDallApp) return true;
   return localStorage.getItem(CHIAVE_GIORNO) !== giornoRoma(new Date());
-}
-
-function vocePreferita() {
-  const voci = window.speechSynthesis?.getVoices?.() || [];
-  const italiane = voci.filter((v) => /^it/i.test(v.lang));
-  return ['Luca', 'Reed', 'Eddy', 'Rocko', 'Alice'].map((n) => italiane.find((v) => v.name.startsWith(n))).find(Boolean) || italiane[0] || null;
-}
-
-function parla(frase) {
-  if (!frase || !('speechSynthesis' in window)) return false;
-  const u = new SpeechSynthesisUtterance(frase);
-  u.lang = 'it-IT'; u.rate = 0.95; u.pitch = 0.9;
-  const v = vocePreferita(); if (v) u.voice = v;
-  window.speechSynthesis.cancel();
-  window.speechSynthesis.speak(u);
-  return true;
 }
 
 export function apriAccoglienza() {

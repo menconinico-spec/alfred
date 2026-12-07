@@ -47,7 +47,9 @@ Nessun piano a pagamento attivo. Nessuna carta di pagamento inserita.
 - Senza rete la pagina si apre ma non salva: non c'è una coda di modifiche da inviare dopo.
 - Riepilogo del giorno: compare nell'accoglienza e nel widget, non arriva come messaggio (Telegram non è costruito). Le percentuali contano i blocchi in calendario: un'attività senza blocco non entra nella percentuale; un blocco finito e non confermato conta nel totale ma non tra i fatti.
 - Accoglienza: una volta al giorno per dispositivo (e una volta al giorno per Alfred.app, che tiene il suo segno a parte). Per riascoltarla dal Mac: cancellare `~/Library/Application Support/Alfred/ultima-accoglienza` e riaprire Alfred.app. Dalla pagina si rivede (senza musica) toccando «Alfred» nella barra laterale.
-- Accoglienza fuori da Alfred.app (iPhone, browser): solo voce del dispositivo dopo un tocco, nessuna musica. Le frasi stanno in due posti: `js/riepilogo.js` e `app-mac/crea_app.sh` (se si cambiano, cambiarle in entrambi e ricreare l'app).
+- Accoglienza fuori da Alfred.app (iPhone, browser): solo voce del dispositivo dopo un tocco, nessuna musica. Le frasi stanno in due posti: `js/riepilogo.js` e `app-mac/Alfred.swift` (se si cambiano, cambiarle in entrambi e ricreare l'app con `zsh app-mac/crea_app.sh`).
+- Voce: si sceglie in «Dati e collegamenti» → «Voce di Alfred». Sul Mac, con la pagina aperta da Alfred.app, la scelta vale per il saluto dell'app; altrove vale solo per quel dispositivo. Ogni «Ascolta» o «Scegli» per l'app fa chiedere a Chrome il permesso di aprire Alfred.app. Le voci migliori (Luca, Federica) vanno scaricate dalle impostazioni del Mac o dell'iPhone; le voci Siri non sono disponibili per Alfred.app. Le voci di serie del Mac (Eddy, Reed, Rocko…) suonano un po' meccaniche.
+- Musica: prima parla la voce, poi parte la musica (mai insieme). Il brano del mattino è «Back in Black»: per cambiarlo, mettere il file nella cartella privata `accoglienza/`, correggere il nome in `app-mac/crea_app.sh` e ricreare l'app.
 - Widget: si aggiorna da solo (eventi ogni 2 minuti, dati ogni 5); la spunta delle abitudini funziona anche da lì; per tutto il resto il pulsante ↗ apre Alfred. Su iPhone non c'è ancora un widget (previsto con l'app Scriptable).
 - Finanze: i movimenti arrivano solo dai fogli Excel e solo quando si lancia `/finanze` in Claude Code sul Mac; dalla pagina e da iPhone si guardano ma non si aggiornano. Se la lettura si interrompe a metà, rilanciarla rimette tutto a posto.
 - Finanze: un foglio salvato con Numbers (file `.numbers`) non viene letto: va esportato in Excel con lo stesso nome. Il programma lo segnala fra gli avvisi.
@@ -64,6 +66,8 @@ Nessun piano a pagamento attivo. Nessuna carta di pagamento inserita.
 - Ogni tanto: aggiornare l'interfaccia Supabase (installata 2.122, disponibile 3.1).
 
 ## Registro delle manutenzioni
+
+- 7 dicembre 2026: voce del saluto in italiano (prima Alfred.app usava per errore una voce inglese) e scelta della voce da «Dati e collegamenti»; la musica parte dopo la voce; brano del mattino «Back in Black» al posto di «Rocky II», che aveva una parte parlata; Alfred.app riscritta in un solo programma (`app-mac/Alfred.swift`); server locale delle prove con coda più lunga (fine delle interruzioni all'avvio delle prove).
 
 - 29 novembre 2026 (sera): accoglienza stile Jarvis con riepilogo del giorno (attività di oggi per priorità, rimaste indietro, completamento del giorno e della settimana, impegni in calendario, abitudini); voce e musica suonate da Alfred.app dal Mac; widget della giornata con tre misure e `Alfred Widget.app`.
 

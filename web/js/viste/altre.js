@@ -10,6 +10,7 @@ import { CONFIG } from '../../config.js';
 import { STATI, eAperta, riepilogoTempo, minutiNellaSettimana } from '../stato.js';
 import { durataTesto, giornoRoma, giornoTesto, lunediDi, dataOraTesto, intervalloTesto } from '../fuso.js';
 import { cartellino, colore } from './attivita.js';
+import { riquadroVoce } from './voce.js';
 
 // ---------- elenco attività ----------
 
@@ -177,6 +178,8 @@ export function vistaDati(ridisegna) {
         : h('div', {},
           h('p', {}, 'Non collegato. Collegando Google, Alfred chiede quattro permessi: vedere l\'elenco dei calendari, vedere gli orari occupati, vedere gli eventi (solo lettura), gestire solo i calendari creati da Alfred.'),
           h('div', { class: 'azioni sinistra' }, h('button', { class: 'primario', onclick: collegaGoogle }, 'Collega Google Calendar')))),
+
+    riquadroVoce(),
 
     h('section', { class: 'riquadro' },
       h('h2', {}, 'Copia di sicurezza'),

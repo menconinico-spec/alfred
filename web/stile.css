@@ -316,6 +316,11 @@ h1 .scelta-colore { font-size: .8em; margin-right: .1em; }
 table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
 th, td { text-align: left; padding: .4rem .6rem; border-bottom: 1px solid var(--bordo); white-space: nowrap; }
 th { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color: var(--testo-tenue); }
+.lista-voci { list-style: none; margin: .4rem 0 .6rem; padding: 0; display: grid; gap: .35rem; max-width: 34rem; }
+.lista-voci li { display: flex; align-items: center; gap: .6rem; padding: .35rem .5rem .35rem .8rem; border: 1px solid var(--bordo); border-radius: var(--raggio); background: var(--superficie); }
+.lista-voci li.in-uso { border-color: var(--accento); box-shadow: inset 3px 0 0 var(--accento); }
+.lista-voci .voce-titolo { flex: 1; min-width: 0; }
+.lista-voci small { color: var(--accento); font-weight: 600; }
 .cronologia { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: .25rem; }
 
 /* ---------- iPhone ---------- */

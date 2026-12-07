@@ -502,6 +502,68 @@ try {
       `widget: media ${JSON.stringify(misure.media)}, grande ${JSON.stringify(misure.grande)}, piccola ${JSON.stringify(misure.piccola)}`);
   }
 
+  // ---------- 17: scelta della voce (voci finte: nessun suono, nessuna app aperta davvero) ----------
+  {
+    const vociFinte = (p) => p.evaluateOnNewDocument(() => {
+      const voci = [
+        { name: 'Alice', lang: 'it-IT', localService: true, voiceURI: 'Alice', default: false },
+        { name: 'Reed (italiano (Italia))', lang: 'it-IT', localService: true, voiceURI: 'Reed (italiano (Italia))', default: false },
+        { name: 'Samantha', lang: 'en-US', localService: true, voiceURI: 'Samantha', default: true },
+      ];
+      window.__detti = []; window.__aperti = [];
+      Object.defineProperty(window, 'speechSynthesis', { configurable: true,
+        value: { getVoices: () => voci, speak: (u) => window.__detti.push({ testo: u.text, voce: u.voice?.name }), cancel() {}, onvoiceschanged: null } });
+      window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
+      // Gli indirizzi alfred-mac:// si registrano invece di aprire Alfred.app.
+      const clic = HTMLAnchorElement.prototype.click;
+      HTMLAnchorElement.prototype.click = function () { if (this.href.startsWith('alfred-mac:')) { window.__aperti.push(this.href); return undefined; } return clic.call(this); };
+    });
+    const f17 = fasciaAccoglienza(partiRoma(new Date()).ora);
+    const v17 = await apriPagina(browser, { sessione, percorso: '#/dati', prima: vociFinte });
+    const p17 = v17.pagina;
+    await p17.waitForFunction(() => document.querySelectorAll('.lista-voci li').length, { timeout: 20000 });
+    const righe = () => p17.evaluate(() => [...document.querySelectorAll('.lista-voci li')].map((li) => li.innerText.replace(/\s+/g, ' ').trim()));
+    // Sul dispositivo: solo voci italiane, prova d'ascolto, scelta ricordata
+    const prima17 = await righe();
+    await clicca(p17, 'button[aria-label="Ascolta la voce Reed"]', 'Ascolta');
+    await clicca(p17, 'button[aria-label="Scegli la voce Reed"]', 'Scegli');
+    const dopo17 = await righe();
+    const detti17 = await p17.evaluate(() => window.__detti);
+    const salvata = await p17.evaluate(() => localStorage.getItem('alfred-voce'));
+    await foto(p17, '17-voce-dispositivo');
+    // Il saluto dell'accoglienza usa la voce scelta
+    await clicca(p17, 'button.marchio', 'Alfred'); await pausa(p17, 400);
+    let saluto17 = null;
+    if (f17.frase) {
+      await p17.evaluate(() => document.querySelector('.acc-ascolta').click());
+      saluto17 = await p17.evaluate(() => window.__detti.at(-1));
+    }
+    await p17.keyboard.press('Escape'); await pausa(p17, 400);
+    // Aperta da Alfred.app: le voci sono quelle dell'app e la scelta va all'app
+    const vociApp = JSON.stringify([['com.apple.eloquence.it-IT.Reed', 'Reed'], ['com.apple.voice.compact.it-IT.Alice', 'Alice']]);
+    await p17.goto(p17.url().replace(/[?#].*/, '') + `?app=mac&voci=${encodeURIComponent(vociApp)}&voce=com.apple.eloquence.it-IT.Reed#/dati`, { waitUntil: 'networkidle0' });
+    await p17.waitForFunction(() => document.querySelectorAll('.lista-voci li').length === 2 && document.body.innerText.includes('Alfred.app ti saluta'), { timeout: 20000 });
+    const app1 = await righe();
+    await clicca(p17, 'button[aria-label="Ascolta la voce Alice"]', 'Ascolta');
+    await clicca(p17, 'button[aria-label="Scegli la voce Alice"]', 'Scegli');
+    const app2 = await righe();
+    const app17 = await p17.evaluate(() => ({ aperti: window.__aperti, detti: window.__detti.length, pulito: !location.search }));
+    await foto(p17, '17-voce-app');
+    errori.push(...v17.errori);
+    await v17.contesto.close();
+    const reed = 'Reed (italiano (Italia))';
+    const okDispositivo = prima17.length === 2 && /^Alice in uso/.test(prima17[0]) && /^Reed .*Scegli/.test(prima17[1])
+      && detti17.length === 2 && detti17.every((d) => d.voce === reed) && salvata === reed && /^Reed in uso/.test(dopo17[1]);
+    const okSaluto = f17.frase ? saluto17?.voce === reed && saluto17?.testo === f17.frase : true;
+    const okApp = /^Reed in uso/.test(app1[0]) && /^Alice .*Scegli/.test(app1[1]) && /^Alice in uso/.test(app2[1]) && app17.detti === 0 && app17.pulito
+      && JSON.stringify(app17.aperti) === JSON.stringify(['alfred-mac://voce?id=com.apple.voice.compact.it-IT.Alice&prova=1', 'alfred-mac://voce?id=com.apple.voice.compact.it-IT.Alice']);
+    esito('17', 'Scelta della voce: sul dispositivo e, se aperta da Alfred.app, per l\'app',
+      okDispositivo && okSaluto && okApp,
+      `dispositivo: righe ${JSON.stringify(prima17)} → ${JSON.stringify(dopo17)}, voce salvata «${salvata}», frasi dette ${JSON.stringify(detti17)}; ` +
+      `saluto dell'accoglienza ${f17.frase ? JSON.stringify(saluto17) : 'non previsto a quest\'ora'}; ` +
+      `da Alfred.app: righe ${JSON.stringify(app1)} → ${JSON.stringify(app2)}, indirizzi per l'app ${JSON.stringify(app17.aperti)}, frasi dette dalla pagina ${app17.detti}`);
+  }
+
   // ---------- 10b: disposizione Mac e iPhone ----------
   const larghezze = async (p) => p.evaluate(() => ({
     barra: getComputedStyle(document.querySelector('.laterale-barra')).position,

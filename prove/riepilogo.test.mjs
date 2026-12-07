@@ -83,11 +83,11 @@ test('completamento: svolti sul totale programmato; niente programmato = nessuna
   assert.equal(completamentoGiorno([], OGGI, ADESSO).percentuale, null);
 });
 
-test('accoglienza: Rocky dalle 6 alle 19, musica classica dalle 19 alle 22, silenzio dopo', () => {
+test('accoglienza: brano del mattino dalle 6 alle 19, musica classica dalle 19 alle 22, silenzio dopo', () => {
   assert.equal(fasciaAccoglienza(5).musica, null);
-  assert.equal(fasciaAccoglienza(6).musica, 'rocky');
+  assert.equal(fasciaAccoglienza(6).musica, 'mattina');
   assert.match(fasciaAccoglienza(6).frase, /^Buongiorno Signore, oggi sarà una grande giornata!/);
-  assert.equal(fasciaAccoglienza(18).musica, 'rocky');
+  assert.equal(fasciaAccoglienza(18).musica, 'mattina');
   assert.equal(fasciaAccoglienza(19).musica, 'sera');
   assert.equal(fasciaAccoglienza(19).frase, 'Buonasera Signore, rendiamo questa serata produttiva.');
   assert.equal(fasciaAccoglienza(21).musica, 'sera');

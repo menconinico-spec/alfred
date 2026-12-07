@@ -3,15 +3,17 @@
 # e «Alfred Widget.app» (il widget della giornata, ridimensionabile).
 # Uso: zsh app-mac/crea_app.sh [immagine quadrata .png per l'icona]
 #
-# Accoglienza: alla prima apertura della giornata Alfred.app saluta con la voce del Mac e suona 30 secondi di musica:
-# dalle 6 alle 19 il brano «Rocky», dalle 19 alle 22 musica classica, dopo le 22 nulla.
+# Alfred.app è il programma app-mac/Alfred.swift (serve swiftc degli strumenti di sviluppo di Apple):
+# alla prima apertura della giornata saluta con una voce italiana del Mac e poi suona 30 secondi di musica
+# (6–19 brano del mattino, 19–22 brano della sera, dopo le 22 nulla). Riceve la scelta della voce
+# dalla pagina con l'indirizzo alfred-mac://voce?id=<identificativo> (con &prova=1 la fa solo ascoltare).
 # I brani NON sono in questo archivio pubblico: stanno nella cartella privata `../../accoglienza/` e vengono copiati nell'app.
 set -e
 QUI="${0:A:h}"
 IMMAGINE="${1:-$QUI/../web/icone/alfred-logo-1024.png}"
 MUSICA="$QUI/../../accoglienza"
 INDIRIZZO="https://menconinico-spec.github.io/alfred/"
-VOCE="${ALFRED_VOCE:-Reed}"
+LSREGISTER="/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister"
 
 icona() { # $1 = cartella Resources
   local TMP="$(mktemp -d)/Alfred.iconset"; mkdir -p "$TMP"
@@ -22,62 +24,40 @@ icona() { # $1 = cartella Resources
   iconutil -c icns "$TMP" -o "$1/Alfred.icns"
 }
 
-scheda() { # $1 = nome visibile, $2 = eseguibile, $3 = identificativo
-  cat <<PLIST
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0"><dict>
-  <key>CFBundleName</key><string>$1</string>
-  <key>CFBundleDisplayName</key><string>$1</string>
-  <key>CFBundleIdentifier</key><string>$3</string>
-  <key>CFBundleExecutable</key><string>$2</string>
-  <key>CFBundleIconFile</key><string>Alfred</string>
-  <key>CFBundlePackageType</key><string>APPL</string>
-  <key>CFBundleVersion</key><string>2</string>
-  <key>LSUIElement</key><true/>
-</dict></plist>
-PLIST
-}
-
 # ---------- Alfred.app ----------
+# Prima si compila: se non riesce, l'app sulla scrivania resta com'era.
+PROGRAMMA="$(mktemp -d)/Alfred"
+swiftc -O -o "$PROGRAMMA" "$QUI/Alfred.swift"
 APP="$HOME/Desktop/Alfred.app"
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 R="$APP/Contents/Resources"
-swiftc -O -o "$R/suona" "$QUI/suona.swift" 2>/dev/null
-if [[ -f "$MUSICA/3 - Rocky II.mp3" ]]; then cp "$MUSICA/3 - Rocky II.mp3" "$R/mattina.mp3"; else echo "Attenzione: manca il brano del mattino in $MUSICA"; fi
+mv "$PROGRAMMA" "$APP/Contents/MacOS/Alfred"
+if [[ -f "$MUSICA/4 - ACDC  Back In Black.mp3" ]]; then cp "$MUSICA/4 - ACDC  Back In Black.mp3" "$R/mattina.mp3"; else echo "Attenzione: manca il brano del mattino in $MUSICA"; fi
 if [[ -f "$MUSICA/sera - Chopin Notturno op9 n2.mp3" ]]; then cp "$MUSICA/sera - Chopin Notturno op9 n2.mp3" "$R/sera.mp3"; else echo "Attenzione: manca il brano della sera in $MUSICA"; fi
-
-cat > "$APP/Contents/MacOS/Alfred" <<AVVIO
-#!/bin/zsh
-# Apre Alfred nel profilo abituale di Chrome (dove l'accesso è già fatto), senza barra degli indirizzi.
-# Alla prima apertura della giornata: saluto a voce e 30 secondi di musica, suonati dal Mac.
-# Con ALFRED_PROVA=1 dice solo cosa farebbe, senza suonare né aprire nulla e senza segnare la giornata.
-R="\${0:A:h}/../Resources"
-STATO="\$HOME/Library/Application Support/Alfred"
-mkdir -p "\$STATO"
-OGGI=\$(TZ=Europe/Rome date +%F)
-ORA=\$((10#\$(TZ=Europe/Rome date +%H)))
-PARAMETRI="?app=mac"
-if [[ "\$(cat "\$STATO/ultima-accoglienza" 2>/dev/null)" != "\$OGGI" ]]; then
-  PARAMETRI="?app=mac&accoglienza=1"
-  FRASE=""; BRANO=""
-  if (( ORA >= 6 && ORA < 12 )); then FRASE="Buongiorno Signore, oggi sarà una grande giornata! Come posso esserti utile?"; BRANO="mattina.mp3"
-  elif (( ORA >= 12 && ORA < 19 )); then FRASE="Buon pomeriggio Signore, oggi sarà una grande giornata! Come posso esserti utile?"; BRANO="mattina.mp3"
-  elif (( ORA >= 19 && ORA < 22 )); then FRASE="Buonasera Signore, rendiamo questa serata produttiva."; BRANO="sera.mp3"
-  fi
-  if [[ -n "\$ALFRED_PROVA" ]]; then print -r -- "PROVA ora=\$ORA brano=\$BRANO frase=\$FRASE indirizzo=$INDIRIZZO\$PARAMETRI"; exit 0; fi
-  print -r -- "\$OGGI" > "\$STATO/ultima-accoglienza"
-  if [[ -n "\$BRANO" && -f "\$R/\$BRANO" ]]; then nohup "\$R/suona" "\$R/\$BRANO" 30 6 >/dev/null 2>&1 &!; fi
-  if [[ -n "\$FRASE" ]]; then nohup say -v "$VOCE" "\$FRASE" >/dev/null 2>&1 &!; fi
-elif [[ -n "\$ALFRED_PROVA" ]]; then print -r -- "PROVA accoglienza già fatta oggi, indirizzo=$INDIRIZZO\$PARAMETRI"; exit 0
-fi
-exec open -na "Google Chrome" --args --app="$INDIRIZZO\$PARAMETRI"
-AVVIO
-chmod +x "$APP/Contents/MacOS/Alfred"
-scheda "Alfred" "Alfred" "it.alfred.gestionale.avvio" > "$APP/Contents/Info.plist"
+cat > "$APP/Contents/Info.plist" <<'PLIST'
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>CFBundleName</key><string>Alfred</string>
+  <key>CFBundleDisplayName</key><string>Alfred</string>
+  <key>CFBundleIdentifier</key><string>it.alfred.gestionale.avvio</string>
+  <key>CFBundleExecutable</key><string>Alfred</string>
+  <key>CFBundleIconFile</key><string>Alfred</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleVersion</key><string>3</string>
+  <key>NSPrincipalClass</key><string>NSApplication</string>
+  <key>LSUIElement</key><true/>
+  <key>CFBundleURLTypes</key><array><dict>
+    <key>CFBundleURLName</key><string>Scelta della voce di Alfred</string>
+    <key>CFBundleURLSchemes</key><array><string>alfred-mac</string></array>
+  </dict></array>
+</dict></plist>
+PLIST
 icona "$R"
+codesign --force --sign - "$APP" >/dev/null 2>&1 || true
 touch "$APP"
+"$LSREGISTER" -f "$APP" >/dev/null 2>&1 || true
 echo "Creata: $APP"
 
 # ---------- Alfred Widget.app ----------
@@ -91,7 +71,20 @@ cat > "$WID/Contents/MacOS/AlfredWidget" <<AVVIO
 exec open -na "Google Chrome" --args --app="${INDIRIZZO}widget.html"
 AVVIO
 chmod +x "$WID/Contents/MacOS/AlfredWidget"
-scheda "Alfred Widget" "AlfredWidget" "it.alfred.gestionale.widget" > "$WID/Contents/Info.plist"
+cat > "$WID/Contents/Info.plist" <<'PLIST'
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>CFBundleName</key><string>Alfred Widget</string>
+  <key>CFBundleDisplayName</key><string>Alfred Widget</string>
+  <key>CFBundleIdentifier</key><string>it.alfred.gestionale.widget</string>
+  <key>CFBundleExecutable</key><string>AlfredWidget</string>
+  <key>CFBundleIconFile</key><string>Alfred</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleVersion</key><string>2</string>
+  <key>LSUIElement</key><true/>
+</dict></plist>
+PLIST
 icona "$WID/Contents/Resources"
 touch "$WID"
 echo "Creata: $WID"
