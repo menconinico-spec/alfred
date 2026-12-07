@@ -70,6 +70,7 @@ textarea { resize: vertical; }
 .errore-testo { color: var(--errore); }
 .spazio { flex: 1; }
 .pallino { width: .8em; height: .8em; border-radius: 50%; background: var(--colore); flex: none; display: inline-block; }
+.tempo-progetto h2 .pallino { margin-right: .55em; vertical-align: .05em; } /* nome del progetto staccato dal pallino */
 
 /* ---------- accesso ---------- */
 .accesso { min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .6rem; padding: 2rem; text-align: center; }

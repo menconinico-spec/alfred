@@ -67,6 +67,7 @@ Nessun piano a pagamento attivo. Nessuna carta di pagamento inserita.
 
 ## Registro delle manutenzioni
 
+- 7 dicembre 2026 (notte): in «Gestione del tempo» il nome del progetto è staccato dal pallino colorato.
 - 7 dicembre 2026 (sera): saluto con voce e musica a ogni apertura di Alfred.app («Ben trovato Signore…» dalla seconda); cervello più veloce con scariche, fulmini ed elettroni, che si accende col puntatore sopra; pulsante «Configura Alfred» con 7 toni di voce più uno su misura e animazioni piene/ridotte; aspetto nero e oro per tutta l'app e il widget. Animazioni piene anche con «Riduci movimento» del sistema (attivo sul Mac dell'utilizzatore: prima il cervello girava piano per questo).
 - 7 dicembre 2026 (pomeriggio, 2): nuova schermata principale (proposta C, cervello a rete neurale con anelli, con le cartelle 3D della proposta A) al posto dell'accoglienza; compare a ogni apertura; carattere Rajdhani nella pagina.
 - 7 dicembre 2026 (pomeriggio): su richiesta dell'utilizzatore «Back in Black» parte insieme alla voce, bassa finché Alfred parla, poi piena.
