@@ -95,6 +95,9 @@ export const completamentoGiorno = (blocchi, giorno, adesso) =>
 export const completamentoSettimana = (blocchi, giorno, adesso) =>
   completamento(blocchi, istanteDi(lunediDi(giorno)), istanteDi(aggiungiGiorni(lunediDi(giorno), 7)), adesso);
 
+/** Frase di Alfred.app alle aperture successive alla prima della giornata (stessa frase in app-mac/Alfred.swift). */
+export const FRASE_RITORNO = 'Ben trovato Signore, a sua disposizione per raggiungere gli obiettivi.';
+
 /**
  * Saluto della schermata principale (e frase di Alfred.app) secondo l'ora di Roma.
  * 6–12 mattina e 12–19 pomeriggio con Back in Black; 19–22 sera con musica classica; dalle 22 alle 6 silenzio.

@@ -1,6 +1,7 @@
 // Avvio di Alfred: accesso obbligatorio, barra laterale, pagine, stato degli aggiornamenti.
 
 import { h, avviso } from './ui.js';
+import './movimento.js';
 import { sb, S, alCambio, caricaTutto, assicuraAgePlus, trova } from './archivio.js';
 import { CONFIG } from '../config.js';
 import { chiama, sincronizza, googleCollegato } from './google.js';

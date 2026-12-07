@@ -42,7 +42,7 @@ Aggiornato: 29 novembre 2026. Descrive solo ciò che esiste. Dove una misura non
 ## Che cosa può fare un estraneo
 
 - Vedere il codice e la pagina di ingresso. Nient'altro: senza l'account Google dell'utilizzatore l'archivio rifiuta ogni lettura e scrittura, e le iscrizioni sono chiuse.
-- Alfred è una pagina web: non ha alcun accesso al Mac. Un attacco ad Alfred non può toccare file o programmi del computer. Unica eccezione voluta: la pagina può chiedere ad Alfred.app (Chrome domanda il permesso) di far sentire una voce o di ricordarla, con l'indirizzo `alfred-mac://voce`. L'app accetta solo voci italiane installate, dice solo due frasi fisse e salva solo il nome della voce: qualunque sito potrebbe usare lo stesso indirizzo, ma al massimo farebbe parlare il Mac con quelle frasi o cambierebbe la voce.
+- Alfred è una pagina web: non ha alcun accesso al Mac. Un attacco ad Alfred non può toccare file o programmi del computer. Unica eccezione voluta: la pagina può chiedere ad Alfred.app (Chrome domanda il permesso) di far sentire una voce o di ricordarla, con l'indirizzo `alfred-mac://voce`. L'app accetta solo voci italiane installate, dice solo due frasi fisse e salva solo il nome della voce e due numeri del tono (velocità e altezza, limitati a 0,6–1,5 e 0,5–2): qualunque sito potrebbe usare lo stesso indirizzo, ma al massimo farebbe parlare il Mac con quelle frasi o cambierebbe voce e tono.
 - La protezione più efficace resta quella dell'account Google: verifica in due passaggi attiva.
 
 ## Schermata principale, saluto e widget

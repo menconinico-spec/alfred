@@ -469,6 +469,13 @@ try {
       inclinata: getComputedStyle(document.querySelector('.pr-cartella')).transform !== 'none',
     }));
     const accesi = await pixelAccesi(p16);
+    // Puntatore sopra il cervello: si accende (eccitazione verso 1), poi torna calmo quando il puntatore esce.
+    const centro = await p16.evaluate(() => { const r = document.querySelector('.pr-nucleo').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
+    await p16.mouse.move(centro[0], centro[1]); await new Promise((r) => setTimeout(r, 1200));
+    const eccitaSopra = await p16.evaluate(() => Number(document.querySelector('.pr-tela').dataset.eccita || 0));
+    await foto(p16, '16-principale-cervello-acceso');
+    await p16.mouse.move(5, 5); await new Promise((r) => setTimeout(r, 1500));
+    const eccitaFuori = await p16.evaluate(() => Number(document.querySelector('.pr-tela').dataset.eccita || 0));
     // Clic su una cartella → quel progetto
     const nomeCartella = await p16.evaluate(() => document.querySelector('.pr-cartella .pr-cartella-nome').innerText.trim());
     await p16.evaluate(() => document.querySelector('.pr-cartella').click());
@@ -490,6 +497,24 @@ try {
     await clicca(p16, '.principale .voce-oggi', 'Scrivere la scaletta'); await pausa(p16, 500);
     const finestraAttivita = await p16.evaluate(() => !document.querySelector('.principale') && [...(document.querySelector('dialog[open]')?.querySelectorAll('input') || [])].some((i) => i.value.includes('Scrivere la scaletta')));
     await p16.keyboard.press('Escape'); await pausa(p16, 300);
+    // «Configura Alfred» in basso a sinistra: apre la finestra; Esc chiude la finestra ma non la schermata;
+    // «Apri Dati e collegamenti» porta alla pagina e chiude la schermata.
+    await clicca(p16, 'button.marchio', 'Alfred'); await p16.waitForSelector('.principale .pr-configura');
+    const posConfigura = await p16.evaluate(() => { const r = document.querySelector('.pr-configura').getBoundingClientRect(); return { sinistra: r.left < innerWidth * 0.3, basso: r.bottom > innerHeight * 0.8 }; });
+    await clicca(p16, '.pr-configura', 'Configura Alfred'); await pausa(p16, 400);
+    const finestraConf = await p16.evaluate(() => { const d = document.querySelector('dialog[open]'); return d ? d.innerText : ''; });
+    await foto(p16, '16-configura');
+    await p16.keyboard.press('Escape'); await pausa(p16, 400);
+    const restaSchermata = await p16.evaluate(() => !document.querySelector('dialog[open]') && !!document.querySelector('.principale'));
+    await clicca(p16, '.pr-configura', 'Configura Alfred'); await pausa(p16, 300);
+    await clicca(p16, 'dialog[open] button.primario', 'Dati e collegamenti');
+    await p16.waitForFunction(() => !document.querySelector('.principale'), { timeout: 5000 });
+    const versoDati = await p16.evaluate(() => location.hash === '#/dati' && document.body.innerText.includes('Voce di Alfred'));
+    await foto(p16, '16-dati-nuovo-aspetto');
+    const okConfigura = posConfigura.sinistra && posConfigura.basso && /Configura Alfred/.test(finestraConf) && /Voce e tono/i.test(finestraConf)
+      && /Ben trovato Signore/.test(finestraConf) && restaSchermata && versoDati;
+    await p16.evaluate((h) => { location.hash = h; }, dopoCartella.hash); await p16.waitForSelector('.bacheca'); await pausa(p16, 300);
+    await foto(p16, '16-progetto-nuovo-aspetto');
     // Ricaricata con una pagina nell'indirizzo: niente schermata principale
     await p16.reload({ waitUntil: 'networkidle0' }); await p16.waitForSelector('.bacheca'); await pausa(p16, 400);
     const conPagina = await p16.evaluate(() => !document.querySelector('.principale'));
@@ -531,17 +556,19 @@ try {
     const okSchermata = sch.saluto === f.saluto && /Da fare oggi/i.test(sch.sinistra) && /Scrivere la scaletta/.test(sch.sinistra) && /Rimaste indietro/i.test(sch.sinistra)
       && /Riunione \(prova\)/.test(sch.sinistra) && /Abitudini di oggi/i.test(sch.sinistra) && sch.anelli === 3 && sch.ascolta === !!f.frase
       && sch.cartelle.length === sch.progetti.length && sch.progetti.length > 0 && sch.cartelle.every((c, i) => c.startsWith(sch.progetti[i]) && /attività apert/.test(c) && /Prossima:/.test(c))
-      && sch.inclinata && accesi > 200;
+      && sch.inclinata && accesi > 200 && eccitaSopra > 0.8 && eccitaFuori < 0.3;
     const okClic = dopoCartella.hash.startsWith('#/progetto/') && dopoCartella.attivo === nomeCartella && dopoCartella.bacheca
       && riaperta && dopoCervello.hash === dopoCartella.hash && dopoCervello.bacheca && finestraAttivita && conPagina && !daApp.ascolta && daApp.pulito;
     esito('16', 'Schermata principale (cervello, giornata a sinistra, cartelle dei progetti a destra) e widget nelle tre misure',
-      okSchermata && okClic && !tel.sborda && accesiTel > 200
+      okSchermata && okClic && okConfigura && !tel.sborda && accesiTel > 200
         && misure.media.dafare && misure.media.abitudini && misure.media.giornata && misure.media.scaletta && !misure.media.grande
         && misure.grande.grande && misure.grande.ore && misure.grande.giornata
         && misure.piccola.dafare && !misure.piccola.giornata && !misure.piccola.ore
         && !Object.values(misure).some((m) => m.sborda),
       `schermata: saluto «${sch.saluto}» (atteso «${f.saluto}»), giornata con attività, impegni di Google, rimaste indietro e abitudini ${/Scrivere la scaletta/.test(sch.sinistra) && /Riunione/.test(sch.sinistra)}, ${sch.anelli} indicatori, pulsante della voce ${sch.ascolta} (atteso ${!!f.frase} a quest'ora); ` +
-      `cervello disegnato: ${accesi} punti accesi (Mac), ${accesiTel} (iPhone); cartelle ${JSON.stringify(sch.cartelle)} per i progetti ${JSON.stringify(sch.progetti)}, girate in 3D ${sch.inclinata}; ` +
+      `cervello disegnato: ${accesi} punti accesi (Mac), ${accesiTel} (iPhone), acceso col puntatore sopra ${eccitaSopra} e calmo fuori ${eccitaFuori}; ` +
+      `Configura Alfred in basso a sinistra ${JSON.stringify(posConfigura)}, finestra con voce, tono e saluto ${/Voce e tono/i.test(finestraConf) && /Ben trovato/.test(finestraConf)}, Esc lascia la schermata ${restaSchermata}, porta a Dati e collegamenti ${versoDati}; ` +
+      `cartelle ${JSON.stringify(sch.cartelle)} per i progetti ${JSON.stringify(sch.progetti)}, girate in 3D ${sch.inclinata}; ` +
       `cartella «${nomeCartella}» → ${dopoCartella.hash} con «${dopoCartella.attivo}» attivo; cervello → gestione sulla stessa pagina ${dopoCervello.hash === dopoCartella.hash && dopoCervello.bacheca}; Esc chiude; attività cliccata → sua finestra ${finestraAttivita}; ` +
       `con una pagina nell'indirizzo non compare ${conPagina}; da Alfred.app senza voce della pagina ${!daApp.ascolta}; iPhone dentro lo schermo ${!tel.sborda} (cervello largo ${tel.nucleo}); ` +
       `widget: media ${JSON.stringify(misure.media)}, grande ${JSON.stringify(misure.grande)}, piccola ${JSON.stringify(misure.piccola)}`);
@@ -557,7 +584,7 @@ try {
       ];
       window.__detti = []; window.__aperti = [];
       Object.defineProperty(window, 'speechSynthesis', { configurable: true,
-        value: { getVoices: () => voci, speak: (u) => window.__detti.push({ testo: u.text, voce: u.voice?.name }), cancel() {}, onvoiceschanged: null } });
+        value: { getVoices: () => voci, speak: (u) => window.__detti.push({ testo: u.text, voce: u.voice?.name, velocita: u.rate, altezza: u.pitch }), cancel() {}, onvoiceschanged: null } });
       window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
       // Gli indirizzi alfred-mac:// si registrano invece di aprire Alfred.app.
       const clic = HTMLAnchorElement.prototype.click;
@@ -575,6 +602,19 @@ try {
     const dopo17 = await righe();
     const detti17 = await p17.evaluate(() => window.__detti);
     const salvata = await p17.evaluate(() => localStorage.getItem('alfred-voce'));
+    // Tono: Maggiordomo in uso all'inizio; si ascolta e si sceglie «Solenne»; poi un tono su misura
+    const righeToni = () => p17.evaluate(() => [...document.querySelectorAll('.lista-toni li')].map((li) => li.innerText.replace(/\s+/g, ' ').trim()));
+    const toni1 = await righeToni();
+    await clicca(p17, 'button[aria-label="Ascolta il tono Solenne"]', 'Ascolta');
+    await clicca(p17, 'button[aria-label="Scegli il tono Solenne"]', 'Scegli');
+    const toni2 = await righeToni();
+    const tonoSalvato = await p17.evaluate(() => localStorage.getItem('alfred-tono'));
+    const dettiTono = await p17.evaluate(() => window.__detti.slice(-2));
+    await p17.evaluate(() => { const c = document.querySelector('.su-misura input[aria-label="Velocità"]'); c.value = '1.3'; c.dispatchEvent(new Event('input', { bubbles: true })); });
+    await clicca(p17, 'button[aria-label="Scegli il tono su misura"]', 'Scegli');
+    const suMisura = await p17.evaluate(() => ({ salvato: localStorage.getItem('alfred-tono'), inUso: document.querySelector('.su-misura')?.classList.contains('in-uso'), detto: window.__detti.at(-1) }));
+    await p17.evaluate(() => [...document.querySelectorAll('button')].find((b) => b.getAttribute('aria-label') === 'Scegli il tono Solenne')?.click());
+    await pausa(p17, 200);
     await foto(p17, '17-voce-dispositivo');
     // Il saluto della schermata principale usa la voce scelta
     await clicca(p17, 'button.marchio', 'Alfred'); await pausa(p17, 400);
@@ -586,12 +626,14 @@ try {
     await p17.keyboard.press('Escape'); await pausa(p17, 400);
     // Aperta da Alfred.app: le voci sono quelle dell'app e la scelta va all'app
     const vociApp = JSON.stringify([['com.apple.eloquence.it-IT.Reed', 'Reed'], ['com.apple.voice.compact.it-IT.Alice', 'Alice']]);
-    await p17.goto(p17.url().replace(/[?#].*/, '') + `?app=mac&voci=${encodeURIComponent(vociApp)}&voce=com.apple.eloquence.it-IT.Reed#/dati`, { waitUntil: 'networkidle0' });
+    await p17.goto(p17.url().replace(/[?#].*/, '') + `?app=mac&voci=${encodeURIComponent(vociApp)}&voce=com.apple.eloquence.it-IT.Reed&tono=1,1#/dati`, { waitUntil: 'networkidle0' });
     await p17.waitForFunction(() => document.querySelectorAll('.lista-voci li').length === 2 && document.body.innerText.includes('Alfred.app ti saluta'), { timeout: 20000 });
     const app1 = await righe();
     await clicca(p17, 'button[aria-label="Ascolta la voce Alice"]', 'Ascolta');
     await clicca(p17, 'button[aria-label="Scegli la voce Alice"]', 'Scegli');
     const app2 = await righe();
+    const toniApp = await righeToni();
+    await clicca(p17, 'button[aria-label="Scegli il tono Energico"]', 'Scegli');
     const app17 = await p17.evaluate(() => ({ aperti: window.__aperti, detti: window.__detti.length, pulito: !location.search }));
     await foto(p17, '17-voce-app');
     errori.push(...v17.errori);
@@ -599,12 +641,18 @@ try {
     const reed = 'Reed (italiano (Italia))';
     const okDispositivo = prima17.length === 2 && /^Alice in uso/.test(prima17[0]) && /^Reed .*Scegli/.test(prima17[1])
       && detti17.length === 2 && detti17.every((d) => d.voce === reed) && salvata === reed && /^Reed in uso/.test(dopo17[1]);
-    const okSaluto = f17.frase ? saluto17?.voce === reed && saluto17?.testo === f17.frase : true;
+    const okSaluto = f17.frase ? saluto17?.voce === reed && saluto17?.testo === f17.frase && saluto17?.velocita === 0.82 && saluto17?.altezza === 0.78 : true;
+    const okTono = toni1.length === 7 && /^Maggiordomo .*in uso/.test(toni1[0]) && /^Solenne .*in uso/.test(toni2[1]) && tonoSalvato === '0.82,0.78'
+      && dettiTono.every((d) => d.velocita === 0.82 && d.altezza === 0.78 && d.voce === reed)
+      && suMisura.salvato === '1.3,0.78' && suMisura.inUso && suMisura.detto?.velocita === 1.3
+      && /^Naturale .*in uso/.test(toniApp[4]);
     const okApp = /^Reed in uso/.test(app1[0]) && /^Alice .*Scegli/.test(app1[1]) && /^Alice in uso/.test(app2[1]) && app17.detti === 0 && app17.pulito
-      && JSON.stringify(app17.aperti) === JSON.stringify(['alfred-mac://voce?id=com.apple.voice.compact.it-IT.Alice&prova=1', 'alfred-mac://voce?id=com.apple.voice.compact.it-IT.Alice']);
-    esito('17', 'Scelta della voce: sul dispositivo e, se aperta da Alfred.app, per l\'app',
-      okDispositivo && okSaluto && okApp,
+      && JSON.stringify(app17.aperti) === JSON.stringify(['alfred-mac://voce?id=com.apple.voice.compact.it-IT.Alice&velocita=1&altezza=1&prova=1',
+        'alfred-mac://voce?id=com.apple.voice.compact.it-IT.Alice&velocita=1&altezza=1', 'alfred-mac://voce?id=com.apple.voice.compact.it-IT.Alice&velocita=1.14&altezza=1.08']);
+    esito('17', 'Scelta della voce e del tono: sul dispositivo e, se aperta da Alfred.app, per l\'app',
+      okDispositivo && okSaluto && okApp && okTono,
       `dispositivo: righe ${JSON.stringify(prima17)} → ${JSON.stringify(dopo17)}, voce salvata «${salvata}», frasi dette ${JSON.stringify(detti17)}; ` +
+      `toni ${JSON.stringify(toni1.map((t) => t.split(' ')[0]))}, scelto Solenne → salvato «${tonoSalvato}», detto con ${JSON.stringify(dettiTono.map((d) => [d.velocita, d.altezza]))}; su misura ${JSON.stringify(suMisura)}; con l'app in uso ${JSON.stringify(toniApp[4])}; ` +
       `saluto della schermata principale ${f17.frase ? JSON.stringify(saluto17) : 'non previsto a quest\'ora'}; ` +
       `da Alfred.app: righe ${JSON.stringify(app1)} → ${JSON.stringify(app2)}, indirizzi per l'app ${JSON.stringify(app17.aperti)}, frasi dette dalla pagina ${app17.detti}`);
   }

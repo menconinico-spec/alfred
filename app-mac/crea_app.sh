@@ -1,12 +1,13 @@
 #!/bin/zsh
-# Crea sulla scrivania «Alfred.app» (Alfred in una finestra propria di Chrome, con l'accoglienza)
+# Crea sulla scrivania «Alfred.app» (Alfred in una finestra propria di Chrome, con il saluto)
 # e «Alfred Widget.app» (il widget della giornata, ridimensionabile).
 # Uso: zsh app-mac/crea_app.sh [immagine quadrata .png per l'icona]
 #
 # Alfred.app è il programma app-mac/Alfred.swift (serve swiftc degli strumenti di sviluppo di Apple):
-# alla prima apertura della giornata saluta con una voce italiana del Mac mentre suonano 30 secondi di musica (bassa sotto la voce)
-# (6–19 brano del mattino, 19–22 brano della sera, dopo le 22 nulla). Riceve la scelta della voce
-# dalla pagina con l'indirizzo alfred-mac://voce?id=<identificativo> (con &prova=1 la fa solo ascoltare).
+# a ogni apertura saluta con una voce italiana del Mac mentre suonano 30 secondi di musica (bassa sotto la voce):
+# la prima della giornata con il saluto della fascia, le altre con «Ben trovato Signore…»
+# (6–19 brano del mattino, 19–22 brano della sera, dalle 22 alle 6 nulla). Riceve la scelta di voce e tono
+# dalla pagina con l'indirizzo alfred-mac://voce?id=<identificativo>&velocita=<v>&altezza=<a> (con &prova=1 li fa solo ascoltare).
 # I brani NON sono in questo archivio pubblico: stanno nella cartella privata `../../accoglienza/` e vengono copiati nell'app.
 set -e
 QUI="${0:A:h}"

@@ -2,6 +2,7 @@
 // le cartelle dei progetti a destra. Si apre a ogni apertura di Alfred senza una pagina precisa nell'indirizzo
 // (Alfred.app, l'icona sul telefono, il segnalibro) e dal marchio «Alfred» della barra laterale.
 // Clic sul cervello: la gestione (le pagine di sempre). Clic su una cartella: quel progetto.
+// In basso a sinistra il pulsante «Configura Alfred» (voce, tono, saluto: js/viste/configura.js).
 // Voce e musica: aperta da Alfred.app le suona il Mac; altrove la pagina parla solo dopo un tocco. La pagina non suona musica.
 
 import { h } from '../ui.js';
@@ -13,6 +14,7 @@ import { datiDiOggi, anello, listaDaFare, listaIndietro, impegniDiOggi, listaImp
 import { apriAttivita, colore } from './attivita.js';
 import { daApp, parla } from './voce.js';
 import { avviaCervello } from './cervello.js';
+import { apriConfigura } from './configura.js';
 
 let aperta = null; // stato della schermata mentre è aperta
 
@@ -138,12 +140,15 @@ export function apriPrincipale() {
   segnaOra();
   const tela = h('canvas', { class: 'pr-tela', 'aria-hidden': 'true' });
   const nucleo = h('button', { class: 'pr-nucleo', 'aria-label': 'Entra nella gestione di Alfred', onclick: () => esci() });
-  const sinistra = h('aside', { class: 'pr-sinistra', 'aria-label': 'La tua giornata' });
+  // La colonna di sinistra scorre; il pulsante «Configura Alfred» resta fermo in fondo.
+  const sinistra = h('div', { class: 'pr-voci' });
+  const configura = h('button', { class: 'pr-configura', onclick: () => apriConfigura({ alleImpostazioni: () => { location.hash = '#/dati'; chiudi(); } }) },
+    h('span', { class: 'pr-configura-segno', 'aria-hidden': 'true' }, '⚙'), 'Configura Alfred');
   const destra = h('nav', { class: 'pr-destra', 'aria-label': 'Progetti' });
   const radice = h('div', { class: 'principale', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Schermata principale di Alfred' },
     tela,
     h('div', { class: 'pr-griglia' },
-      sinistra,
+      h('aside', { class: 'pr-sinistra', 'aria-label': 'La tua giornata' }, sinistra, configura),
       h('div', { class: 'pr-centro' },
         h('header', { class: 'pr-testa' },
           h('p', { class: 'pr-marchio' }, 'ALFRED'),

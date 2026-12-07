@@ -1,12 +1,15 @@
-// Alfred.app: apre Alfred in una finestra propria di Chrome (la pagina mostra la schermata principale) e, alla prima apertura della giornata,
+// Alfred.app: apre Alfred in una finestra propria di Chrome (la pagina mostra la schermata principale) e a OGNI apertura
 // saluta con una voce italiana del Mac mentre parte la musica (30 secondi): finché Alfred parla la musica resta bassa,
 // poi sale al volume pieno (la voce del Mac è già al massimo: per sentirla si abbassa la musica).
-// Fasce (ora di Roma): 6–12 e 12–19 brano del mattino, 19–22 brano della sera, dalle 22 alle 6 nulla.
+// Prima apertura della giornata: saluto della fascia (buongiorno, buon pomeriggio, buonasera).
+// Aperture successive: «Ben trovato Signore, a sua disposizione per raggiungere gli obiettivi.»
+// Musica (ora di Roma): 6–19 brano del mattino (Back in Black), 19–22 brano della sera, dalle 22 alle 6 né voce né musica.
 // Le frasi sono le stesse di web/js/riepilogo.js: se si cambiano, cambiarle in entrambi.
 //
 // Scelta della voce: l'app passa alla pagina l'elenco delle sue voci italiane (?voci=[[identificativo, nome], …]&voce=…);
-// la pagina apre alfred-mac://voce?id=<identificativo> e l'app salva la scelta (solo voci italiane installate) e la fa sentire;
-// con &prova=1 la fa solo ascoltare, senza salvarla.
+// la pagina apre alfred-mac://voce?id=<identificativo>&velocita=<v>&altezza=<a> e l'app salva voce e tono
+// (solo voci italiane installate) e li fa sentire; con &prova=1 li fa solo ascoltare, senza salvarli.
+// Il tono è velocità (1 = normale) e altezza (1 = naturale): sono le sole regolazioni che le voci del Mac permettono.
 //
 // Prove: ALFRED_PROVA=1 dice cosa farebbe e non fa nulla; ALFRED_MUTO=1 parla e suona a volume zero;
 // ALFRED_CARTELLA=<cartella> usa un'altra cartella per i segni; ALFRED_DURATA=<secondi> accorcia la musica;
@@ -22,6 +25,8 @@ let DURATA = Double(ambiente["ALFRED_DURATA"] ?? "") ?? 30
 let CARTELLA = URL(fileURLWithPath: ambiente["ALFRED_CARTELLA"] ?? (NSHomeDirectory() + "/Library/Application Support/Alfred"))
 let FILE_GIORNO = CARTELLA.appendingPathComponent("ultima-accoglienza")
 let FILE_VOCE = CARTELLA.appendingPathComponent("voce")
+let FILE_TONO = CARTELLA.appendingPathComponent("tono")
+let FRASE_RITORNO = "Ben trovato Signore, a sua disposizione per raggiungere gli obiettivi."
 let MUSICA_SOTTO_LA_VOCE: Float = 0.3   // circa 10 decibel sotto: la voce resta chiara sopra
 let MUSICA_PIENA: Float = 1
 
@@ -48,6 +53,17 @@ func fascia(_ ora: Int) -> (frase: String?, brano: String?) {
   case 19..<22: return ("Buonasera Signore, rendiamo questa serata produttiva.", "sera.mp3")
   default: return (nil, nil)
   }
+}
+
+/** Tono della voce: velocità da 0,6 a 1,5 e altezza da 0,5 a 2 (1 e 1 = voce naturale). Predefinito: «Maggiordomo». */
+struct Tono { var velocita: Float = 0.94; var altezza: Float = 0.95 }
+func tono(_ v: String?, _ a: String?) -> Tono? {
+  guard let v = v.flatMap(Float.init), let a = a.flatMap(Float.init) else { return nil }
+  return Tono(velocita: min(1.5, max(0.6, v)), altezza: min(2, max(0.5, a)))
+}
+func tonoScelto() -> Tono {
+  let p = (leggi(FILE_TONO) ?? "").split(separator: ",").map(String.init)
+  return p.count == 2 ? (tono(p[0], p[1]) ?? Tono()) : Tono()
 }
 
 let italiane = AVSpeechSynthesisVoice.speechVoices().filter { $0.language.hasPrefix("it") }
@@ -101,6 +117,23 @@ final class Alfred: NSObject, NSApplicationDelegate, AVSpeechSynthesizerDelegate
       forEventClass: AEEventClass(kInternetEventClass), andEventID: AEEventID(kAEGetURL))
   }
 
+  /** Doppio clic su Alfred.app mentre sta ancora suonando: si ricomincia da capo (nuova finestra, voce e musica). */
+  func applicationShouldHandleReopen(_ s: NSApplication, hasVisibleWindows: Bool) -> Bool {
+    if !perIndirizzo { ricomincia(); avvio() }
+    return false
+  }
+
+  func ricomincia() {
+    lettore?.stop()
+    lettore = nil
+    turno += 1
+    dopoLaVoce = nil
+    if sintesi.isSpeaking { sintesi.stopSpeaking(at: .immediate) }
+    voceFinita = false
+    musicaFinita = false
+    inSfumatura = false
+  }
+
   func applicationDidFinishLaunching(_ n: Notification) {
     sintesi.delegate = self
     // Se l'app è stata aperta da un indirizzo alfred-mac://, l'evento arriva subito dopo l'avvio.
@@ -117,9 +150,13 @@ final class Alfred: NSObject, NSApplicationDelegate, AVSpeechSynthesizerDelegate
     let q = { (n: String) in c.queryItems?.first(where: { $0.name == n })?.value }
     guard let chiave = q("id") ?? q("nome"), let v = voce(chiave) else { esci(); return }
     let prova = q("prova") == "1"
-    if !prova { scrivi(v.identifier, FILE_VOCE) }
-    let frase = prova ? "Buongiorno Signore, sono Alfred. Come posso esserti utile?" : "Perfetto Signore. Da ora in poi parlerò con questa voce."
-    parla(frase, voce: v, muta: q("muto") == "1") { self.esci() }
+    let t = tono(q("velocita"), q("altezza")) ?? tonoScelto()
+    if !prova {
+      scrivi(v.identifier, FILE_VOCE)
+      scrivi("\(t.velocita),\(t.altezza)", FILE_TONO)
+    }
+    let frase = prova ? "Buongiorno Signore, sono Alfred. Come posso esserti utile?" : "Perfetto Signore. Da ora in poi parlerò così."
+    parla(frase, voce: v, tono: t, muta: q("muto") == "1") { self.esci() }
   }
 
   func avvio() {
@@ -132,10 +169,14 @@ final class Alfred: NSObject, NSApplicationDelegate, AVSpeechSynthesizerDelegate
     if let dati = try? JSONSerialization.data(withJSONObject: vociProposte.map { [$0.identifier, etichetta($0)] }),
        let elenco = String(data: dati, encoding: .utf8) { q.append(URLQueryItem(name: "voci", value: elenco)) }
     if let v = voceScelta() { q.append(URLQueryItem(name: "voce", value: v.identifier)) }
+    let t = tonoScelto()
+    q.append(URLQueryItem(name: "tono", value: "\(t.velocita),\(t.altezza)"))
     c.queryItems = q
     let pagina = c.url!.absoluteString
+    // Prima apertura del giorno: saluto della fascia. Dopo: «Ben trovato». Di notte (nessuna frase nella fascia) silenzio.
+    let frase = f.frase.map { primaDelGiorno ? $0 : FRASE_RITORNO }
     if PROVA {
-      print("PROVA ora=\(ora) prima-del-giorno=\(primaDelGiorno) voce=\(voceScelta().map(etichetta) ?? "nessuna") brano=\(primaDelGiorno ? (f.brano ?? "nessuno") : "nessuno") frase=\(primaDelGiorno ? (f.frase ?? "nessuna") : "nessuna")")
+      print("PROVA ora=\(ora) prima-del-giorno=\(primaDelGiorno) voce=\(voceScelta().map(etichetta) ?? "nessuna") tono=\(tonoScelto()) brano=\(f.brano ?? "nessuno") frase=\(frase ?? "nessuna")")
       print("VOCI \(vociProposte.map(etichetta).joined(separator: ", "))")
       print("INDIRIZZO \(pagina)")
       exit(0)
@@ -146,19 +187,19 @@ final class Alfred: NSObject, NSApplicationDelegate, AVSpeechSynthesizerDelegate
       p.arguments = ["-na", "Google Chrome", "--args", "--app=\(pagina)"]
       try? p.run()
     }
-    guard primaDelGiorno else { esci(); return }
-    scrivi(giorno, FILE_GIORNO)
-    guard let frase = f.frase else { esci(); return }
+    guard let frase = frase else { esci(); return }
+    // Il segno del giorno si scrive solo quando Alfred saluta davvero: un'apertura di notte non consuma il buongiorno.
+    if primaDelGiorno { scrivi(giorno, FILE_GIORNO) }
     // Voce e musica partono insieme; l'app si chiude quando sono finite entrambe.
     musicaFinita = !(f.brano.map(suona) ?? false)
-    parla(frase, voce: voceScelta(), muta: MUTO) {
+    parla(frase, voce: voceScelta(), tono: tonoScelto(), muta: MUTO) {
       self.voceFinita = true
       if let l = self.lettore, !self.inSfumatura, !MUTO { l.setVolume(MUSICA_PIENA, fadeDuration: 1.5) }
       self.forseEsci()
     }
   }
 
-  func parla(_ testo: String, voce: AVSpeechSynthesisVoice?, muta: Bool, poi: @escaping () -> Void) {
+  func parla(_ testo: String, voce: AVSpeechSynthesisVoice?, tono t: Tono, muta: Bool, poi: @escaping () -> Void) {
     turno += 1
     let questo = turno
     dopoLaVoce = nil
@@ -166,8 +207,8 @@ final class Alfred: NSObject, NSApplicationDelegate, AVSpeechSynthesizerDelegate
     dopoLaVoce = poi
     let u = AVSpeechUtterance(string: testo)
     u.voice = voce
-    u.rate = 0.47
-    u.pitchMultiplier = 0.95
+    u.rate = min(AVSpeechUtteranceMaximumSpeechRate, 0.5 * t.velocita)
+    u.pitchMultiplier = t.altezza
     u.volume = muta ? 0 : 1
     sintesi.speak(u)
     // Rete di sicurezza: se la voce non segnala la fine, si prosegue comunque.
@@ -192,10 +233,12 @@ final class Alfred: NSObject, NSApplicationDelegate, AVSpeechSynthesizerDelegate
     l.play()
     let sfumatura = min(4, DURATA / 3)
     DispatchQueue.main.asyncAfter(deadline: .now() + DURATA - sfumatura) {
+      guard self.lettore === l else { return }
       self.inSfumatura = true
       l.setVolume(0, fadeDuration: sfumatura)
     }
     DispatchQueue.main.asyncAfter(deadline: .now() + DURATA) {
+      guard self.lettore === l else { return }
       l.stop()
       self.musicaFinita = true
       self.forseEsci()

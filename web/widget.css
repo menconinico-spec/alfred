@@ -1,6 +1,6 @@
-/* Widget di Alfred: scuro, compatto; una colonna fino a 700 punti di larghezza, due colonne oltre. */
-.widget-corpo { --sfondo: #071423; --superficie: #0c1d30; --superficie-2: #12283f; --testo: #e3f3ff; --testo-tenue: #8fb0c6; --bordo: #1d3a55; --accento: #5fd4ff; --accento-testo: #03121f;
-  background: radial-gradient(circle at 30% 0%, #0d2a44 0%, #071423 60%); color: var(--testo); margin: 0; min-height: 100vh; overflow-x: hidden; font-size: 14px; }
+/* Widget di Alfred: nero e oro come il resto dell'app, compatto; una colonna fino a 700 punti di larghezza, due colonne oltre. */
+.widget-corpo { --sfondo: #050402; --superficie: #110d04; --superficie-2: #1d1707; --testo: #efe9d6; --testo-tenue: #a39e8e; --bordo: #3a2f0c; --accento: #ffc928; --accento-testo: #000;
+  background: radial-gradient(circle at 30% 0%, #1c1503 0%, #050402 60%); color: var(--testo); margin: 0; min-height: 100vh; overflow-x: hidden; font-size: 14px; }
 .w-avvio, .w-accesso { padding: 1.5rem; text-align: center; }
 .w-griglia { display: flex; flex-direction: column; gap: .7rem; padding: .7rem; }
 .w-griglia.grande { display: grid; grid-template-columns: 1fr 1fr; align-items: start; }
@@ -14,15 +14,15 @@
 .w-anelli { grid-area: anelli; display: flex; justify-content: center; gap: 1rem; }
 .w-comandi { grid-area: comandi; display: flex; gap: .25rem; }
 .w-comandi button { width: 30px; height: 30px; min-height: 0; padding: 0; border-radius: 8px; background: transparent; border: 1px solid var(--bordo); color: var(--accento); }
-.w-comandi button:hover { background: #5fd4ff1f; }
-.w-sezione { background: #0a1b2dcc; border: 1px solid var(--bordo); border-radius: 10px; padding: .6rem .7rem; min-width: 0; }
-.w-sezione h2 { font-size: .7rem; text-transform: uppercase; letter-spacing: .14em; color: var(--accento); margin: 0 0 .45rem; font-weight: 600; }
+.w-comandi button:hover { background: #ffc9281f; }
+.w-sezione { background: #110d04cc; border: 1px solid var(--bordo); border-radius: 10px; padding: .6rem .7rem; min-width: 0; }
+.w-sezione h2 { font-family: Rajdhani, sans-serif; font-weight: 700; font-size: .78rem; text-transform: uppercase; letter-spacing: .14em; color: var(--accento); margin: 0 0 .45rem; font-weight: 600; }
 .w-prossimo { border-left: 3px solid var(--colore); padding-left: .55rem; display: flex; flex-direction: column; }
 .w-prossimo strong { font-size: 1.05rem; }
 .w-errore { color: #ff8a80; font-size: .85rem; margin: 0; }
 .widget-corpo .anello { width: 92px; }
 .widget-corpo .anello svg, .widget-corpo .anello-testo { width: 72px; height: 72px; }
-.widget-corpo .spunta { width: 28px; height: 28px; min-height: 28px; border-color: var(--accento); color: #03121f; }
+.widget-corpo .spunta { width: 28px; height: 28px; min-height: 28px; border-color: var(--accento); color: #000; }
 .widget-corpo .spunta.fatta { background: var(--accento); border-color: var(--accento); }
 /* Misura piccola: solo l'essenziale. */
 @media (max-width: 380px), (max-height: 520px) {
