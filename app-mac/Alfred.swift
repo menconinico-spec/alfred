@@ -1,5 +1,6 @@
 // Alfred.app: apre Alfred in una finestra propria di Chrome e, alla prima apertura della giornata,
-// saluta con una voce italiana del Mac e POI suona 30 secondi di musica (mai sovrapposte).
+// saluta con una voce italiana del Mac mentre parte la musica (30 secondi): finché Alfred parla la musica resta bassa,
+// poi sale al volume pieno (la voce del Mac è già al massimo: per sentirla si abbassa la musica).
 // Fasce (ora di Roma): 6–12 e 12–19 brano del mattino, 19–22 brano della sera, dalle 22 alle 6 nulla.
 // Le frasi sono le stesse di web/js/riepilogo.js: se si cambiano, cambiarle in entrambi.
 //
@@ -21,6 +22,8 @@ let DURATA = Double(ambiente["ALFRED_DURATA"] ?? "") ?? 30
 let CARTELLA = URL(fileURLWithPath: ambiente["ALFRED_CARTELLA"] ?? (NSHomeDirectory() + "/Library/Application Support/Alfred"))
 let FILE_GIORNO = CARTELLA.appendingPathComponent("ultima-accoglienza")
 let FILE_VOCE = CARTELLA.appendingPathComponent("voce")
+let MUSICA_SOTTO_LA_VOCE: Float = 0.3   // circa 10 decibel sotto: la voce resta chiara sopra
+let MUSICA_PIENA: Float = 1
 
 func leggi(_ u: URL) -> String? {
   (try? String(contentsOf: u, encoding: .utf8))?.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -89,6 +92,9 @@ final class Alfred: NSObject, NSApplicationDelegate, AVSpeechSynthesizerDelegate
   var lettore: AVAudioPlayer?
   var dopoLaVoce: (() -> Void)?
   var turno = 0
+  var voceFinita = false
+  var musicaFinita = false
+  var inSfumatura = false
 
   func applicationWillFinishLaunching(_ n: Notification) {
     NSAppleEventManager.shared().setEventHandler(self, andSelector: #selector(indirizzo(_:risposta:)),
@@ -144,8 +150,12 @@ final class Alfred: NSObject, NSApplicationDelegate, AVSpeechSynthesizerDelegate
     guard primaDelGiorno else { esci(); return }
     scrivi(giorno, FILE_GIORNO)
     guard let frase = f.frase else { esci(); return }
+    // Voce e musica partono insieme; l'app si chiude quando sono finite entrambe.
+    musicaFinita = !(f.brano.map(suona) ?? false)
     parla(frase, voce: voceScelta(), muta: MUTO) {
-      if let b = f.brano { DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { self.suona(b) } } else { self.esci() }
+      self.voceFinita = true
+      if let l = self.lettore, !self.inSfumatura, !MUTO { l.setVolume(MUSICA_PIENA, fadeDuration: 1.5) }
+      self.forseEsci()
     }
   }
 
@@ -173,17 +183,28 @@ final class Alfred: NSObject, NSApplicationDelegate, AVSpeechSynthesizerDelegate
     f?()
   }
 
-  func suona(_ nome: String) {
+  /** Fa partire il brano, basso finché Alfred parla. Falso se il brano manca. */
+  func suona(_ nome: String) -> Bool {
     guard let u = Bundle.main.resourceURL?.appendingPathComponent(nome),
-          let l = try? AVAudioPlayer(contentsOf: u) else { esci(); return }
+          let l = try? AVAudioPlayer(contentsOf: u) else { return false }
     lettore = l
-    l.volume = MUTO ? 0 : 1
+    l.volume = MUTO ? 0 : MUSICA_SOTTO_LA_VOCE
     l.prepareToPlay()
     l.play()
     let sfumatura = min(4, DURATA / 3)
-    DispatchQueue.main.asyncAfter(deadline: .now() + DURATA - sfumatura) { l.setVolume(0, fadeDuration: sfumatura) }
-    DispatchQueue.main.asyncAfter(deadline: .now() + DURATA) { l.stop(); self.esci() }
+    DispatchQueue.main.asyncAfter(deadline: .now() + DURATA - sfumatura) {
+      self.inSfumatura = true
+      l.setVolume(0, fadeDuration: sfumatura)
+    }
+    DispatchQueue.main.asyncAfter(deadline: .now() + DURATA) {
+      l.stop()
+      self.musicaFinita = true
+      self.forseEsci()
+    }
+    return true
   }
+
+  func forseEsci() { if voceFinita && musicaFinita { esci() } }
 
   func esci() { NSApp.terminate(nil) }
 }

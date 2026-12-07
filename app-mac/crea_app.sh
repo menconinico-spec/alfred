@@ -4,7 +4,7 @@
 # Uso: zsh app-mac/crea_app.sh [immagine quadrata .png per l'icona]
 #
 # Alfred.app è il programma app-mac/Alfred.swift (serve swiftc degli strumenti di sviluppo di Apple):
-# alla prima apertura della giornata saluta con una voce italiana del Mac e poi suona 30 secondi di musica
+# alla prima apertura della giornata saluta con una voce italiana del Mac mentre suonano 30 secondi di musica (bassa sotto la voce)
 # (6–19 brano del mattino, 19–22 brano della sera, dopo le 22 nulla). Riceve la scelta della voce
 # dalla pagina con l'indirizzo alfred-mac://voce?id=<identificativo> (con &prova=1 la fa solo ascoltare).
 # I brani NON sono in questo archivio pubblico: stanno nella cartella privata `../../accoglienza/` e vengono copiati nell'app.
