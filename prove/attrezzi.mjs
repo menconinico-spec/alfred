@@ -3,7 +3,6 @@ import { readFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import puppeteer from 'puppeteer-core';
-import { giornoRoma } from '../web/js/fuso.js';
 
 const qui = dirname(fileURLToPath(import.meta.url));
 export const RISULTATI = join(qui, 'risultati');
@@ -64,7 +63,7 @@ export const MAC = { width: 1440, height: 900, deviceScaleFactor: 1 };
 export const IPHONE = { width: 393, height: 852, deviceScaleFactor: 2, isMobile: true, hasTouch: true };
 
 /** Apre la pagina di Alfred. Con `sessione` l'utente risulta già entrato. */
-export async function apriPagina(browser, { sessione = null, schermo = MAC, percorso = '', prima = null, conAccoglienza = false } = {}) {
+export async function apriPagina(browser, { sessione = null, schermo = MAC, percorso = '', prima = null, conPrincipale = false } = {}) {
   const contesto = await browser.createBrowserContext();
   const pagina = await contesto.newPage();
   await pagina.setViewport(schermo);
@@ -74,9 +73,10 @@ export async function apriPagina(browser, { sessione = null, schermo = MAC, perc
   if (sessione) {
     await pagina.evaluateOnNewDocument((chiave, valore) => localStorage.setItem(chiave, valore),
       `sb-${RIF}-auth-token`, JSON.stringify(sessione));
-    // L'accoglienza del giorno risulta già vista: non copre le pagine nelle prove (la prova 16 la prova a parte).
-    if (!conAccoglienza) await pagina.evaluateOnNewDocument((g) => localStorage.setItem('alfred-accoglienza', g), giornoRoma(new Date()));
   }
+  // Senza una pagina nell'indirizzo si apre la schermata principale: nelle prove si va alla pagina del progetto,
+  // salvo `conPrincipale: true` (la prova 16 la prova a parte).
+  if (sessione && !conPrincipale && percorso === '') percorso = '#/progetto';
   if (prima) await prima(pagina);
   await pagina.goto(PAGINA + percorso, { waitUntil: 'networkidle0' });
   return { pagina, errori, contesto };

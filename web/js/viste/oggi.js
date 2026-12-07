@@ -1,4 +1,4 @@
-// Pezzi del riepilogo del giorno, usati dall'accoglienza e dal widget:
+// Pezzi del riepilogo del giorno, usati dalla schermata principale e dal widget:
 // anelli di completamento, attività di oggi, rimaste indietro, impegni in calendario, abitudini di oggi.
 
 import { h } from '../ui.js';

@@ -1,4 +1,4 @@
-// Alfred.app: apre Alfred in una finestra propria di Chrome e, alla prima apertura della giornata,
+// Alfred.app: apre Alfred in una finestra propria di Chrome (la pagina mostra la schermata principale) e, alla prima apertura della giornata,
 // saluta con una voce italiana del Mac mentre parte la musica (30 secondi): finché Alfred parla la musica resta bassa,
 // poi sale al volume pieno (la voce del Mac è già al massimo: per sentirla si abbassa la musica).
 // Fasce (ora di Roma): 6–12 e 12–19 brano del mattino, 19–22 brano della sera, dalle 22 alle 6 nulla.
@@ -129,7 +129,6 @@ final class Alfred: NSObject, NSApplicationDelegate, AVSpeechSynthesizerDelegate
     // La pagina riceve anche l'elenco delle voci dell'app, per la scelta in «Dati e collegamenti».
     var c = URLComponents(string: INDIRIZZO)!
     var q = [URLQueryItem(name: "app", value: "mac")]
-    if primaDelGiorno { q.append(URLQueryItem(name: "accoglienza", value: "1")) }
     if let dati = try? JSONSerialization.data(withJSONObject: vociProposte.map { [$0.identifier, etichetta($0)] }),
        let elenco = String(data: dati, encoding: .utf8) { q.append(URLQueryItem(name: "voci", value: elenco)) }
     if let v = voceScelta() { q.append(URLQueryItem(name: "voce", value: v.identifier)) }

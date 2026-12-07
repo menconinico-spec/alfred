@@ -13,7 +13,7 @@ import { vistaElenco, vistaTempo, vistaDati, collegaGoogle, testoCronologia } fr
 import { apriEsito } from './viste/attivita.js';
 import { vistaAbitudini } from './viste/abitudini.js';
 import { vistaFinanze } from './viste/finanze.js';
-import { apriAccoglienza, accoglienzaDovuta } from './viste/accoglienza.js';
+import { apriPrincipale, aggiornaPrincipale, principaleDovuta } from './viste/principale.js';
 
 const radice = document.getElementById('alfred');
 let sessione = null;
@@ -56,7 +56,7 @@ function barraLaterale() {
   const daPianificare = listaDaPianificare().length;
   const chiudi = () => { cassettoAperto = false; };
   return h('nav', { class: `laterale-barra ${cassettoAperto ? 'aperta' : ''}`, 'aria-label': 'Navigazione' },
-    h('button', { class: 'marchio', title: 'Riepilogo del giorno', onclick: () => { chiudi(); apriAccoglienza(); } }, 'Alfred'),
+    h('button', { class: 'marchio', title: 'Schermata principale', onclick: () => { chiudi(); apriPrincipale(); } }, 'Alfred'),
     h('div', { class: 'gruppo' },
       h('h2', {}, 'Strumenti'),
       STRUMENTI.map(([href, nome, segno]) => h('a', { href, class: attiva(href), onclick: chiudi },
@@ -120,6 +120,11 @@ function statoAggiornamenti() {
 const ora = (t) => (giornoRoma(t) === giornoRoma(new Date()) ? `oggi alle ${oraTesto(t)}` : dataOraTesto(t));
 
 function disegna() {
+  disegnaPagina();
+  aggiornaPrincipale();
+}
+
+function disegnaPagina() {
   if (!sessione) return disegnaAccesso();
   if (!S.caricato) {
     radice.replaceChildren(h('div', { class: 'accesso' }, h('h1', {}, 'Alfred'),
@@ -197,6 +202,9 @@ async function avvia() {
   if (!sessione) { disegnaAccesso(errore ? `Accesso non riuscito: ${errore}` : null); return; }
   if (location.search) history.replaceState(null, '', location.pathname + location.hash);
   disegna();
+  // Aperta senza una pagina precisa (Alfred.app, icona del telefono, segnalibro): schermata principale.
+  // Compare subito, mentre i dati arrivano, così l'animazione parte insieme alla voce del Mac.
+  if (principaleDovuta()) apriPrincipale();
   try {
     await consegnaChiaveGoogle();
     await caricaTutto();
@@ -204,8 +212,6 @@ async function avvia() {
   } catch { disegna(); return; }
   segnalaAccesso();
   disegna();
-  // Prima apertura della giornata (o richiesta da Alfred.app): saluto e riepilogo del giorno.
-  if (accoglienzaDovuta()) apriAccoglienza();
   allinea();
 }
 

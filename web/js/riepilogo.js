@@ -1,4 +1,4 @@
-// Regole pure del riepilogo del giorno (accoglienza e widget): attività di oggi in ordine di priorità,
+// Regole pure del riepilogo del giorno (schermata principale e widget): attività di oggi in ordine di priorità,
 // attività rimaste indietro, percentuale di completamento del giorno e della settimana.
 // Nessun accesso all'archivio: ricevono i dati e restituiscono risultati. Provate da prove/riepilogo.test.mjs.
 
@@ -96,7 +96,7 @@ export const completamentoSettimana = (blocchi, giorno, adesso) =>
   completamento(blocchi, istanteDi(lunediDi(giorno)), istanteDi(aggiungiGiorni(lunediDi(giorno), 7)), adesso);
 
 /**
- * Saluto dell'accoglienza secondo l'ora di Roma.
+ * Saluto della schermata principale (e frase di Alfred.app) secondo l'ora di Roma.
  * 6–12 mattina e 12–19 pomeriggio con Back in Black; 19–22 sera con musica classica; dalle 22 alle 6 silenzio.
  */
 export function fasciaAccoglienza(ora) {

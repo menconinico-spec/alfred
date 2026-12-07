@@ -45,9 +45,10 @@ Aggiornato: 29 novembre 2026. Descrive solo ciò che esiste. Dove una misura non
 - Alfred è una pagina web: non ha alcun accesso al Mac. Un attacco ad Alfred non può toccare file o programmi del computer. Unica eccezione voluta: la pagina può chiedere ad Alfred.app (Chrome domanda il permesso) di far sentire una voce o di ricordarla, con l'indirizzo `alfred-mac://voce`. L'app accetta solo voci italiane installate, dice solo due frasi fisse e salva solo il nome della voce: qualunque sito potrebbe usare lo stesso indirizzo, ma al massimo farebbe parlare il Mac con quelle frasi o cambierebbe la voce.
 - La protezione più efficace resta quella dell'account Google: verifica in due passaggi attiva.
 
-## Accoglienza e widget
+## Schermata principale, saluto e widget
 
-- I brani dell'accoglienza non sono online: stanno nella cartella privata `accoglienza/` sul Mac e dentro `Alfred.app`. Il brano del mattino («Back in Black») è protetto da diritti: solo uso personale. Il Notturno di Chopin è di pubblico dominio (registrazione Musopen, CC0).
+- Il carattere della schermata principale (Rajdhani, licenza SIL Open Font License, testo in `web/caratteri/OFL.txt`) è copiato nella pagina: nessuna richiesta a Google Fonts o ad altri servizi.
+- I brani del saluto non sono online: stanno nella cartella privata `accoglienza/` sul Mac e dentro `Alfred.app`. Il brano del mattino («Back in Black») è protetto da diritti: solo uso personale. Il Notturno di Chopin è di pubblico dominio (registrazione Musopen, CC0).
 - Il widget usa lo stesso accesso della pagina (stesso browser): non ha chiavi proprie.
 
 ## Codice pubblico

@@ -432,7 +432,7 @@ try {
       `tendina dei colori assente ${!tendina}, tavolozza con ${tavolozzaAperta} colori, colore salvato ${coloreDopo} (Pomodoro = 11), tavolozza richiusa ${tavolozzaChiusa}; iPhone giorno/mese/settimana dentro lo schermo: ${!sbordaT.some(Boolean)}`);
   }
 
-  // ---------- 16: accoglienza e widget (dati fittizi, funzione «calendario» finta) ----------
+  // ---------- 16: schermata principale e widget (dati fittizi, funzione «calendario» finta) ----------
   {
     const oggi = giornoRoma(new Date());
     const alle = (ore) => istanteDi(oggi, ore).toISOString();
@@ -443,34 +443,74 @@ try {
       occupato: { occupati: [], calendari_letti: 1, calendari_non_letti: 0 },
     };
     const f = fasciaAccoglienza(partiRoma(new Date()).ora);
-    // Prima apertura della giornata dal browser
-    const a16 = await apriPagina(browser, { sessione, conAccoglienza: true, prima: (p) => funzioneFinta(p, risposte) });
+    // Il cervello è disegnato davvero: punti accesi sulla tela attorno al centro del pulsante.
+    const pixelAccesi = (p) => p.evaluate(() => {
+      const tela = document.querySelector('.pr-tela'), n = document.querySelector('.pr-nucleo').getBoundingClientRect();
+      const k = tela.width / tela.getBoundingClientRect().width, lato = Math.round(n.width * 0.6 * k);
+      const x = Math.round((n.left + n.width * 0.2) * k), y = Math.round((n.top + n.height * 0.2) * k);
+      const d = tela.getContext('2d').getImageData(x, y, lato, lato).data;
+      let accesi = 0;
+      for (let i = 3; i < d.length; i += 4) if (d[i] > 60) accesi++;
+      return accesi;
+    });
+    // Apertura senza una pagina nell'indirizzo (come dall'icona o da Alfred.app)
+    const a16 = await apriPagina(browser, { sessione, conPrincipale: true, prima: (p) => funzioneFinta(p, risposte) });
     const p16 = a16.pagina;
-    await p16.waitForSelector('.accoglienza', { timeout: 20000 });
-    await p16.evaluate(() => document.querySelector('.acc-nucleo').click());
-    await p16.waitForFunction(() => document.querySelector('.accoglienza.con-riepilogo') && document.body.innerText.includes('Riunione (prova)'), { timeout: 20000 });
-    await pausa(p16, 700);
-    await foto(p16, '16-accoglienza-mac');
-    const acc = await p16.evaluate(() => ({
-      testo: document.querySelector('.accoglienza').innerText,
-      ascolta: !!document.querySelector('.acc-ascolta'),
-      anelli: document.querySelectorAll('.acc-anelli .anello').length,
+    await p16.waitForFunction(() => document.querySelector('.principale .pr-cartella') && document.querySelector('.principale').innerText.includes('Riunione (prova)'), { timeout: 20000 });
+    await pausa(p16, 400); await new Promise((r) => setTimeout(r, 2200));
+    await foto(p16, '16-principale-mac');
+    const sch = await p16.evaluate(() => ({
+      saluto: document.querySelector('.pr-testa h1').innerText,
+      sinistra: document.querySelector('.pr-sinistra').innerText,
+      anelli: document.querySelectorAll('.pr-anelli .anello').length,
+      ascolta: !!document.querySelector('.pr-ascolta'),
+      cartelle: [...document.querySelectorAll('.pr-cartella')].map((c) => c.innerText.replace(/\s+/g, ' ').trim()),
+      progetti: [...document.querySelectorAll('.laterale-barra .gruppo a[href^="#/progetto/"]')].map((a) => a.innerText.trim()),
+      inclinata: getComputedStyle(document.querySelector('.pr-cartella')).transform !== 'none',
     }));
-    await clicca(p16, '.acc-entra', 'Entra in Alfred'); await pausa(p16, 500);
-    const chiusa = await p16.evaluate(() => !document.querySelector('.accoglienza'));
+    const accesi = await pixelAccesi(p16);
+    // Clic su una cartella → quel progetto
+    const nomeCartella = await p16.evaluate(() => document.querySelector('.pr-cartella .pr-cartella-nome').innerText.trim());
+    await p16.evaluate(() => document.querySelector('.pr-cartella').click());
+    await p16.waitForFunction(() => !document.querySelector('.principale'), { timeout: 5000 });
+    await pausa(p16, 300);
+    const dopoCartella = await p16.evaluate(() => ({ hash: location.hash, attivo: document.querySelector('.laterale-barra a.attiva')?.innerText.trim(), bacheca: !!document.querySelector('.bacheca') }));
+    // Riaperta dal marchio «Alfred», poi clic sul cervello → la gestione, sulla stessa pagina
+    await clicca(p16, 'button.marchio', 'Alfred');
+    await p16.waitForSelector('.principale .pr-cartella', { timeout: 5000 });
+    const riaperta = true;
+    await p16.evaluate(() => document.querySelector('.pr-nucleo').click());
+    await p16.waitForFunction(() => !document.querySelector('.principale'), { timeout: 5000 });
+    const dopoCervello = await p16.evaluate(() => ({ hash: location.hash, bacheca: !!document.querySelector('.bacheca') }));
+    // Esc chiude; un'attività della giornata apre la sua finestra
+    await clicca(p16, 'button.marchio', 'Alfred'); await p16.waitForSelector('.principale');
+    await p16.keyboard.press('Escape');
+    await p16.waitForFunction(() => !document.querySelector('.principale'), { timeout: 5000 });
+    await clicca(p16, 'button.marchio', 'Alfred'); await p16.waitForSelector('.principale .voce-oggi');
+    await clicca(p16, '.principale .voce-oggi', 'Scrivere la scaletta'); await pausa(p16, 500);
+    const finestraAttivita = await p16.evaluate(() => !document.querySelector('.principale') && [...(document.querySelector('dialog[open]')?.querySelectorAll('input') || [])].some((i) => i.value.includes('Scrivere la scaletta')));
+    await p16.keyboard.press('Escape'); await pausa(p16, 300);
+    // Ricaricata con una pagina nell'indirizzo: niente schermata principale
     await p16.reload({ waitUntil: 'networkidle0' }); await p16.waitForSelector('.bacheca'); await pausa(p16, 400);
-    const nonRipetuta = await p16.evaluate(() => !document.querySelector('.accoglienza'));
-    // Aperta da Alfred.app: niente voce dalla pagina (la fa il Mac), riepilogo subito
-    await p16.goto(p16.url().replace(/[?#].*/, '') + '?app=mac&accoglienza=1', { waitUntil: 'networkidle0' });
-    await p16.waitForSelector('.accoglienza.con-riepilogo', { timeout: 20000 }); await pausa(p16, 300);
-    const daApp = await p16.evaluate(() => ({ ascolta: !!document.querySelector('.acc-ascolta'), pulito: !location.search }));
+    const conPagina = await p16.evaluate(() => !document.querySelector('.principale'));
+    // Aperta da Alfred.app: schermata principale, nessuna voce dalla pagina (la fa il Mac)
+    await p16.goto(p16.url().replace(/[?#].*/, '') + '?app=mac', { waitUntil: 'networkidle0' });
+    await p16.waitForSelector('.principale .pr-cartella', { timeout: 20000 }); await pausa(p16, 300);
+    const daApp = await p16.evaluate(() => ({ ascolta: !!document.querySelector('.pr-ascolta'), pulito: !location.search }));
     await a16.contesto.close();
     // iPhone
-    const t16 = await apriPagina(browser, { sessione, schermo: IPHONE, conAccoglienza: true, prima: (p) => funzioneFinta(p, risposte) });
-    await t16.pagina.waitForSelector('.accoglienza', { timeout: 20000 });
-    await t16.pagina.evaluate(() => document.querySelector('.acc-nucleo').click()); await pausa(t16.pagina, 900);
-    await foto(t16.pagina, '16-accoglienza-iphone');
-    const accSborda = await t16.pagina.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+    const t16 = await apriPagina(browser, { sessione, schermo: IPHONE, conPrincipale: true, prima: (p) => funzioneFinta(p, risposte) });
+    await t16.pagina.waitForSelector('.principale .pr-cartella', { timeout: 20000 });
+    await pausa(t16.pagina, 400); await new Promise((r) => setTimeout(r, 2200));
+    await foto(t16.pagina, '16-principale-iphone');
+    const tel = await t16.pagina.evaluate(() => {
+      const g = document.querySelector('.pr-griglia'), larga = window.innerWidth;
+      return { sborda: g.scrollWidth > g.clientWidth + 1 || [...document.querySelectorAll('.pr-pannello, .pr-cartella')].some((e) => e.getBoundingClientRect().right > larga + 1),
+        nucleo: Math.round(document.querySelector('.pr-nucleo').getBoundingClientRect().width) };
+    });
+    const accesiTel = await pixelAccesi(t16.pagina);
+    await t16.pagina.evaluate(() => { const s = document.querySelector('.principale'); s.scrollTop = s.scrollHeight; });
+    await pausa(t16.pagina, 300); await foto(t16.pagina, '16-principale-iphone-sotto');
     await t16.contesto.close();
     // Widget nelle tre misure
     const misure = {};
@@ -488,17 +528,22 @@ try {
       await w.contesto.close();
     }
     errori.push(...a16.errori, ...t16.errori);
-    const saluto = new RegExp(f.saluto, "i");
-    esito('16', 'Accoglienza (saluto, riepilogo del giorno, una volta al giorno) e widget nelle tre misure',
-      saluto.test(acc.testo) && /Da fare oggi/i.test(acc.testo) && /Scrivere la scaletta/.test(acc.testo) && /Rimaste indietro/i.test(acc.testo)
-        && /Riunione \(prova\)/.test(acc.testo) && /Abitudini di oggi/i.test(acc.testo) && acc.anelli === 3 && acc.ascolta === !!f.frase
-        && chiusa && nonRipetuta && !daApp.ascolta && daApp.pulito && !accSborda
+    const okSchermata = sch.saluto === f.saluto && /Da fare oggi/i.test(sch.sinistra) && /Scrivere la scaletta/.test(sch.sinistra) && /Rimaste indietro/i.test(sch.sinistra)
+      && /Riunione \(prova\)/.test(sch.sinistra) && /Abitudini di oggi/i.test(sch.sinistra) && sch.anelli === 3 && sch.ascolta === !!f.frase
+      && sch.cartelle.length === sch.progetti.length && sch.progetti.length > 0 && sch.cartelle.every((c, i) => c.startsWith(sch.progetti[i]) && /attività apert/.test(c) && /Prossima:/.test(c))
+      && sch.inclinata && accesi > 200;
+    const okClic = dopoCartella.hash.startsWith('#/progetto/') && dopoCartella.attivo === nomeCartella && dopoCartella.bacheca
+      && riaperta && dopoCervello.hash === dopoCartella.hash && dopoCervello.bacheca && finestraAttivita && conPagina && !daApp.ascolta && daApp.pulito;
+    esito('16', 'Schermata principale (cervello, giornata a sinistra, cartelle dei progetti a destra) e widget nelle tre misure',
+      okSchermata && okClic && !tel.sborda && accesiTel > 200
         && misure.media.dafare && misure.media.abitudini && misure.media.giornata && misure.media.scaletta && !misure.media.grande
         && misure.grande.grande && misure.grande.ore && misure.grande.giornata
         && misure.piccola.dafare && !misure.piccola.giornata && !misure.piccola.ore
         && !Object.values(misure).some((m) => m.sborda),
-      `accoglienza: saluto «${f.saluto}» ${saluto.test(acc.testo)}, attività di oggi e impegni di Google nel riepilogo ${/Scrivere la scaletta/.test(acc.testo) && /Riunione/.test(acc.testo)}, ${acc.anelli} indicatori, pulsante della voce ${acc.ascolta} (atteso ${!!f.frase} a quest'ora); ` +
-      `si chiude ${chiusa} e non si ripete nello stesso giorno ${nonRipetuta}; aperta da Alfred.app senza voce della pagina ${!daApp.ascolta}; iPhone dentro lo schermo ${!accSborda}; ` +
+      `schermata: saluto «${sch.saluto}» (atteso «${f.saluto}»), giornata con attività, impegni di Google, rimaste indietro e abitudini ${/Scrivere la scaletta/.test(sch.sinistra) && /Riunione/.test(sch.sinistra)}, ${sch.anelli} indicatori, pulsante della voce ${sch.ascolta} (atteso ${!!f.frase} a quest'ora); ` +
+      `cervello disegnato: ${accesi} punti accesi (Mac), ${accesiTel} (iPhone); cartelle ${JSON.stringify(sch.cartelle)} per i progetti ${JSON.stringify(sch.progetti)}, girate in 3D ${sch.inclinata}; ` +
+      `cartella «${nomeCartella}» → ${dopoCartella.hash} con «${dopoCartella.attivo}» attivo; cervello → gestione sulla stessa pagina ${dopoCervello.hash === dopoCartella.hash && dopoCervello.bacheca}; Esc chiude; attività cliccata → sua finestra ${finestraAttivita}; ` +
+      `con una pagina nell'indirizzo non compare ${conPagina}; da Alfred.app senza voce della pagina ${!daApp.ascolta}; iPhone dentro lo schermo ${!tel.sborda} (cervello largo ${tel.nucleo}); ` +
       `widget: media ${JSON.stringify(misure.media)}, grande ${JSON.stringify(misure.grande)}, piccola ${JSON.stringify(misure.piccola)}`);
   }
 
@@ -531,11 +576,11 @@ try {
     const detti17 = await p17.evaluate(() => window.__detti);
     const salvata = await p17.evaluate(() => localStorage.getItem('alfred-voce'));
     await foto(p17, '17-voce-dispositivo');
-    // Il saluto dell'accoglienza usa la voce scelta
+    // Il saluto della schermata principale usa la voce scelta
     await clicca(p17, 'button.marchio', 'Alfred'); await pausa(p17, 400);
     let saluto17 = null;
     if (f17.frase) {
-      await p17.evaluate(() => document.querySelector('.acc-ascolta').click());
+      await p17.evaluate(() => document.querySelector('.pr-ascolta').click());
       saluto17 = await p17.evaluate(() => window.__detti.at(-1));
     }
     await p17.keyboard.press('Escape'); await pausa(p17, 400);
@@ -560,7 +605,7 @@ try {
     esito('17', 'Scelta della voce: sul dispositivo e, se aperta da Alfred.app, per l\'app',
       okDispositivo && okSaluto && okApp,
       `dispositivo: righe ${JSON.stringify(prima17)} → ${JSON.stringify(dopo17)}, voce salvata «${salvata}», frasi dette ${JSON.stringify(detti17)}; ` +
-      `saluto dell'accoglienza ${f17.frase ? JSON.stringify(saluto17) : 'non previsto a quest\'ora'}; ` +
+      `saluto della schermata principale ${f17.frase ? JSON.stringify(saluto17) : 'non previsto a quest\'ora'}; ` +
       `da Alfred.app: righe ${JSON.stringify(app1)} → ${JSON.stringify(app2)}, indirizzi per l'app ${JSON.stringify(app17.aperti)}, frasi dette dalla pagina ${app17.detti}`);
   }
 
