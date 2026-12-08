@@ -991,6 +991,79 @@ try {
       (errori21.length ? `; ERRORI: ${errori21.slice(0, 3).join(' ‖ ')}` : ''));
   }
 
+  // ---------- 22: frasi del giorno, preferite, frasi proprie, rimproveri ----------
+  {
+    // Tutte le abitudini delle prove precedenti vanno in archivio: si parte senza nulla da misurare.
+    await db('abitudini?archiviata=eq.false', 'PATCH', { archiviata: true });
+    const oggi22 = g(0);
+    const a22 = await apriPagina(browser, { sessione, percorso: '#/abitudini' });
+    const p22 = a22.pagina;
+    await p22.waitForFunction(() => document.querySelectorAll('.frase-carta blockquote').length === 5, { timeout: 20000 }).catch(() => {});
+    await pausa(p22, 800);
+    const carte = () => p22.$$eval('.frase-carta', (cc) => cc.map((c) => c.innerText.replace(/\s+/g, ' ')));
+    const prima22 = await carte();
+    const fissate = await db(`frasi_del_giorno?giorno=eq.${oggi22}&select=tema,frase_id&order=tema`);
+    const senzaRimprovero = !(await p22.$('.frasi-riquadro .rimprovero'));
+    await foto(p22, '22-frasi-mac');
+    await p22.reload({ waitUntil: 'networkidle0' });
+    await p22.waitForFunction(() => document.querySelectorAll('.frase-carta blockquote').length === 5, { timeout: 20000 }).catch(() => {});
+    const dopoRicarica = await carte();
+    // Preferita
+    await p22.click('.frase-carta .stella[aria-label="Frase preferita: Corpo"]'); await pausa(p22, 600);
+    const preferite22 = await db('frasi_preferite?select=frase_id');
+    const stella = await p22.$eval('.frase-carta .stella[aria-pressed="true"]', (e) => e.textContent).catch(() => '');
+    // Frase propria
+    await clicca(p22, '.frasi-riquadro button', 'Aggiungi una tua frase');
+    await p22.waitForSelector('dialog textarea[name=testo]');
+    await p22.select('dialog select[name=tema]', 'Mente');
+    await p22.type('dialog textarea[name=testo]', 'Frase finta scritta dalla prova.');
+    await p22.type('dialog input[name=autore]', 'Autore finto');
+    await clicca(p22, 'dialog button', 'Aggiungi'); await pausa(p22, 600);
+    const mie22 = await db('frasi_mie?select=tema,testo,autore');
+    const elencoMie = await testo(p22, '.frasi-riquadro details summary').catch(() => '');
+    // Schermata principale: la frase del giorno sotto il saluto
+    const pr22 = await apriPagina(browser, { sessione, conPrincipale: true });
+    await pr22.pagina.waitForSelector('.pr-frase', { timeout: 20000 }).catch(() => {});
+    const fraseMac = await pr22.pagina.$eval('.pr-frase', (e) => e.innerText).catch(() => '');
+    const strabordaPr = await pr22.pagina.evaluate(() => { const g = document.querySelector('.pr-griglia').getBoundingClientRect(); return g.bottom > window.innerHeight + 1 || document.documentElement.scrollWidth > window.innerWidth + 1; });
+    await foto(pr22.pagina, '22-frase-principale-mac');
+    // Abitudine nuova senza spunte negli ultimi 7 giorni: 0% → rimprovero volgare
+    await db('abitudini', 'POST', { nome: 'Corsa finta (prova)', tema: 'Corpo', inizio: g(-10), durata_giorni: 30 });
+    await p22.reload({ waitUntil: 'networkidle0' });
+    await p22.waitForSelector('.frasi-riquadro .rimprovero', { timeout: 15000 }).catch(() => {});
+    const rimprovero22 = await p22.$eval('.frasi-riquadro .rimprovero', (e) => ({ classe: e.className, testo: e.innerText.replace(/\s+/g, ' ') })).catch(() => null);
+    await p22.$eval('.frasi-riquadro', (e) => e.scrollIntoView()); await pausa(p22, 300);
+    await foto(p22, '22-rimprovero-mac');
+    await pr22.pagina.reload({ waitUntil: 'networkidle0' });
+    await pr22.pagina.waitForSelector('.pr-frase.rimprovero', { timeout: 15000 }).catch(() => {});
+    const rimproveroPr = await pr22.pagina.$eval('.pr-frase', (e) => e.className).catch(() => '');
+    await foto(pr22.pagina, '22-rimprovero-principale-mac');
+    const errori22 = [...a22.errori, ...pr22.errori];
+    await a22.contesto.close(); await pr22.contesto.close();
+    // iPhone
+    const t22 = await apriPagina(browser, { sessione, schermo: IPHONE, percorso: '#/abitudini' });
+    await t22.pagina.waitForSelector('.frase-carta blockquote', { timeout: 20000 }).catch(() => {});
+    await t22.pagina.$eval('.frasi-riquadro', (e) => e.scrollIntoView()); await pausa(t22.pagina, 400);
+    const sborda22 = await t22.pagina.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+    await foto(t22.pagina, '22-frasi-iphone');
+    errori22.push(...t22.errori);
+    await t22.contesto.close();
+    const temi22 = ['Business', 'Corpo', 'Mente', 'Produttività', 'Spirito'];
+    const corpo22 = fissate.find((f) => f.tema === 'Corpo')?.frase_id;
+    esito('22', 'Frasi del giorno: una per tema, fissa per tutto il giorno, preferita, frase propria, frase nella schermata principale, rimprovero sotto il 30%',
+      prima22.length === 5 && JSON.stringify(fissate.map((f) => f.tema)) === JSON.stringify(temi22) && fissate.every((f) => /^(co|me|sp|bu|pr)-\d+$/.test(f.frase_id))
+        && JSON.stringify(prima22) === JSON.stringify(dopoRicarica) && senzaRimprovero
+        && preferite22.length === 1 && preferite22[0].frase_id === corpo22 && stella === '★'
+        && mie22.length === 1 && mie22[0].tema === 'Mente' && mie22[0].autore === 'Autore finto' && /Le mie frasi \(1\)/.test(elencoMie)
+        && /«.+»/.test(fraseMac) && !strabordaPr
+        && /volgare/.test(rimprovero22?.classe || '') && /0 su \d+ \(0%\)/.test(rimprovero22?.testo || '') && /rimprovero/.test(rimproveroPr)
+        && !sborda22 && errori22.length === 0,
+      `carte ${JSON.stringify(prima22.map((c) => c.slice(0, 70)))}; fissate ${JSON.stringify(fissate)}; uguali dopo ricarica: ${JSON.stringify(prima22) === JSON.stringify(dopoRicarica)}; ` +
+      `preferite ${JSON.stringify(preferite22)} (stella «${stella}»); mie ${JSON.stringify(mie22)}, «${elencoMie}»; principale «${fraseMac.slice(0, 120)}» (esce dallo schermo: ${strabordaPr}); ` +
+      `rimprovero ${JSON.stringify(rimprovero22)}; principale dopo → «${rimproveroPr}»; iPhone dentro lo schermo: ${!sborda22}` +
+      (errori22.length ? `; ERRORI: ${errori22.slice(0, 3).join(' ‖ ')}` : ''));
+  }
+
   // ---------- 10b: disposizione Mac e iPhone ----------
   const larghezze = async (p) => p.evaluate(() => ({
     barra: getComputedStyle(document.querySelector('.laterale-barra')).position,

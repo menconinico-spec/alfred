@@ -17,6 +17,7 @@ import { daApp, parla } from './voce.js';
 import { avviaCervello } from './cervello.js';
 import { apriConfigura } from './configura.js';
 import { fasciaMacro } from './macro_obiettivi.js';
+import { fraseSchermataPrincipale } from './frasi.js';
 
 let aperta = null; // stato della schermata mentre è aperta
 
@@ -97,6 +98,8 @@ function riempi() {
   const macro = fasciaMacro({ alClic: () => { location.hash = '#/abitudini'; chiudi(); } });
   if (macro && anima) pezzo(macro, 1);
   a.fascia.replaceChildren(...(macro ? [macro] : []));
+  const fr = fraseSchermataPrincipale();
+  a.frase.replaceChildren(...(fr ? [fr] : []));
   a.radice.classList.toggle('con-macro', !!macro);
   const futuri = blocchiFuturi(S.blocchi, adesso).sort((x, y) => new Date(x.inizio) - new Date(y.inizio));
   a.destra.replaceChildren(
@@ -152,6 +155,7 @@ export function apriPrincipale() {
     h('span', { class: 'pr-configura-segno', 'aria-hidden': 'true' }, '⚙'), 'Configura Alfred');
   const destra = h('nav', { class: 'pr-destra', 'aria-label': 'Progetti' });
   const fascia = h('div', { class: 'pr-fascia' });
+  const frase = h('div', { class: 'pr-frase-posto' });
   const radice = h('div', { class: 'principale', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Schermata principale di Alfred' },
     tela,
     h('div', { class: 'pr-griglia' },
@@ -161,14 +165,15 @@ export function apriPrincipale() {
           h('p', { class: 'pr-marchio' }, 'ALFRED'),
           h('h1', {}, f.saluto),
           ora,
-          vocePagina ? h('button', { class: 'pr-ascolta', onclick: () => { if (haVoce(FILE_SALUTO[f.fascia])) suonaVoce(FILE_SALUTO[f.fascia]).then((ok) => { if (!ok) parla(f.frase); }); else parla(f.frase); } }, '▶ Ascolta Alfred') : null),
+          vocePagina ? h('button', { class: 'pr-ascolta', onclick: () => { if (haVoce(FILE_SALUTO[f.fascia])) suonaVoce(FILE_SALUTO[f.fascia]).then((ok) => { if (!ok) parla(f.frase); }); else parla(f.frase); } }, '▶ Ascolta Alfred') : null,
+          frase),
         fascia,
         nucleo,
         h('p', { class: 'pr-suggerimento' }, 'Tocca il cervello per entrare nella gestione · tocca una cartella per aprire il progetto')),
       destra));
   const tasto = (e) => { if (e.key === 'Escape' && !document.querySelector('dialog[open]')) chiudi(); };
   document.body.append(radice);
-  aperta = { radice, sinistra, destra, fascia, riempita: false, impegni: null, inUscita: false, tasto,
+  aperta = { radice, sinistra, destra, fascia, frase, riempita: false, impegni: null, inUscita: false, tasto,
     cervello: avviaCervello(tela, nucleo), orologio: setInterval(segnaOra, 15000) };
   document.addEventListener('keydown', tasto);
   riempi();

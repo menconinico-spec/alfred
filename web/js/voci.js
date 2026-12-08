@@ -17,7 +17,7 @@ export const COMPLIMENTI = [
   'Ottimo lavoro, Signore. La promessa fatta a se stesso è stata mantenuta.',
   'Complimenti, Signore. Pochi arrivano fin qui: lei sì.',
 ];
-/** Frasi del pomodoro: file pomodoro-inizio.mp3 e pomodoro-fine.mp3. */
+/** Frasi del pomodoro: file pomodoro-inizio.mp3 e pomodoro-fine.mp3; dal secondo della sequenza pomodoro-ripartenza.mp3 (se c'è). */
 export const FRASE_INIZIO_POMODORO = 'Inizio del tempo, buon lavoro in focus.';
 export const FRASE_FINE_POMODORO = 'Fine del tempo: riposati, bevi, prendi aria e luce, muoviti. Niente telefono.';
 /** File del saluto per fascia del giorno (come in Alfred.app). */

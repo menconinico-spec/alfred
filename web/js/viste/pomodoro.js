@@ -15,8 +15,11 @@ const imp = () => impostazioni((S.pomodoro_impostazioni || [])[0]);
 const pomodori = () => S.pomodori || [];
 const TITOLO_PAGINA = document.title;
 
-/** Voce registrata, oppure un rintocco (mai una voce meccanica). */
-async function annuncia(file) { if (!(await suonaVoce(file))) rintocco(); }
+/** Voce registrata, oppure un rintocco (mai una voce meccanica). Con più file, il primo che c'è. */
+async function annuncia(...file) {
+  for (const f of file) if (await suonaVoce(f)) return;
+  rintocco();
+}
 
 async function avviaSequenza() {
   const i = imp();
@@ -29,7 +32,7 @@ async function avviaSequenza() {
 async function prossimo(u, inizio) {
   const i = imp();
   await crea('pomodori', nuovoPomodoro({ ...i, minuti_lavoro: u.minuti_lavoro }, { sequenza_id: u.sequenza_id, numero: u.numero + 1, totale: u.totale, inizio }));
-  annuncia('pomodoro-inizio.mp3');
+  annuncia('pomodoro-ripartenza.mp3', 'pomodoro-inizio.mp3'); // dal secondo pomodoro: «Ripartenza del tempo»
 }
 
 let inPasso = false;

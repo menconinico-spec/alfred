@@ -1,0 +1,212 @@
+[
+ {
+  "id": "me-001",
+  "testo": "All'alba, quando ti alzi a fatica, abbi pronto questo pensiero: mi alzo per fare il lavoro dell'uomo.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri V, 1",
+  "livello": 1
+ },
+ {
+  "id": "me-002",
+  "testo": "Gli uomini cercano rifugi in campagna, al mare, sui monti; ma in nessun luogo ci si ritira più tranquilli che nella propria anima.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri IV, 3",
+  "livello": 2
+ },
+ {
+  "id": "me-003",
+  "testo": "Se ti affligge qualcosa di esterno, non è quella cosa a turbarti ma il tuo giudizio su di essa; e cancellarlo dipende da te.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VIII, 47",
+  "livello": 2
+ },
+ {
+  "id": "me-004",
+  "testo": "Scava dentro: dentro c'è la fonte del bene, che può sempre zampillare, se sempre scavi.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VII, 59",
+  "livello": 3
+ },
+ {
+  "id": "me-005",
+  "testo": "Compi ogni azione come se fosse l'ultima della tua vita.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri II, 5",
+  "livello": 2
+ },
+ {
+  "id": "me-006",
+  "testo": "Basta discutere su come debba essere un uomo buono: siilo.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri X, 16",
+  "livello": 1
+ },
+ {
+  "id": "me-007",
+  "testo": "L'ostacolo all'azione fa avanzare l'azione. Ciò che sbarra la strada diventa la strada.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri V, 20",
+  "livello": 2
+ },
+ {
+  "id": "me-008",
+  "testo": "Delle cose, alcune dipendono da noi, altre no.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 1",
+  "livello": 1
+ },
+ {
+  "id": "me-009",
+  "testo": "Non sono le cose a turbare gli uomini, ma i giudizi che essi danno delle cose.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 5",
+  "livello": 1
+ },
+ {
+  "id": "me-010",
+  "testo": "Non chiedere che le cose vadano come vuoi tu: vogli che vadano come vanno, e sarai sereno.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 8",
+  "livello": 2
+ },
+ {
+  "id": "me-011",
+  "testo": "Nessuna grande cosa nasce all'improvviso, nemmeno il grappolo d'uva o il fico. Se mi dici che vuoi un fico, ti rispondo: ci vuole tempo.",
+  "autore": "Epitteto",
+  "fonte": "Diatribe I, 15",
+  "livello": 1
+ },
+ {
+  "id": "me-012",
+  "testo": "Fino a quando rimanderai di ritenerti degno delle cose migliori?",
+  "autore": "Epitteto",
+  "fonte": "Manuale 51",
+  "livello": 2
+ },
+ {
+  "id": "me-013",
+  "testo": "Rivendica te stesso a te stesso. Tutto, Lucilio, è degli altri: solo il tempo è nostro.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 1, 1-3",
+  "livello": 1
+ },
+ {
+  "id": "me-014",
+  "testo": "Non abbiamo poco tempo: ne perdiamo molto.",
+  "autore": "Seneca",
+  "fonte": "La brevità della vita 1, 3",
+  "livello": 1
+ },
+ {
+  "id": "me-015",
+  "testo": "La filosofia non sta nelle parole, ma nei fatti.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 16, 3",
+  "livello": 2
+ },
+ {
+  "id": "me-016",
+  "testo": "Sono più le cose che ci spaventano di quelle che ci schiacciano, e soffriamo più nell'immaginazione che nella realtà.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 13, 4",
+  "livello": 1
+ },
+ {
+  "id": "me-017",
+  "testo": "Nessun vento è favorevole per chi non sa in quale porto vuole andare.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 71, 3",
+  "livello": 1
+ },
+ {
+  "id": "me-018",
+  "testo": "Il fuoco mette alla prova l'oro, la sventura gli uomini forti.",
+  "autore": "Seneca",
+  "fonte": "La provvidenza 5, 10",
+  "livello": 2
+ },
+ {
+  "id": "me-019",
+  "testo": "Devi cambiare animo, non cielo.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 28, 1",
+  "livello": 2
+ },
+ {
+  "id": "me-020",
+  "testo": "Diventiamo giusti compiendo azioni giuste, temperanti compiendo azioni temperanti, coraggiosi compiendo azioni coraggiose.",
+  "autore": "Aristotele",
+  "fonte": "Etica Nicomachea II, 1",
+  "livello": 1
+ },
+ {
+  "id": "me-021",
+  "testo": "Una rondine non fa primavera, né un solo giorno: così un solo giorno o un breve tempo non rendono un uomo felice.",
+  "autore": "Aristotele",
+  "fonte": "Etica Nicomachea I, 7",
+  "livello": 2
+ },
+ {
+  "id": "me-022",
+  "testo": "Una vita senza ricerca non è degna di essere vissuta.",
+  "autore": "Socrate",
+  "fonte": "Platone, Apologia di Socrate 38a",
+  "livello": 2
+ },
+ {
+  "id": "me-023",
+  "testo": "Conosci te stesso.",
+  "autore": "Iscrizione del tempio di Apollo",
+  "fonte": "Delfi",
+  "livello": 1
+ },
+ {
+  "id": "me-024",
+  "testo": "Il carattere dell'uomo è il suo destino.",
+  "autore": "Eraclito",
+  "fonte": "frammento 119",
+  "livello": 3
+ },
+ {
+  "id": "me-025",
+  "testo": "Tutte le cose eccelse sono tanto difficili quanto rare.",
+  "autore": "Baruch Spinoza",
+  "fonte": "Etica V, proposizione 42, scolio",
+  "livello": 3
+ },
+ {
+  "id": "me-026",
+  "testo": "Tutta l'infelicità degli uomini deriva da una sola cosa: non saper restare tranquilli in una stanza.",
+  "autore": "Blaise Pascal",
+  "fonte": "Pensieri 139 (Brunschvicg)",
+  "livello": 3
+ },
+ {
+  "id": "me-027",
+  "testo": "Filosofare è imparare a morire.",
+  "autore": "Michel de Montaigne",
+  "fonte": "Saggi I, 20",
+  "livello": 3
+ },
+ {
+  "id": "me-028",
+  "testo": "All'uomo si può togliere tutto tranne l'ultima delle libertà: scegliere il proprio atteggiamento in qualsiasi circostanza.",
+  "autore": "Viktor Frankl",
+  "fonte": "Uno psicologo nei lager (1946)",
+  "livello": 3
+ },
+ {
+  "id": "me-029",
+  "testo": "Cogli l'attimo, confidando il meno possibile nel domani.",
+  "autore": "Orazio",
+  "fonte": "Odi I, 11",
+  "livello": 1
+ },
+ {
+  "id": "me-030",
+  "testo": "Chi ha cominciato è a metà dell'opera: osa essere saggio.",
+  "autore": "Orazio",
+  "fonte": "Epistole I, 2, 40",
+  "livello": 1
+ }
+]

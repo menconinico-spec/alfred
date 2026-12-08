@@ -769,3 +769,23 @@ button.macro-carta:hover, button.macro-carta:focus-visible { border-color: var(-
 .pomodoro-centro .azioni { justify-content: center; flex-wrap: wrap; }
 .pomodoro-tempi summary { cursor: pointer; color: var(--testo-tenue); }
 .campo-tempo { display: flex; flex-direction: column; gap: .25rem; font-size: .88rem; }
+
+/* frasi del giorno e rimproveri (pagina Abitudini e schermata principale) */
+.frasi-griglia { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .6rem; margin: .5rem 0; }
+.frase-carta { position: relative; margin: 0; padding: .7rem 2.2rem .7rem .8rem; border: 1px solid var(--bordo); border-radius: var(--raggio); background: var(--superficie-2); display: flex; flex-direction: column; gap: .35rem; min-width: 0; }
+.frase-tema { margin: 0; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accento); }
+.frase-livello { text-transform: none; letter-spacing: 0; color: var(--testo-tenue); }
+.frase-carta blockquote { margin: 0; font-style: italic; line-height: 1.4; overflow-wrap: anywhere; }
+.frase-carta figcaption { font-size: .85rem; color: var(--testo-tenue); }
+.frase-carta .stella { position: absolute; top: .3rem; right: .3rem; font-size: 1.15rem; }
+.frase-carta .stella.attiva { color: var(--accento); }
+.rimprovero { margin: .4rem 0; padding: .6rem .8rem; border-radius: var(--raggio); border: 1px solid; line-height: 1.4; }
+.rimprovero.duro { border-color: #d98b2b; background: #2a1a05; color: #ffd9a3; }
+.rimprovero.volgare { border-color: #d9443b; background: #2a0a08; color: #ffc2bd; }
+.rimprovero small { color: inherit; opacity: .75; }
+.mie-frasi { list-style: none; padding: 0; margin: .4rem 0 0; display: flex; flex-direction: column; gap: .3rem; }
+.mie-frasi li { display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
+.pr-frase-posto { max-width: min(36rem, 92vw); margin: 8px auto 0; }
+.pr-frase { margin: 0; font-size: 15px; font-style: italic; color: #e8dfc4; line-height: 1.35; }
+.pr-frase small { font-style: normal; color: var(--oro); }
+.pr-frase.rimprovero { font-style: normal; text-shadow: none; }

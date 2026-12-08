@@ -1,0 +1,212 @@
+[
+ {
+  "id": "bu-001",
+  "testo": "Lo scopo di un'impresa è creare un cliente.",
+  "autore": "Peter Drucker",
+  "fonte": "The Practice of Management (1954)",
+  "livello": 1
+ },
+ {
+  "id": "bu-002",
+  "testo": "Non c'è niente di così inutile come fare con grande efficienza ciò che non andrebbe fatto affatto.",
+  "autore": "Peter Drucker",
+  "fonte": "Harvard Business Review, 1963",
+  "livello": 2
+ },
+ {
+  "id": "bu-003",
+  "testo": "Siate timorosi quando gli altri sono avidi, e avidi quando gli altri sono timorosi.",
+  "autore": "Warren Buffett",
+  "fonte": "lettera agli azionisti di Berkshire Hathaway, 1986",
+  "livello": 2
+ },
+ {
+  "id": "bu-004",
+  "testo": "È molto meglio comprare un'azienda meravigliosa a un prezzo equo che un'azienda qualunque a un prezzo meraviglioso.",
+  "autore": "Warren Buffett",
+  "fonte": "lettera agli azionisti di Berkshire Hathaway, 1989",
+  "livello": 2
+ },
+ {
+  "id": "bu-005",
+  "testo": "Il prezzo è quello che paghi. Il valore è quello che ottieni.",
+  "autore": "Warren Buffett",
+  "fonte": "lettera agli azionisti di Berkshire Hathaway, 2008",
+  "livello": 2
+ },
+ {
+  "id": "bu-006",
+  "testo": "Siate affamati. Siate folli.",
+  "autore": "Steve Jobs",
+  "fonte": "discorso all'Università di Stanford, 2005",
+  "livello": 1
+ },
+ {
+  "id": "bu-007",
+  "testo": "Il vostro tempo è limitato: non sprecatelo vivendo la vita di qualcun altro.",
+  "autore": "Steve Jobs",
+  "fonte": "discorso all'Università di Stanford, 2005",
+  "livello": 1
+ },
+ {
+  "id": "bu-008",
+  "testo": "Non potete unire i puntini guardando avanti; potete unirli solo guardando indietro. Dovete fidarvi che si uniranno nel vostro futuro.",
+  "autore": "Steve Jobs",
+  "fonte": "discorso all'Università di Stanford, 2005",
+  "livello": 2
+ },
+ {
+  "id": "bu-009",
+  "testo": "Molto spesso la gente non sa cosa vuole finché non glielo mostri.",
+  "autore": "Steve Jobs",
+  "fonte": "intervista a BusinessWeek, 1998",
+  "livello": 2
+ },
+ {
+  "id": "bu-010",
+  "testo": "Il Giorno 2 è immobilità, seguita dall'irrilevanza, seguita da un declino lento e doloroso, seguito dalla morte. Per questo è sempre il Giorno 1.",
+  "autore": "Jeff Bezos",
+  "fonte": "lettera agli azionisti di Amazon, 2016",
+  "livello": 3
+ },
+ {
+  "id": "bu-011",
+  "testo": "Ci concentreremo senza sosta sui nostri clienti.",
+  "autore": "Jeff Bezos",
+  "fonte": "lettera agli azionisti di Amazon, 1997",
+  "livello": 1
+ },
+ {
+  "id": "bu-012",
+  "testo": "Quando una cosa è abbastanza importante, la fai anche se le probabilità non sono a tuo favore.",
+  "autore": "Elon Musk",
+  "fonte": "intervista a 60 Minutes, CBS, 2014",
+  "livello": 1
+ },
+ {
+  "id": "bu-013",
+  "testo": "La perseveranza è molto importante. Non dovresti arrenderti a meno che tu non sia costretto.",
+  "autore": "Elon Musk",
+  "fonte": "intervista a 60 Minutes, CBS, 2014",
+  "livello": 1
+ },
+ {
+  "id": "bu-014",
+  "testo": "Non è dalla benevolenza del macellaio, del birraio o del fornaio che ci aspettiamo il nostro pranzo, ma dalla cura che essi hanno per il proprio interesse.",
+  "autore": "Adam Smith",
+  "fonte": "La ricchezza delle nazioni I, 2",
+  "livello": 3
+ },
+ {
+  "id": "bu-015",
+  "testo": "Conosci il nemico e conosci te stesso: in cento battaglie non correrai mai pericolo.",
+  "autore": "Sun Tzu",
+  "fonte": "L'arte della guerra III",
+  "livello": 2
+ },
+ {
+  "id": "bu-016",
+  "testo": "I guerrieri vittoriosi prima vincono e poi vanno in guerra; gli sconfitti prima vanno in guerra e poi cercano di vincere.",
+  "autore": "Sun Tzu",
+  "fonte": "L'arte della guerra IV",
+  "livello": 3
+ },
+ {
+  "id": "bu-017",
+  "testo": "Non è cosa più difficile a trattare, né più dubbia a riuscire, né più pericolosa a maneggiare, che farsi capo a introdurre nuovi ordini.",
+  "autore": "Niccolò Machiavelli",
+  "fonte": "Il Principe VI",
+  "livello": 3
+ },
+ {
+  "id": "bu-018",
+  "testo": "La fortuna è arbitra della metà delle azioni nostre, ma ne lascia governare l'altra metà, o poco meno, a noi.",
+  "autore": "Niccolò Machiavelli",
+  "fonte": "Il Principe XXV",
+  "livello": 2
+ },
+ {
+  "id": "bu-019",
+  "testo": "Ricorda che il tempo è denaro.",
+  "autore": "Benjamin Franklin",
+  "fonte": "Consigli a un giovane commerciante (1748)",
+  "livello": 1
+ },
+ {
+  "id": "bu-020",
+  "testo": "I clienti più insoddisfatti sono la tua più grande fonte di apprendimento.",
+  "autore": "Bill Gates",
+  "fonte": "Business @ the Speed of Thought (1999)",
+  "livello": 2
+ },
+ {
+  "id": "bu-021",
+  "testo": "Se non ti vergogni della prima versione del tuo prodotto, l'hai lanciato troppo tardi.",
+  "autore": "Reid Hoffman",
+  "fonte": "fondatore di LinkedIn, massima ripresa nei suoi scritti",
+  "livello": 2
+ },
+ {
+  "id": "bu-022",
+  "testo": "Fate cose che non scalano.",
+  "autore": "Paul Graham",
+  "fonte": "saggio «Do Things That Don't Scale» (2013)",
+  "livello": 2
+ },
+ {
+  "id": "bu-023",
+  "testo": "Fai qualcosa che la gente vuole.",
+  "autore": "Paul Graham",
+  "fonte": "motto di Y Combinator",
+  "livello": 1
+ },
+ {
+  "id": "bu-024",
+  "testo": "Non è povero chi ha poco, ma chi desidera di più.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 2, 6",
+  "livello": 2
+ },
+ {
+  "id": "bu-025",
+  "testo": "Chi fa da sé fa per tre.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "bu-026",
+  "testo": "Il buono è nemico dell'ottimo.",
+  "autore": "Jim Collins",
+  "fonte": "Good to Great (2001)",
+  "livello": 2
+ },
+ {
+  "id": "bu-027",
+  "testo": "Solo i paranoici sopravvivono.",
+  "autore": "Andy Grove",
+  "fonte": "Only the Paranoid Survive (1996)",
+  "livello": 2
+ },
+ {
+  "id": "bu-028",
+  "testo": "Il modo più sicuro per ottenere ciò che vuoi è meritarlo.",
+  "autore": "Charlie Munger",
+  "fonte": "discorso alla University of Southern California, 2007",
+  "livello": 2
+ },
+ {
+  "id": "bu-029",
+  "testo": "Invertire, invertire sempre: molti problemi si risolvono meglio partendo dalla fine.",
+  "autore": "Charlie Munger",
+  "fonte": "massima del matematico Carl Jacobi, ripetuta da Munger",
+  "livello": 3
+ },
+ {
+  "id": "bu-030",
+  "testo": "Muoviti in fretta e rompi le cose.",
+  "autore": "Mark Zuckerberg",
+  "fonte": "motto interno di Facebook fino al 2014",
+  "livello": 1
+ }
+]

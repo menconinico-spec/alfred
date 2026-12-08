@@ -9,6 +9,7 @@ import {
 import { riquadroMacro } from './macro_obiettivi.js';
 import { riquadroScheda, moduloScheda, schedeAttive, inScheda, allineaScheda } from './schede.js';
 import { riquadroTitoli, titoloDellAbitudine } from './titoli.js';
+import { riquadroFrasi } from './frasi.js';
 import { TEMI } from '../macro_obiettivi.js';
 import { DURATE, DURATA_PREDEFINITA, triggerSuggerito, sequenza, inCalendario, orarioTesto, ora } from '../schede.js';
 
@@ -91,6 +92,7 @@ export function vistaAbitudini() {
         h('button', { class: 'primario', onclick: () => apriModulo(null) }, '+ Nuova abitudine'))),
     riquadroMacro(),
     riquadroTitoli(),
+    riquadroFrasi(),
     striscia,
     h('p', { class: 'nota' }, futuro ? `${giornoTesto(giorno)}: giorno futuro, non si può ancora registrare.`
       : (c.totale ? `${giorno === oggi ? 'Oggi' : giornoTesto(giorno)}: ${c.fatte} su ${c.totale} fatte.` : `${giorno === oggi ? 'Oggi' : giornoTesto(giorno)}: nessuna abitudine prevista.`)),

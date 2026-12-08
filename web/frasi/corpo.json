@@ -1,0 +1,212 @@
+[
+ {
+  "id": "co-001",
+  "testo": "Bisogna pregare che ci sia una mente sana in un corpo sano.",
+  "autore": "Giovenale",
+  "fonte": "Satire X, 356",
+  "livello": 1
+ },
+ {
+  "id": "co-002",
+  "testo": "È una vergogna invecchiare per trascuratezza prima di aver visto quanto il proprio corpo può diventare bello e forte.",
+  "autore": "Socrate",
+  "fonte": "Senofonte, Memorabili III, 12",
+  "livello": 1
+ },
+ {
+  "id": "co-003",
+  "testo": "Ci sono esercizi facili e brevi che sciolgono subito il corpo e fanno risparmiare tempo.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 15, 4",
+  "livello": 1
+ },
+ {
+  "id": "co-004",
+  "testo": "Qualunque cosa farai, torna presto dal corpo all'animo.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 15, 5",
+  "livello": 2
+ },
+ {
+  "id": "co-005",
+  "testo": "È segno di natura poco nobile dedicare troppo tempo alle cose del corpo: vanno fatte di passaggio, e tutta la cura vada alla mente.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 41",
+  "livello": 3
+ },
+ {
+  "id": "co-006",
+  "testo": "Non è un corpo buono a rendere buona l'anima, ma un'anima buona a rendere il corpo il migliore possibile.",
+  "autore": "Platone",
+  "fonte": "Repubblica III, 403d",
+  "livello": 3
+ },
+ {
+  "id": "co-007",
+  "testo": "Vuoi vincere a Olimpia? Allora devi stare alle regole: mangiare per necessità, astenerti dai dolci, allenarti all'ora stabilita, col caldo e col freddo.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 29",
+  "livello": 2
+ },
+ {
+  "id": "co-008",
+  "testo": "Nessun essere umano ha limiti.",
+  "autore": "Eliud Kipchoge",
+  "fonte": "dopo la maratona sotto le due ore, Vienna 2019",
+  "livello": 1
+ },
+ {
+  "id": "co-009",
+  "testo": "Solo chi è disciplinato è libero. Chi non ha disciplina è schiavo dei suoi umori e delle sue passioni.",
+  "autore": "Eliud Kipchoge",
+  "fonte": "interviste del 2016",
+  "livello": 2
+ },
+ {
+  "id": "co-010",
+  "testo": "La fatica ci rende tutti codardi.",
+  "autore": "Vince Lombardi",
+  "fonte": "discorso «What It Takes to Be Number One»",
+  "livello": 1
+ },
+ {
+  "id": "co-011",
+  "testo": "L'importante nella vita non è il trionfo ma la lotta; l'essenziale non è aver vinto ma essersi battuti bene.",
+  "autore": "Pierre de Coubertin",
+  "fonte": "discorso di Londra, 1908 (credo olimpico)",
+  "livello": 1
+ },
+ {
+  "id": "co-012",
+  "testo": "Più veloce, più in alto, più forte.",
+  "autore": "Henri Didon",
+  "fonte": "motto proposto per i Giochi olimpici",
+  "livello": 1
+ },
+ {
+  "id": "co-013",
+  "testo": "Chi va piano va sano e va lontano.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "co-014",
+  "testo": "Ti stupisci che le malattie siano innumerevoli? Conta i cuochi.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 95, 23",
+  "livello": 2
+ },
+ {
+  "id": "co-015",
+  "testo": "Gli altri vivono per mangiare; io mangio per vivere.",
+  "autore": "Socrate",
+  "fonte": "Diogene Laerzio, Vite dei filosofi II, 34",
+  "livello": 1
+ },
+ {
+  "id": "co-016",
+  "testo": "Bisogna aver cura della salute, fare esercizi moderati, prendere cibo e bevande quanto basta a ristorare le forze, non a opprimerle.",
+  "autore": "Cicerone",
+  "fonte": "Cato maior de senectute 36",
+  "livello": 1
+ },
+ {
+  "id": "co-017",
+  "testo": "Gli esercizi eccessivi o insufficienti rovinano la forza; così cibo e bevande, troppi o troppo pochi, rovinano la salute, mentre nella giusta misura la producono, la accrescono e la conservano.",
+  "autore": "Aristotele",
+  "fonte": "Etica Nicomachea II, 2",
+  "livello": 2
+ },
+ {
+  "id": "co-018",
+  "testo": "Non si muova l'anima senza il corpo, né il corpo senza l'anima.",
+  "autore": "Platone",
+  "fonte": "Timeo 88b",
+  "livello": 3
+ },
+ {
+  "id": "co-019",
+  "testo": "Solo i pensieri che vengono camminando hanno valore.",
+  "autore": "Friedrich Nietzsche",
+  "fonte": "Crepuscolo degli idoli, Massime e frecce 34",
+  "livello": 2
+ },
+ {
+  "id": "co-020",
+  "testo": "C'è più ragione nel tuo corpo che nella tua migliore sapienza.",
+  "autore": "Friedrich Nietzsche",
+  "fonte": "Così parlò Zarathustra, «Dei dispregiatori del corpo»",
+  "livello": 3
+ },
+ {
+  "id": "co-021",
+  "testo": "Più il corpo è debole, più comanda; più è forte, più obbedisce.",
+  "autore": "Jean-Jacques Rousseau",
+  "fonte": "Emilio, libro I",
+  "livello": 2
+ },
+ {
+  "id": "co-022",
+  "testo": "Soprattutto non perdere la voglia di camminare: io ogni giorno cammino fino a raggiungere uno stato di benessere e mi lascio alle spalle ogni malattia.",
+  "autore": "Søren Kierkegaard",
+  "fonte": "lettera a Henriette Lund, 1847",
+  "livello": 1
+ },
+ {
+  "id": "co-023",
+  "testo": "Tutti hanno un piano finché non prendono un pugno in faccia.",
+  "autore": "Mike Tyson",
+  "fonte": "intervista prima dell'incontro con Tyrell Biggs, 1987",
+  "livello": 1
+ },
+ {
+  "id": "co-024",
+  "testo": "Se vuoi correre, corri un miglio. Se vuoi vivere un'altra vita, corri una maratona.",
+  "autore": "Emil Zátopek",
+  "fonte": "citato da Christopher McDougall, Born to Run (2009)",
+  "livello": 1
+ },
+ {
+  "id": "co-025",
+  "testo": "Il mattino ha l'oro in bocca.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "co-026",
+  "testo": "Presto a letto e presto alzato rende l'uomo sano, ricco e saggio.",
+  "autore": "Benjamin Franklin",
+  "fonte": "Poor Richard's Almanack, 1735",
+  "livello": 1
+ },
+ {
+  "id": "co-027",
+  "testo": "Se vuoi star sano, osserva questa norma: non mangiar senza voglia, e cena leve; mastica bene, e quel che in te riceve sia ben cotto e di semplice forma.",
+  "autore": "Leonardo da Vinci",
+  "fonte": "Codice Windsor",
+  "livello": 2
+ },
+ {
+  "id": "co-028",
+  "testo": "L'esercizio è di due tipi, del corpo e dell'anima: l'uno senza l'altro è incompleto.",
+  "autore": "Diogene di Sinope",
+  "fonte": "Diogene Laerzio, Vite dei filosofi VI, 70",
+  "livello": 2
+ },
+ {
+  "id": "co-029",
+  "testo": "Ho sbagliato più di novemila tiri nella mia carriera. Ho perso quasi trecento partite. Ho fallito più e più volte: per questo ho successo.",
+  "autore": "Michael Jordan",
+  "fonte": "spot «Failure», 1997",
+  "livello": 1
+ },
+ {
+  "id": "co-030",
+  "testo": "Chi dorme non piglia pesci.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ }
+]

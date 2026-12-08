@@ -1,0 +1,212 @@
+[
+ {
+  "id": "pr-001",
+  "testo": "Alcuni momenti ci vengono sottratti, altri rubati, altri ancora ci scivolano via.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 1, 1",
+  "livello": 2
+ },
+ {
+  "id": "pr-002",
+  "testo": "Mentre si rimanda, la vita passa.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 1, 2",
+  "livello": 1
+ },
+ {
+  "id": "pr-003",
+  "testo": "Tieni stretta ogni ora.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 1, 2",
+  "livello": 1
+ },
+ {
+  "id": "pr-004",
+  "testo": "Il lavoro si espande fino a occupare tutto il tempo disponibile per completarlo.",
+  "autore": "Cyril Northcote Parkinson",
+  "fonte": "The Economist, 1955",
+  "livello": 1
+ },
+ {
+  "id": "pr-005",
+  "testo": "Una vita profonda è una vita buona.",
+  "autore": "Cal Newport",
+  "fonte": "Deep Work (2016)",
+  "livello": 2
+ },
+ {
+  "id": "pr-006",
+  "testo": "La capacità di lavorare in profondità diventa sempre più rara proprio mentre diventa sempre più preziosa.",
+  "autore": "Cal Newport",
+  "fonte": "Deep Work (2016)",
+  "livello": 1
+ },
+ {
+  "id": "pr-007",
+  "testo": "La mente serve ad avere idee, non a conservarle.",
+  "autore": "David Allen",
+  "fonte": "Getting Things Done",
+  "livello": 1
+ },
+ {
+  "id": "pr-008",
+  "testo": "Ciò che è importante raramente è urgente, e ciò che è urgente raramente è importante.",
+  "autore": "Dwight D. Eisenhower",
+  "fonte": "discorso alla Northwestern University, 1954",
+  "livello": 1
+ },
+ {
+  "id": "pr-009",
+  "testo": "Non sali al livello dei tuoi obiettivi: scendi al livello dei tuoi sistemi.",
+  "autore": "James Clear",
+  "fonte": "Atomic Habits (2018)",
+  "livello": 1
+ },
+ {
+  "id": "pr-010",
+  "testo": "Ogni azione che compi è un voto per il tipo di persona che vuoi diventare.",
+  "autore": "James Clear",
+  "fonte": "Atomic Habits (2018)",
+  "livello": 2
+ },
+ {
+  "id": "pr-011",
+  "testo": "Le abitudini sono l'interesse composto del miglioramento personale.",
+  "autore": "James Clear",
+  "fonte": "Atomic Habits (2018)",
+  "livello": 2
+ },
+ {
+  "id": "pr-012",
+  "testo": "Mangia prima la rana: fai per prima la cosa più difficile.",
+  "autore": "Brian Tracy",
+  "fonte": "Eat That Frog! (2001)",
+  "livello": 1
+ },
+ {
+  "id": "pr-013",
+  "testo": "Affrettati lentamente.",
+  "autore": "Augusto",
+  "fonte": "Svetonio, Vita di Augusto 25",
+  "livello": 2
+ },
+ {
+  "id": "pr-014",
+  "testo": "La vita è breve, l'arte è lunga, l'occasione fugace.",
+  "autore": "Ippocrate",
+  "fonte": "Aforismi I, 1",
+  "livello": 2
+ },
+ {
+  "id": "pr-015",
+  "testo": "Omai convien che tu così ti spoltre, ché, seggendo in piuma, in fama non si vien, né sotto coltre.",
+  "autore": "Dante Alighieri",
+  "fonte": "Inferno XXIV, 46-48",
+  "livello": 2
+ },
+ {
+  "id": "pr-016",
+  "testo": "Fatti non foste a viver come bruti, ma per seguir virtute e canoscenza.",
+  "autore": "Dante Alighieri",
+  "fonte": "Inferno XXVI, 119-120",
+  "livello": 3
+ },
+ {
+  "id": "pr-017",
+  "testo": "Ami la vita? Allora non sprecare il tempo, perché è la materia di cui la vita è fatta.",
+  "autore": "Benjamin Franklin",
+  "fonte": "Poor Richard's Almanack, 1746",
+  "livello": 1
+ },
+ {
+  "id": "pr-018",
+  "testo": "Non rimandare a domani quello che puoi fare oggi.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "pr-019",
+  "testo": "Siamo ciò che facciamo ripetutamente. L'eccellenza, dunque, non è un atto ma un'abitudine.",
+  "autore": "Will Durant",
+  "fonte": "riassumendo Aristotele, The Story of Philosophy (1926)",
+  "livello": 1
+ },
+ {
+  "id": "pr-020",
+  "testo": "Le persone efficaci non partono dai compiti: partono dal loro tempo.",
+  "autore": "Peter Drucker",
+  "fonte": "The Effective Executive (1967), cap. 2",
+  "livello": 2
+ },
+ {
+  "id": "pr-021",
+  "testo": "Se c'è un segreto dell'efficacia, è la concentrazione.",
+  "autore": "Peter Drucker",
+  "fonte": "The Effective Executive (1967), cap. 5",
+  "livello": 2
+ },
+ {
+  "id": "pr-022",
+  "testo": "Fai prima le cose più importanti, e una alla volta.",
+  "autore": "Peter Drucker",
+  "fonte": "The Effective Executive (1967), cap. 5",
+  "livello": 1
+ },
+ {
+  "id": "pr-023",
+  "testo": "Essere occupati è una forma di pigrizia: pigrizia nel pensare e azione senza criterio.",
+  "autore": "Tim Ferriss",
+  "fonte": "The 4-Hour Workweek (2007)",
+  "livello": 2
+ },
+ {
+  "id": "pr-024",
+  "testo": "Fai poche cose, se vuoi essere sereno.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri IV, 24 (citando Democrito)",
+  "livello": 2
+ },
+ {
+  "id": "pr-025",
+  "testo": "I momenti migliori della vita di solito arrivano quando corpo o mente sono spinti al limite, in uno sforzo volontario per compiere qualcosa di difficile e che vale la pena.",
+  "autore": "Mihaly Csikszentmihalyi",
+  "fonte": "Flow (1990)",
+  "livello": 3
+ },
+ {
+  "id": "pr-026",
+  "testo": "Lavora come un dannato: ottanta, cento ore a settimana, ogni settimana. Così migliorano le probabilità di successo.",
+  "autore": "Elon Musk",
+  "fonte": "discorso alla University of Southern California, 2014",
+  "livello": 3
+ },
+ {
+  "id": "pr-027",
+  "testo": "Sì come una giornata bene spesa dà lieto dormire, così una vita bene usata dà lieto morire.",
+  "autore": "Leonardo da Vinci",
+  "fonte": "Codice Trivulziano",
+  "livello": 2
+ },
+ {
+  "id": "pr-028",
+  "testo": "Un viaggio di mille miglia comincia con un singolo passo.",
+  "autore": "Lao Tzu",
+  "fonte": "Tao Te Ching 64",
+  "livello": 1
+ },
+ {
+  "id": "pr-029",
+  "testo": "La goccia scava la pietra.",
+  "autore": "Ovidio",
+  "fonte": "Epistulae ex Ponto IV, 10, 5",
+  "livello": 1
+ },
+ {
+  "id": "pr-030",
+  "testo": "Ma fugge intanto, fugge il tempo che non torna.",
+  "autore": "Virgilio",
+  "fonte": "Georgiche III, 284",
+  "livello": 2
+ }
+]

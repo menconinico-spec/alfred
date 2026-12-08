@@ -18,6 +18,7 @@ import { apriPrincipale, aggiornaPrincipale, principaleDovuta } from './viste/pr
 import { controllaTitoli } from './viste/titoli.js';
 import { preparaVoci, sbloccaAlPrimoTocco } from './voci.js';
 import { avviaOrologioPomodoro } from './viste/pomodoro.js';
+import { caricaFrasi } from './viste/frasi.js';
 
 const radice = document.getElementById('alfred');
 let sessione = null;
@@ -220,6 +221,7 @@ async function avvia() {
   preparaVoci();
   controllaTitoli();
   avviaOrologioPomodoro();
+  caricaFrasi();
 }
 
 alCambio(disegna);

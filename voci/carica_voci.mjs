@@ -24,6 +24,7 @@ export const FILE = [
   ...Array.from({ length: 10 }, (_, i) => [`Complimento ${i + 1}.mp3`, `complimento-${i + 1}.mp3`]),
   ['Inizio del tempo.mp3', 'pomodoro-inizio.mp3'],
   ['Fine del tempo.mp3', 'pomodoro-fine.mp3'],
+  ['Ripartenza del tempo.mp3', 'pomodoro-ripartenza.mp3'], // dal secondo pomodoro della sequenza in poi
 ];
 
 const elenco = await (await fetch(`${URL_SB}/auth/v1/admin/users?per_page=200`, { headers: servizio })).json();

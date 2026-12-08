@@ -57,6 +57,8 @@ Aggiornato: 29 novembre 2026. Descrive solo ciò che esiste. Dove una misura non
 
 Il codice è pubblico su GitHub. Non contiene chiavi segrete né dati personali; prima di ogni salvataggio c'è un controllo. Contiene l'indirizzo dell'archivio e la chiave pubblica.
 
+Le frasi del giorno di base (`web/frasi/*.json`) sono citazioni pubbliche e stanno nel codice; le frasi scritte dall'utilizzatore e le sue preferite stanno solo nell'archivio. Per 5 giorni dall'8 dicembre 2026 un'automazione sul Mac (`../automazioni/frasi_quotidiane/`, fuori dal codice pubblico) fa salvataggi e invii da sola: salva SOLO la cartella `web/frasi` e solo se le prove riescono; Claude in quel lavoro può leggere e scrivere file e cercare in rete, ma l'unico comando che può lanciare è `npm run prove`. Se cambia file fuori da `web/frasi`, quei file non vengono salvati e il diario lo segnala.
+
 ## Rischi residui
 
 - Chi entra nell'account Google dell'utilizzatore entra anche in Alfred.

@@ -1,0 +1,212 @@
+[
+ {
+  "id": "sp-001",
+  "testo": "Non preoccupatevi del domani, perché il domani si preoccuperà di sé stesso. A ciascun giorno basta la sua pena.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 6, 34",
+  "livello": 1
+ },
+ {
+  "id": "sp-002",
+  "testo": "Venite a me, voi tutti che siete stanchi e oppressi, e io vi darò riposo.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 11, 28",
+  "livello": 1
+ },
+ {
+  "id": "sp-003",
+  "testo": "Chiedete e vi sarà dato; cercate e troverete; bussate e vi sarà aperto.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 7, 7",
+  "livello": 1
+ },
+ {
+  "id": "sp-004",
+  "testo": "Beati i puri di cuore, perché vedranno Dio.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 5, 8",
+  "livello": 2
+ },
+ {
+  "id": "sp-005",
+  "testo": "Vegliate e pregate, per non entrare in tentazione: lo spirito è pronto, ma la carne è debole.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 26, 41",
+  "livello": 2
+ },
+ {
+  "id": "sp-006",
+  "testo": "Conoscerete la verità, e la verità vi farà liberi.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 8, 32",
+  "livello": 1
+ },
+ {
+  "id": "sp-007",
+  "testo": "Io sono la vite, voi i tralci. Chi rimane in me, e io in lui, porta molto frutto, perché senza di me non potete far nulla.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 15, 5",
+  "livello": 2
+ },
+ {
+  "id": "sp-008",
+  "testo": "Vi lascio la pace, vi do la mia pace. Non sia turbato il vostro cuore e non abbia timore.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 14, 27",
+  "livello": 1
+ },
+ {
+  "id": "sp-009",
+  "testo": "Nulla è impossibile a Dio.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 1, 37",
+  "livello": 1
+ },
+ {
+  "id": "sp-010",
+  "testo": "Tutto posso in colui che mi dà la forza.",
+  "autore": "Lettera ai Filippesi",
+  "fonte": "Fil 4, 13",
+  "livello": 1
+ },
+ {
+  "id": "sp-011",
+  "testo": "Non angustiatevi per nulla, ma in ogni cosa fate presenti a Dio le vostre richieste con preghiere, suppliche e ringraziamenti.",
+  "autore": "Lettera ai Filippesi",
+  "fonte": "Fil 4, 6",
+  "livello": 2
+ },
+ {
+  "id": "sp-012",
+  "testo": "Siate sempre lieti, pregate senza interruzione, in ogni cosa rendete grazie.",
+  "autore": "Prima lettera ai Tessalonicesi",
+  "fonte": "1 Ts 5, 16-18",
+  "livello": 1
+ },
+ {
+  "id": "sp-013",
+  "testo": "La carità è paziente, è benevola la carità; non è invidiosa, non si vanta, non si gonfia d'orgoglio.",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 13, 4",
+  "livello": 2
+ },
+ {
+  "id": "sp-014",
+  "testo": "Correte anche voi in modo da conquistare il premio. Ogni atleta è temperante in tutto.",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 9, 24-25",
+  "livello": 1
+ },
+ {
+  "id": "sp-015",
+  "testo": "Non sapete che il vostro corpo è tempio dello Spirito Santo che è in voi?",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 6, 19",
+  "livello": 2
+ },
+ {
+  "id": "sp-016",
+  "testo": "Ho combattuto la buona battaglia, ho terminato la corsa, ho conservato la fede.",
+  "autore": "Seconda lettera a Timoteo",
+  "fonte": "2 Tm 4, 7",
+  "livello": 2
+ },
+ {
+  "id": "sp-017",
+  "testo": "Non conformatevi alla mentalità di questo mondo, ma lasciatevi trasformare rinnovando il vostro modo di pensare.",
+  "autore": "Lettera ai Romani",
+  "fonte": "Rm 12, 2",
+  "livello": 2
+ },
+ {
+  "id": "sp-018",
+  "testo": "Tutto concorre al bene di coloro che amano Dio.",
+  "autore": "Lettera ai Romani",
+  "fonte": "Rm 8, 28",
+  "livello": 2
+ },
+ {
+  "id": "sp-019",
+  "testo": "Corriamo con perseveranza la corsa che ci sta davanti, tenendo lo sguardo fisso su Gesù.",
+  "autore": "Lettera agli Ebrei",
+  "fonte": "Eb 12, 1-2",
+  "livello": 1
+ },
+ {
+  "id": "sp-020",
+  "testo": "Il frutto dello Spirito è amore, gioia, pace, pazienza, benevolenza, bontà, fedeltà, mitezza, dominio di sé.",
+  "autore": "Lettera ai Galati",
+  "fonte": "Gal 5, 22-23",
+  "livello": 2
+ },
+ {
+  "id": "sp-021",
+  "testo": "Il Signore è il mio pastore: non manco di nulla.",
+  "autore": "Salmi",
+  "fonte": "Sal 23, 1",
+  "livello": 1
+ },
+ {
+  "id": "sp-022",
+  "testo": "Questo è il giorno che ha fatto il Signore: rallegriamoci ed esultiamo in esso.",
+  "autore": "Salmi",
+  "fonte": "Sal 118, 24",
+  "livello": 1
+ },
+ {
+  "id": "sp-023",
+  "testo": "Quelli che sperano nel Signore riacquistano forza, mettono ali come aquile, corrono senza affannarsi, camminano senza stancarsi.",
+  "autore": "Libro di Isaia",
+  "fonte": "Is 40, 31",
+  "livello": 1
+ },
+ {
+  "id": "sp-024",
+  "testo": "Sii forte e coraggioso; non aver paura e non spaventarti, perché il Signore tuo Dio è con te dovunque tu vada.",
+  "autore": "Libro di Giosuè",
+  "fonte": "Gs 1, 9",
+  "livello": 1
+ },
+ {
+  "id": "sp-025",
+  "testo": "Custodisci il tuo cuore più di ogni altra cosa, perché da esso sgorga la vita.",
+  "autore": "Libro dei Proverbi",
+  "fonte": "Pr 4, 23",
+  "livello": 2
+ },
+ {
+  "id": "sp-026",
+  "testo": "Per ogni cosa c'è il suo momento, un tempo per ogni faccenda sotto il cielo.",
+  "autore": "Qoèlet",
+  "fonte": "Qo 3, 1",
+  "livello": 1
+ },
+ {
+  "id": "sp-027",
+  "testo": "Ci hai fatti per te, e il nostro cuore è inquieto finché non riposa in te.",
+  "autore": "Sant'Agostino",
+  "fonte": "Confessioni I, 1",
+  "livello": 3
+ },
+ {
+  "id": "sp-028",
+  "testo": "Nulla ti turbi, nulla ti spaventi: tutto passa, Dio non cambia. La pazienza ottiene tutto. Chi ha Dio non manca di nulla: solo Dio basta.",
+  "autore": "Santa Teresa d'Avila",
+  "fonte": "«Nada te turbe», preghiera trovata nel suo breviario",
+  "livello": 3
+ },
+ {
+  "id": "sp-029",
+  "testo": "Laudato si', mi' Signore, cum tucte le tue creature, spetialmente messor lo frate sole.",
+  "autore": "San Francesco d'Assisi",
+  "fonte": "Cantico delle creature",
+  "livello": 2
+ },
+ {
+  "id": "sp-030",
+  "testo": "Ama, e fa' ciò che vuoi.",
+  "autore": "Sant'Agostino",
+  "fonte": "Commento alla prima lettera di Giovanni VII, 8",
+  "livello": 3
+ }
+]
