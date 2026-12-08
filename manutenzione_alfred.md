@@ -41,6 +41,7 @@ Nessun piano a pagamento attivo. Nessuna carta di pagamento inserita.
 - Pagina del progetto: i blocchi si ridimensionano solo dal Mac; su iPhone stanno in colonna a misura automatica. I blocchi non si incastrano da soli: fra blocchi di altezza diversa possono restare spazi vuoti.
 - Abitudini: non hanno promemoria né notifiche e non compaiono nel calendario; l'ordine si cambia solo dal momento della giornata. Le quantità si scrivono con + e −, oppure toccando il numero.
 - Macro obiettivi: il valore di un obiettivo «numero» (per esempio i km) si aggiorna a mano dalla sua scheda. Con «percentuale» la scadenza è obbligatoria: è il periodo su cui si conta; oggi e la settimana in corso non abbassano la percentuale finché non sono finiti; le spunte in più in una settimana non contano. Un traguardo raggiunto resta raggiunto anche se poi la serie si interrompe («Riapri» lo toglie). Oltre 5 macro obiettivi attivi Alfred avvisa ma non blocca. Nella schermata principale se ne vedono al massimo 5 (gli altri con «+N altri»). Animazione e complimenti a voce al raggiungimento arrivano con titoli e livelli (passo 3): per ora compare solo un avviso scritto con il premio.
+- Se Alfred resta su «Avvio…»: dopo 15 secondi compare il motivo e il pulsante «Ricarica da capo». Se non basta, chiudere l'app dal selettore delle app dell'iPhone e riaprirla.
 - Su iPhone le attività non si trascinano: si spostano dal campo «Posizione» dentro l'attività. Le schede si spostano con le frecce.
 - Eliminare un'attività che ha blocchi in calendario lascia gli eventi in Google senza attività collegata: la pagina avvisa prima.
 - Un blocco trasformato in Google in evento di giornata intera viene solo segnalato.
@@ -68,6 +69,7 @@ Nessun piano a pagamento attivo. Nessuna carta di pagamento inserita.
 
 ## Registro delle manutenzioni
 
+- 8 dicembre 2026 (pomeriggio): l'utilizzatore segnala Alfred fermo su «Avvio…» sull'iPhone dopo l'aggiornamento. La pagina pubblicata, aperta come iPhone dal Mac con l'utente di prova, partiva senza errori; causa probabile: file vecchi e nuovi mescolati (GitHub Pages li fa conservare 10 minuti). Rimedi: `sw.js` chiede sempre se un file è cambiato; salvagente dell'avvio con il motivo e «Ricarica da capo»; i macro obiettivi non bloccano la schermata se un file è rimasto vecchio.
 - 8 dicembre 2026: macro obiettivi delle abitudini (riquadro in cima alla pagina Abitudini, fascia sotto il saluto nella schermata principale, quattro modi di misura, scadenza, premio, avviso oltre 5); nuova tabella `macro_obiettivi`.
 - 7 dicembre 2026 (notte): in «Gestione del tempo» il nome del progetto è staccato dal pallino colorato.
 - 7 dicembre 2026 (sera): saluto con voce e musica a ogni apertura di Alfred.app («Ben trovato Signore…» dalla seconda); cervello più veloce con scariche, fulmini ed elettroni, che si accende col puntatore sopra; pulsante «Configura Alfred» con 7 toni di voce più uno su misura e animazioni piene/ridotte; aspetto nero e oro per tutta l'app e il widget. Animazioni piene anche con «Riduci movimento» del sistema (attivo sul Mac dell'utilizzatore: prima il cervello girava piano per questo).

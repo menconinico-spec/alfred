@@ -9,7 +9,7 @@ import { MISURE, TEMI, SCADENZE, LIMITE_ATTIVI, avanzamento, attivi } from '../m
 const numero = (v) => String(Math.round(Number(v) * 100) / 100).replace('.', ',');
 const oggiRoma = () => giornoRoma(new Date());
 const calcola = (ob, oggi) => avanzamento(ob, S.abitudini, S.abitudini_registrazioni, oggi);
-const contaAttivi = (oggi) => attivi(S.macro_obiettivi, S.abitudini, S.abitudini_registrazioni, oggi).length;
+const contaAttivi = (oggi) => attivi(S.macro_obiettivi || [], S.abitudini, S.abitudini_registrazioni, oggi).length;
 
 /** Che cosa misura, in parole. */
 function valoreTesto(ob, a) {
@@ -84,11 +84,11 @@ function registraTraguardi(lista, oggi) {
 /** Riquadro in cima alla pagina Abitudini. */
 export function riquadroMacro() {
   const oggi = oggiRoma();
-  const visibili = S.macro_obiettivi.filter((o) => !o.archiviato);
+  const visibili = (S.macro_obiettivi || []).filter((o) => !o.archiviato);
   const lista = visibili.map((o) => [o, calcola(o, oggi)]);
   registraTraguardi(lista, oggi);
   const nAttivi = lista.filter(([, a]) => a.stato === 'attivo').length;
-  const archiviati = S.macro_obiettivi.filter((o) => o.archiviato);
+  const archiviati = (S.macro_obiettivi || []).filter((o) => o.archiviato);
   return h('section', { class: 'riquadro macro-riquadro' },
     h('header', { class: 'testata' }, h('h2', {}, 'Macro obiettivi'),
       h('button', { class: 'piccolo', onclick: () => moduloMacro(null) }, '+ Nuovo macro obiettivo')),
@@ -104,7 +104,7 @@ export function riquadroMacro() {
 /** Fascia per la schermata principale (opzione A): una carta compatta per macro obiettivo, fino a 5. */
 export function fasciaMacro({ alClic }) {
   const oggi = oggiRoma();
-  const visibili = S.macro_obiettivi.filter((o) => !o.archiviato);
+  const visibili = (S.macro_obiettivi || []).filter((o) => !o.archiviato);
   if (!visibili.length) return null;
   const lista = visibili.map((o) => [o, calcola(o, oggi)]);
   registraTraguardi(lista, oggi);
