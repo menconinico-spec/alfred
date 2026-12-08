@@ -657,6 +657,91 @@ try {
       `da Alfred.app: righe ${JSON.stringify(app1)} → ${JSON.stringify(app2)}, indirizzi per l'app ${JSON.stringify(app17.aperti)}, frasi dette dalla pagina ${app17.detti}`);
   }
 
+  // ---------- 18: macro obiettivi (pagina Abitudini e schermata principale) ----------
+  {
+    const [corsa] = await db('abitudini', 'POST', { nome: 'Corsa (prova)', inizio: g(-5) });
+    await db('abitudini_registrazioni', 'POST', [-5, -4, -3, -2, -1].map((n) => ({ abitudine_id: corsa.id, giorno: g(n), valore: 1 })));
+    await pagina.goto(pagina.url().replace(/#.*/, '#/abitudini')); await pagina.reload({ waitUntil: 'networkidle0' }); await pausa(pagina, 300);
+    const vuoto = await testo(pagina, '.macro-riquadro');
+    // Creazione dal modulo: un numero da raggiungere, con scadenza rapida a 90 giorni
+    await clicca(pagina, 'button', '+ Nuovo macro obiettivo');
+    await pagina.type('dialog[open] input[name=titolo]', 'Corsa 200 km (prova)');
+    await pagina.type('dialog[open] textarea[name=descrizione]', 'Descrizione di prova');
+    await pagina.type('dialog[open] input[name=premio]', 'Premio di prova');
+    await pagina.type('dialog[open] input[name=traguardo]', '200');
+    await pagina.type('dialog[open] input[name=unita]', 'km');
+    await pagina.type('dialog[open] input[name=valore]', '64');
+    await clicca(pagina, 'dialog[open] button', '90 giorni');
+    const scadenza = await pagina.$eval('dialog[open] input[name=scadenza]', (e) => e.value);
+    await clicca(pagina, 'dialog[open] button', 'Crea il macro obiettivo');
+    await pagina.waitForFunction(() => !document.querySelector('dialog[open]'), { timeout: 20000 }); await pausa(pagina, 300);
+    const salvato = (await db('macro_obiettivi?select=titolo,misura,traguardo,valore,unita,scadenza,premio'))[0];
+    // Gli altri modi di misura, inseriti direttamente
+    const nuovo = (campi) => ({ inizio: g(-5), abitudini: [corsa.id], traguardo: null, scadenza: null, ...campi });
+    await db('macro_obiettivi', 'POST', [
+      nuovo({ titolo: 'Serie (prova)', misura: 'serie', traguardo: 10, posizione: 1 }),
+      nuovo({ titolo: 'Percentuale (prova)', misura: 'percentuale', traguardo: 80, scadenza: g(84), posizione: 2 }),
+      nuovo({ titolo: 'A mano (prova)', misura: 'manuale', posizione: 3 }),
+      nuovo({ titolo: 'Serie corta (prova)', misura: 'serie', traguardo: 3, posizione: 4 }),
+    ]);
+    await pagina.reload({ waitUntil: 'networkidle0' }); await pausa(pagina, 800);
+    const carte = await pagina.$$eval('.macro-riquadro .macro-carta', (els) => els.map((e) => e.innerText.replace(/\s+/g, ' ').trim()));
+    const corta = (await db('macro_obiettivi?titolo=eq.Serie%20corta%20(prova)&select=raggiunto_il'))[0];
+    const allertaCon5 = await pagina.$('.macro-riquadro .nota.allerta');
+    // Avviso, non blocco: altri due attivi portano a 6
+    await db('macro_obiettivi', 'POST', [nuovo({ titolo: 'Quinto (prova)', posizione: 5 }), nuovo({ titolo: 'Sesto (prova)', posizione: 6 })]);
+    await pagina.reload({ waitUntil: 'networkidle0' }); await pausa(pagina, 500);
+    const allerta = await pagina.$eval('.macro-riquadro .nota.allerta', (e) => e.innerText).catch(() => null);
+    // Lo segno a mano
+    await clicca(pagina, '.macro-riquadro .macro-carta', 'A mano (prova)');
+    await clicca(pagina, 'dialog[open] button', 'Segna come raggiunto'); await pausa(pagina, 500);
+    const aMano = (await db('macro_obiettivi?titolo=eq.A%20mano%20(prova)&select=raggiunto_il'))[0];
+    const schedaMano = await testo(pagina, 'dialog[open]');
+    await pagina.click('dialog[open] .finestra-testa button'); await pausa(pagina, 200);
+    await foto(pagina, '18-macro-abitudini-mac');
+    // Schermata principale: fascia in alto, al massimo 5 carte, clic = pagina Abitudini
+    const risposte = {
+      eventi: { calendari: [], eventi: [] }, sincronizza: { modifiche: [], eventi_letti: 0, eventi_non_di_alfred: 0 },
+      segnale: { attivo: false }, occupato: { occupati: [], calendari_letti: 0, calendari_non_letti: 0 },
+    };
+    const a18 = await apriPagina(browser, { sessione, conPrincipale: true, prima: (p) => funzioneFinta(p, risposte) });
+    await a18.pagina.waitForSelector('.principale .pr-macro .macro-carta', { timeout: 20000 }); await pausa(a18.pagina, 400);
+    await new Promise((r) => setTimeout(r, 2000));
+    await foto(a18.pagina, '18-macro-principale-mac');
+    const fascia = await a18.pagina.evaluate(() => {
+      const f = document.querySelector('.pr-macro'), t = document.querySelector('.pr-testa').getBoundingClientRect(), n = document.querySelector('.pr-nucleo').getBoundingClientRect();
+      const r = f.getBoundingClientRect();
+      return { carte: f.querySelectorAll('.macro-carta').length, altri: f.querySelector('.macro-altri')?.innerText || null,
+        sottoSaluto: r.top >= t.bottom - 1 && r.bottom <= n.top + 1, dentro: r.bottom <= window.innerHeight };
+    });
+    await a18.pagina.click('.pr-macro .macro-carta'); await pausa(a18.pagina, 700);
+    const dopoClic = await a18.pagina.evaluate(() => ({ hash: location.hash, aperta: !!document.querySelector('.principale') }));
+    await a18.contesto.close();
+    const t18 = await apriPagina(browser, { sessione, schermo: IPHONE, conPrincipale: true, prima: (p) => funzioneFinta(p, risposte) });
+    await t18.pagina.waitForSelector('.principale .pr-macro .macro-carta', { timeout: 20000 }); await pausa(t18.pagina, 400);
+    const sbordaPrincipale = await t18.pagina.evaluate(() => document.querySelector('.principale').scrollWidth > window.innerWidth + 1);
+    await foto(t18.pagina, '18-macro-principale-iphone');
+    await t18.contesto.close();
+    const u18 = await apriPagina(browser, { sessione, schermo: IPHONE, percorso: '#/abitudini' });
+    await u18.pagina.waitForSelector('.macro-riquadro .macro-carta', { timeout: 20000 }); await pausa(u18.pagina, 400);
+    const sbordaPagina = await u18.pagina.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+    await foto(u18.pagina, '18-macro-abitudini-iphone');
+    await u18.contesto.close();
+    const carta = (titolo) => carte.find((c) => c.startsWith(titolo)) || '';
+    esito('18', 'Macro obiettivi: creazione, quattro modi di misura, traguardi registrati, avviso oltre 5, fascia nella schermata principale',
+      /Nessun macro obiettivo/.test(vuoto) && salvato?.misura === 'numero' && Number(salvato.traguardo) === 200 && Number(salvato.valore) === 64 && salvato.scadenza === g(89)
+        && /32%/.test(carta('Corsa 200 km')) && /64 di 200 km/.test(carta('Corsa 200 km')) && /mancano 89 giorni/.test(carta('Corsa 200 km'))
+        && /50%/.test(carta('Serie (prova)')) && /5 di 10 giorni di fila/.test(carta('Serie (prova)'))
+        && /100%/.test(carta('Percentuale')) && /5 su 5/.test(carta('Percentuale')) && /Giorno 6 di 90/.test(carta('Percentuale'))
+        && /—/.test(carta('A mano')) && corta?.raggiunto_il === g(0) && /Raggiunto/.test(carta('Serie corta'))
+        && !allertaCon5 && /6 macro obiettivi attivi/.test(allerta || '') && aMano?.raggiunto_il === g(0) && /Riapri/.test(schedaMano)
+        && fascia.carte === 5 && fascia.altri === '+2 altri' && fascia.sottoSaluto && fascia.dentro
+        && dopoClic.hash === '#/abitudini' && !dopoClic.aperta && !sbordaPrincipale && !sbordaPagina,
+      `scadenza rapida 90 giorni: ${scadenza} (attesa ${g(89)}); salvato ${JSON.stringify(salvato)}; carte: ${JSON.stringify(carte)}; ` +
+      `serie corta registrata come raggiunta il ${corta?.raggiunto_il}; avviso con 5 attivi: ${!!allertaCon5}, con 6: «${allerta}»; a mano raggiunto il ${aMano?.raggiunto_il}; ` +
+      `schermata principale ${JSON.stringify(fascia)}, clic → ${JSON.stringify(dopoClic)}; iPhone dentro lo schermo: principale ${!sbordaPrincipale}, pagina ${!sbordaPagina}`);
+  }
+
   // ---------- 10b: disposizione Mac e iPhone ----------
   const larghezze = async (p) => p.evaluate(() => ({
     barra: getComputedStyle(document.querySelector('.laterale-barra')).position,

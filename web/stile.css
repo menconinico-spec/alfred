@@ -653,3 +653,52 @@ dialog::backdrop { background: #000c; backdrop-filter: blur(4px); }
 /* pulsanti con il bordo sinistro del colore del progetto: al passaggio il bordo resta del progetto */
 .voce-oggi:hover, .voce-obiettivo:hover { border-left-color: var(--colore); box-shadow: none; }
 .pr-nucleo:hover { box-shadow: none; }
+
+/* ---------- macro obiettivi (pagina Abitudini e schermata principale) ---------- */
+.macro-riquadro > .testata { display: flex; align-items: center; justify-content: space-between; gap: .6rem; flex-wrap: wrap; }
+.macro-griglia { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: .7rem; }
+.macro-carta {
+  display: flex; flex-direction: column; gap: .35rem; text-align: left; width: 100%; min-width: 0; min-height: 0; box-sizing: border-box;
+  padding: .75rem .85rem; border: 1px solid var(--bordo-forte); border-radius: 14px; background: #110d04cc; color: var(--testo); font: inherit;
+}
+button.macro-carta { cursor: pointer; transition: border-color .25s, box-shadow .25s; }
+button.macro-carta:hover, button.macro-carta:focus-visible { border-color: var(--accento); box-shadow: 0 0 22px #ffc92833; outline: none; }
+.macro-testa { display: flex; justify-content: space-between; align-items: baseline; gap: .6rem; }
+.macro-titolo { font: 700 1.05rem/1.15 var(--titoli); color: var(--accento-chiaro); overflow-wrap: anywhere; }
+.macro-perc { font: 700 1.25rem var(--titoli); color: var(--accento); flex: none; }
+.macro-segni { display: flex; gap: .35rem; flex-wrap: wrap; }
+.macro-tema, .macro-esito { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; border: 1px solid var(--bordo-forte); border-radius: 99px; padding: .05rem .5rem; color: var(--testo-tenue); }
+.macro-esito.raggiunto { color: #000; background: var(--accento); border-color: var(--accento); }
+.macro-esito.scaduto { color: var(--allerta); border-color: var(--allerta); }
+.macro-descrizione { font-size: .85rem; color: var(--testo-tenue); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.macro-barra { position: relative; display: block; height: 6px; border-radius: 3px; background: #2a2108; margin: .15rem 0; }
+.macro-pieno { display: block; height: 100%; border-radius: 3px; background: var(--accento); box-shadow: 0 0 10px var(--accento); }
+.macro-soglia { position: absolute; top: -3px; width: 2px; height: 12px; background: var(--accento-chiaro); transform: translateX(-1px); }
+.macro-valore, .macro-scadenza { font-size: .78rem; line-height: 1.35; color: var(--testo-tenue); }
+.stato-scaduto .macro-pieno { background: var(--allerta); box-shadow: none; }
+.stato-raggiunto { border-color: var(--accento); }
+.macro-archivio summary { cursor: pointer; color: var(--testo-tenue); margin-top: .7rem; }
+.macro-archivio .fila { margin-top: .5rem; }
+.macro-scelta { display: flex; flex-wrap: wrap; gap: .4rem; }
+.macro-scadenze { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; }
+.macro-collegate { margin: .2rem 0 0; padding-left: 1.1rem; }
+.fila-valore { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+/* schermata principale: fascia sotto il saluto */
+.pr-fascia { position: relative; z-index: 1; width: 100%; display: flex; justify-content: center; }
+.pr-fascia:empty { display: none; }
+.pr-macro { width: 100%; max-width: 760px; }
+.pr-macro .pr-etichetta { text-align: center; margin-bottom: 6px; }
+.pr-macro-fila { display: flex; gap: 10px; justify-content: center; }
+.pr-macro-fila .macro-carta { flex: 1 1 0; max-width: 220px; padding: .55rem .7rem; gap: .25rem; backdrop-filter: blur(3px); }
+.macro-carta.compatta .macro-testa { flex-direction: column; align-items: flex-start; gap: .1rem; }
+.macro-carta.compatta .macro-titolo { font-size: .95rem; overflow-wrap: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.macro-carta.compatta .macro-perc { font-size: 1.1rem; }
+.macro-carta.compatta .macro-scadenza { font-size: .74rem; }
+.macro-altri { flex: none; align-self: center; background: transparent; border: 1px dashed var(--oro-bordo, #3a2f0c); border-radius: 12px; color: var(--oro, #ffc928); padding: .5rem .7rem; }
+.principale.con-macro .pr-nucleo { width: min(44vh, 420px, 100%); }
+@media (max-width: 760px) {
+  .pr-macro-fila { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .pr-macro-fila .macro-carta { flex: none; max-width: none; }
+  .macro-altri { justify-self: start; }
+  .principale.con-macro .pr-nucleo { width: min(78vw, 320px); }
+}

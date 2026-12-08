@@ -6,6 +6,7 @@ import { giornoRoma, aggiungiGiorni, lunediDi, giornoTesto } from '../fuso.js';
 import {
   MOMENTI, GIORNI, giornoIso, perGiorno, prevista, fatta, fatteNellaSettimana, serie, andamentoMese, totaleFatte, frequenzaTesto,
 } from '../abitudini.js';
+import { riquadroMacro } from './macro_obiettivi.js';
 
 let giornoScelto = null; // resta scelto mentre si naviga nella pagina
 
@@ -80,6 +81,7 @@ export function vistaAbitudini() {
   return h('div', { class: 'pagina abitudini' },
     h('header', { class: 'testata' }, h('h1', {}, 'Abitudini'),
       h('button', { class: 'primario', onclick: () => apriModulo(null) }, '+ Nuova abitudine')),
+    riquadroMacro(),
     striscia,
     h('p', { class: 'nota' }, futuro ? `${giornoTesto(giorno)}: giorno futuro, non si può ancora registrare.`
       : (c.totale ? `${giorno === oggi ? 'Oggi' : giornoTesto(giorno)}: ${c.fatte} su ${c.totale} fatte.` : `${giorno === oggi ? 'Oggi' : giornoTesto(giorno)}: nessuna abitudine prevista.`)),

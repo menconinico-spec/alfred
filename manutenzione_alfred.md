@@ -40,6 +40,7 @@ Nessun piano a pagamento attivo. Nessuna carta di pagamento inserita.
 - Le fasce orarie per le proposte sono scritte in `web/js/proposta.js`: per cambiarle va modificato quel file.
 - Pagina del progetto: i blocchi si ridimensionano solo dal Mac; su iPhone stanno in colonna a misura automatica. I blocchi non si incastrano da soli: fra blocchi di altezza diversa possono restare spazi vuoti.
 - Abitudini: non hanno promemoria né notifiche e non compaiono nel calendario; l'ordine si cambia solo dal momento della giornata. Le quantità si scrivono con + e −, oppure toccando il numero.
+- Macro obiettivi: il valore di un obiettivo «numero» (per esempio i km) si aggiorna a mano dalla sua scheda. Con «percentuale» la scadenza è obbligatoria: è il periodo su cui si conta; oggi e la settimana in corso non abbassano la percentuale finché non sono finiti; le spunte in più in una settimana non contano. Un traguardo raggiunto resta raggiunto anche se poi la serie si interrompe («Riapri» lo toglie). Oltre 5 macro obiettivi attivi Alfred avvisa ma non blocca. Nella schermata principale se ne vedono al massimo 5 (gli altri con «+N altri»). Animazione e complimenti a voce al raggiungimento arrivano con titoli e livelli (passo 3): per ora compare solo un avviso scritto con il premio.
 - Su iPhone le attività non si trascinano: si spostano dal campo «Posizione» dentro l'attività. Le schede si spostano con le frecce.
 - Eliminare un'attività che ha blocchi in calendario lascia gli eventi in Google senza attività collegata: la pagina avvisa prima.
 - Un blocco trasformato in Google in evento di giornata intera viene solo segnalato.
@@ -67,6 +68,7 @@ Nessun piano a pagamento attivo. Nessuna carta di pagamento inserita.
 
 ## Registro delle manutenzioni
 
+- 8 dicembre 2026: macro obiettivi delle abitudini (riquadro in cima alla pagina Abitudini, fascia sotto il saluto nella schermata principale, quattro modi di misura, scadenza, premio, avviso oltre 5); nuova tabella `macro_obiettivi`.
 - 7 dicembre 2026 (notte): in «Gestione del tempo» il nome del progetto è staccato dal pallino colorato.
 - 7 dicembre 2026 (sera): saluto con voce e musica a ogni apertura di Alfred.app («Ben trovato Signore…» dalla seconda); cervello più veloce con scariche, fulmini ed elettroni, che si accende col puntatore sopra; pulsante «Configura Alfred» con 7 toni di voce più uno su misura e animazioni piene/ridotte; aspetto nero e oro per tutta l'app e il widget. Animazioni piene anche con «Riduci movimento» del sistema (attivo sul Mac dell'utilizzatore: prima il cervello girava piano per questo).
 - 7 dicembre 2026 (pomeriggio, 2): nuova schermata principale (proposta C, cervello a rete neurale con anelli, con le cartelle 3D della proposta A) al posto dell'accoglienza; compare a ogni apertura; carattere Rajdhani nella pagina.
