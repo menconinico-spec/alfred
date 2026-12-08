@@ -1,6 +1,6 @@
 # Manutenzione di Alfred
 
-Aggiornato: 29 novembre 2026.
+Aggiornato: 8 dicembre 2026.
 
 ## Da cosa dipende
 
@@ -45,6 +45,9 @@ Nessun piano a pagamento attivo. Nessuna carta di pagamento inserita.
 - Titoli: si calcolano sulla durata di ogni abitudine (90 giorni se non cambiata), quindi all'inizio salgono piano. Un titolo raggiunto resta anche se poi si tolgono spunte. La festa a tutto schermo si chiude con un tocco o da sola dopo 12 secondi; se salgono più titoli insieme si festeggia il più importante e gli altri si leggono nella pagina Abitudini. Complimenti a voce solo se i file `Complimento 1.mp3` … `Complimento 10.mp3` sono in `accoglienza/` e caricati con `node voci/carica_voci.mjs`.
 - Pomodoro: il conto si basa sull'ora di inizio salvata, quindi resta giusto anche chiudendo la pagina; ma voce e rintocco suonano solo con Alfred aperto (su iPhone con l'app in primo piano). Se la pausa finisce mentre Alfred è chiuso, la sequenza aspetta «Continua la sequenza». Un pomodoro interrotto non conta. Per i titoli di Produttività conta il tempo di concentrazione: ogni 30 minuti un pomodoro. Il pomodoro non è collegato a un'attività e non aggiunge tempo effettivo.
 - Frasi del giorno: le frasi di base stanno nel codice (`web/frasi/*.json`, controllate da `npm run prove`); quelle scritte dall'utilizzatore solo nell'archivio. La frase di oggi per ogni tema è fissata in `frasi_del_giorno` alla prima apertura del giorno. Se un file di frasi non si carica (senza rete), escono solo le frasi proprie. I versetti sono traduzioni fedeli, non il testo di un'edizione precisa della Bibbia. Il rimprovero guarda gli ultimi 7 giorni (oggi escluso) di tutte le abitudini non archiviate: senza abitudini non compare.
+- Storico dell'anno: si apre toccando la casella «Storico dell'anno» nel riquadro Titoli (a destra di Produttività); a ogni apertura della pagina riparte chiuso. Si calcola dai dati già salvati, senza tabelle nuove. Le abitudini archiviate non entrano (l'archivio non sa da quando lo sono). Le abitudini «a volte a settimana» colorano un giorno solo quando sono fatte e non lo abbassano mai; nel rispetto dei mesi contano come nei macro obiettivi (le spunte in più della settimana no; oggi e la settimana in corso non abbassano). Una settimana a cavallo di due mesi viene divisa in proporzione ai giorni. Gli anni si sfogliano dal primo inizio di un'abitudine all'anno in corso. Le ore di pomodoro compaiono solo con «Tutte le abitudini» o «Tema: Produttività». Sull'iPhone la mappa scorre di lato e parte dai mesi più recenti.
+- Macro obiettivi nella pagina Abitudini: tutti su una riga; con tanti obiettivi la riga scorre di lato (sul Mac con il trackpad o la rotella tenendo premuto Maiuscole, sull'iPhone col dito).
+- Barra laterale: il pulsante ««» in alto la nasconde, «»» la riapre; la scelta resta sul dispositivo anche chiudendo Alfred. Solo sul Mac.
 - Automazione delle frasi (dall'8 dicembre 2026, 5 lotti): ogni giorno alle 10 `~/Library/Application Support/Alfred/frasi_quotidiane/avvia.sh` chiede a Claude fino a 100 frasi nuove per tema e le salva solo se le prove riescono. Il diario di ogni giorno è nella sua cartella `registro/`. Lavora su una sua copia del codice: questa cartella resta indietro, quindi prima di lavorarci `git pull`. Se il Mac è spento alle 10, parte alla riaccensione; se un giorno fallisce non conta e riprova il giorno dopo; dopo 5 lotti, o dopo il 20 dicembre, si spegne da sola. Usa l'abbonamento Claude dell'utilizzatore (nessuna spesa in più).
 - Voce registrata (saluti, complimenti, pomodoro): per aggiungere o cambiare un file, metterlo in `accoglienza/` con il nome giusto e lanciare `node voci/carica_voci.mjs` (per i saluti di Alfred.app anche `zsh app-mac/crea_app.sh`).
 - Se Alfred resta su «Avvio…»: dopo 15 secondi compare il motivo e il pulsante «Ricarica da capo». Se non basta, chiudere l'app dal selettore delle app dell'iPhone e riaprirla.
@@ -76,6 +79,7 @@ Nessun piano a pagamento attivo. Nessuna carta di pagamento inserita.
 
 ## Registro delle manutenzioni
 
+- 8 dicembre 2026 (notte, 3): storico dell'anno delle abitudini (casella nascosta nel riquadro Titoli, mappa a quadretti, filtro, mesi, serie migliori, traguardi); macro obiettivi su una sola riga; barra laterale che si nasconde. Nessuna tabella nuova.
 - 8 dicembre 2026 (notte, 2): frasi del giorno (5 temi, 30 per tema all'inizio), preferite, frasi proprie, rimproveri; file «Ripartenza del tempo» dal secondo pomodoro della sequenza; automazione delle frasi per 5 giorni. Nuove tabelle `frasi_mie`, `frasi_preferite`, `frasi_del_giorno`.
 - 8 dicembre 2026 (notte): titoli e livelli delle abitudini con festa e complimenti; pomodoro in Gestione del tempo; voce registrata nella pagina dallo spazio privato `voci`. Nuove tabelle `titoli_raggiunti`, `pomodori`, `pomodoro_impostazioni`.
 - 8 dicembre 2026 (sera, 2): Alfred.app saluta con la voce registrata con ElevenLabs; fasce del saluto cambiate (buongiorno fino alle 14, buon pomeriggio 14–19), anche nella pagina.

@@ -1064,6 +1064,107 @@ try {
       (errori22.length ? `; ERRORI: ${errori22.slice(0, 3).join(' ‖ ')}` : ''));
   }
 
+  // ---------- 23: storico dell'anno, macro obiettivi in una riga, barra laterale che si nasconde ----------
+  {
+    const [let23] = await db('abitudini', 'POST', { nome: 'Lettura storico (prova)', tema: 'Mente', inizio: g(-20), durata_giorni: 90 });
+    await db('abitudini', 'POST', { nome: 'Palestra storico (prova)', tema: 'Corpo', inizio: g(-20), durata_giorni: 90, frequenza: 'volte_settimana', volte_settimana: 3 });
+    const fatti23 = [-20, -19, -18, -17, -16, -15, -14, -10, -9, -8, -2, -1]; // serie migliore: 7 giorni
+    await db('abitudini_registrazioni', 'POST', fatti23.map((n) => ({ abitudine_id: let23.id, giorno: g(n), valore: 1 })));
+    // Sette macro obiettivi in tutto: devono stare su una sola riga
+    const giaMacro = (await db('macro_obiettivi?archiviato=eq.false&select=id')).length;
+    for (let k = giaMacro; k < 7; k++) await db('macro_obiettivi', 'POST', { titolo: `Riga ${k + 1} (prova)`, misura: 'manuale', inizio: g(0) });
+    const a23 = await apriPagina(browser, { sessione, percorso: '#/abitudini' });
+    const p23 = a23.pagina;
+    await p23.waitForSelector('.titoli-aree .storico-casella', { timeout: 20000 });
+    const riga23 = await p23.evaluate(() => {
+      const carte = [...document.querySelectorAll('.macro-riquadro .macro-griglia > .macro-carta')];
+      const gr = document.querySelector('.macro-griglia');
+      return { carte: carte.length, cime: new Set(carte.map((c) => Math.round(c.getBoundingClientRect().top))).size, scorre: gr.scrollWidth > gr.clientWidth };
+    });
+    const aree23 = await p23.evaluate(() => {
+      const figli = [...document.querySelector('.titoli-aree').children];
+      const r = (e) => e.getBoundingClientRect();
+      const prod = figli.find((e) => e.innerText.includes('Produttività'));
+      const cas = document.querySelector('.storico-casella');
+      return { n: figli.length, ultima: figli.at(-1) === cas, stessaRiga: Math.round(r(prod).top) === Math.round(r(cas).top), aDestra: r(cas).left > r(prod).right,
+        finoAlBordo: Math.abs(r(cas).right - r(document.querySelector('.titoli-aree')).right) < 2, chiuso: !document.querySelector('.storico-pannello'),
+        aperta: cas.getAttribute('aria-expanded') };
+    });
+    await p23.$eval('.titoli-riquadro', (e) => e.scrollIntoView()); await pausa(p23, 200);
+    await foto(p23, '23-titoli-casella-mac');
+    await p23.click('.storico-casella'); await pausa(p23, 400);
+    await p23.waitForSelector('.storico-pannello', { timeout: 10000 });
+    const pannello23 = await p23.evaluate(() => ({
+      quadretti: document.querySelectorAll('.storico-griglia .storico-g:not(.fuori)').length,
+      mesi: [...document.querySelectorAll('.storico-mese')].map((e) => e.innerText),
+      aperta: document.querySelector('.storico-casella').getAttribute('aria-expanded'),
+      testo: document.querySelector('.storico-pannello').innerText.replace(/\s+/g, ' '),
+    }));
+    await foto(p23, '23-storico-mac');
+    // Una sola abitudine: giorni fatti pieni, mancati a zero, futuri vuoti
+    await p23.select('.storico-filtro select', `abitudine:${let23.id}`); await pausa(p23, 300);
+    const classe = (giorno) => p23.evaluate((gg) => [...document.querySelectorAll('.storico-griglia .storico-g')].find((e) => (e.getAttribute('title') || '').startsWith(gg))?.className || '', giorno);
+    const { giornoTesto } = await import('../web/js/fuso.js');
+    const quadri23 = { fatto: await classe(`${giornoTesto(g(-1))}:`), mancato: await classe(`${giornoTesto(g(-5))}:`), primaDellInizio: await classe(`${giornoTesto(g(-25))}:`) };
+    const solaLettura = await p23.$$eval('.storico-colonne section:nth-child(2) li', (els) => els.map((e) => e.innerText.replace(/\s+/g, ' ')));
+    // Tocco su un giorno: il dettaglio
+    await p23.evaluate((gg) => [...document.querySelectorAll('.storico-griglia button.storico-g')].find((e) => e.getAttribute('title').startsWith(gg)).click(), `${giornoTesto(g(-5))}:`);
+    await pausa(p23, 300);
+    const dettaglio23 = await testo(p23, '.storico-dettaglio').catch(() => '');
+    await p23.$eval('.storico-pannello', (e) => e.scrollIntoView()); await pausa(p23, 200);
+    await foto(p23, '23-storico-filtro-mac');
+    // Si richiude
+    await clicca(p23, '.storico-pannello button', 'Chiudi lo storico'); await pausa(p23, 300);
+    const richiuso = !(await p23.$('.storico-pannello'));
+    // Barra laterale: si nasconde, resta nascosta dopo aver ricaricato, si riapre
+    const larghezzaMain = () => p23.$eval('main', (e) => Math.round(e.getBoundingClientRect().width));
+    const prima23 = { main: await larghezzaMain(), barra: await p23.$eval('.laterale-barra', (e) => Math.round(e.getBoundingClientRect().width)) };
+    await p23.click('.barra-interruttore'); await new Promise((r) => setTimeout(r, 400));
+    const chiusa23 = { main: await larghezzaMain(), barra: await p23.$eval('.laterale-barra', (e) => Math.round(e.getBoundingClientRect().width)),
+      vociVisibili: await p23.$$eval('.laterale-barra a', (els) => els.filter((e) => e.offsetParent).length), memoria: await p23.evaluate(() => localStorage.getItem('alfred-barra')) };
+    await foto(p23, '23-barra-chiusa-mac');
+    await p23.reload({ waitUntil: 'networkidle0' }); await p23.waitForSelector('.barra-interruttore'); await new Promise((r) => setTimeout(r, 300));
+    const dopoRicarica23 = await p23.$eval('.laterale-barra', (e) => Math.round(e.getBoundingClientRect().width));
+    await p23.click('.barra-interruttore'); await new Promise((r) => setTimeout(r, 400));
+    const riaperta23 = { barra: await p23.$eval('.laterale-barra', (e) => Math.round(e.getBoundingClientRect().width)), voci: await p23.$$eval('.laterale-barra a', (els) => els.filter((e) => e.offsetParent).length) };
+    const errori23 = [...a23.errori];
+    await a23.contesto.close();
+    // iPhone: storico aperto dentro lo schermo, la mappa scorre di lato partendo dai mesi recenti; macro obiettivi in una riga
+    const t23 = await apriPagina(browser, { sessione, schermo: IPHONE, percorso: '#/abitudini' });
+    await t23.pagina.waitForSelector('.storico-casella', { timeout: 20000 });
+    await t23.pagina.click('.storico-casella'); await pausa(t23.pagina, 500);
+    await t23.pagina.waitForSelector('.storico-mappa', { timeout: 10000 });
+    await t23.pagina.$eval('.storico-pannello', (e) => e.scrollIntoView()); await new Promise((r) => setTimeout(r, 300));
+    const tel23 = await t23.pagina.evaluate(() => {
+      const m = document.querySelector('.storico-mappa');
+      const carte = [...document.querySelectorAll('.macro-griglia > .macro-carta')];
+      return { sborda: document.documentElement.scrollWidth > window.innerWidth + 1, scorre: m.scrollWidth > m.clientWidth,
+        allaFine: m.scrollLeft + m.clientWidth >= m.scrollWidth - 2, interruttore: getComputedStyle(document.querySelector('.barra-interruttore')).display,
+        macroRiga: new Set(carte.map((c) => Math.round(c.getBoundingClientRect().top))).size };
+    });
+    await foto(t23.pagina, '23-storico-iphone');
+    await t23.pagina.$eval('.macro-riquadro', (e) => e.scrollIntoView()); await new Promise((r) => setTimeout(r, 200));
+    await foto(t23.pagina, '23-macro-iphone');
+    errori23.push(...t23.errori);
+    await t23.contesto.close();
+    esito('23', 'Storico dell\'anno nella casella nascosta dei Titoli, macro obiettivi in una riga, barra laterale che si nasconde',
+      riga23.carte >= 7 && riga23.cime === 1 && riga23.scorre
+        && aree23.n === 6 && aree23.ultima && aree23.stessaRiga && aree23.aDestra && aree23.finoAlBordo && aree23.chiuso && aree23.aperta === 'false'
+        && pannello23.aperta === 'true' && [365, 366].includes(pannello23.quadretti) && pannello23.mesi.length === 12
+        && /Mese per mese/i.test(pannello23.testo) && /Serie migliori/i.test(pannello23.testo) && /Traguardi dell'anno/i.test(pannello23.testo)
+        && /\bl4\b/.test(quadri23.fatto) && /\bl0\b/.test(quadri23.mancato) && /vuoto/.test(quadri23.primaDellInizio)
+        && solaLettura.length === 1 && /Lettura storico \(prova\) 7 giorni/.test(solaLettura[0])
+        && /0 di 1/.test(dettaglio23) && /Lettura storico \(prova\)/.test(dettaglio23) && /mancata/.test(dettaglio23) && richiuso
+        && chiusa23.barra < 70 && chiusa23.main > prima23.main + 150 && chiusa23.vociVisibili === 0 && chiusa23.memoria === 'chiusa'
+        && dopoRicarica23 < 70 && riaperta23.barra === prima23.barra && riaperta23.voci > 3
+        && !tel23.sborda && tel23.scorre && tel23.allaFine && tel23.interruttore === 'none' && tel23.macroRiga === 1
+        && errori23.length === 0,
+      `macro ${JSON.stringify(riga23)}; aree ${JSON.stringify(aree23)}; pannello: ${pannello23.quadretti} quadretti, mesi ${pannello23.mesi.join(' ')}, «${pannello23.testo.slice(0, 200)}»; ` +
+      `quadretti ${JSON.stringify(quadri23)}; serie con il filtro ${JSON.stringify(solaLettura)}; dettaglio «${dettaglio23.replace(/\s+/g, ' ')}»; richiuso ${richiuso}; ` +
+      `barra prima ${JSON.stringify(prima23)}, chiusa ${JSON.stringify(chiusa23)}, dopo ricarica ${dopoRicarica23}, riaperta ${JSON.stringify(riaperta23)}; iPhone ${JSON.stringify(tel23)}` +
+      (errori23.length ? `; ERRORI: ${errori23.slice(0, 3).join(' ‖ ')}` : ''));
+  }
+
   // ---------- 10b: disposizione Mac e iPhone ----------
   const larghezze = async (p) => p.evaluate(() => ({
     barra: getComputedStyle(document.querySelector('.laterale-barra')).position,

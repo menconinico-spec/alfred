@@ -6,6 +6,7 @@ import { sb, S, notifica } from '../archivio.js';
 import { titoli, nuoviTraguardi, gradinoMostrato, titoloAbitudine, titoloDi, SOGLIE_POMODORI } from '../titoli.js';
 import { suonaVoce, prossimoComplimento } from '../voci.js';
 import { minutiTotali } from '../pomodoro.js';
+import { casellaStorico, pannelloStorico } from './storico.js';
 
 /** Minuti di concentrazione dei pomodori completati (Gestione del tempo). */
 export const minutiConcentrazione = () => minutiTotali(S.pomodori || []);
@@ -73,7 +74,7 @@ export function festa(x, altri = 0) {
   return radice;
 }
 
-/** Riquadro «Titoli» nella pagina Abitudini: titolo generale e le cinque aree. */
+/** Riquadro «Titoli» nella pagina Abitudini: titolo generale, le cinque aree e (a destra di Produttività) lo storico dell'anno. */
 export function riquadroTitoli() {
   const t = tuttiITitoli();
   const r = raggiunti();
@@ -99,7 +100,8 @@ export function riquadroTitoli() {
   return h('section', { class: 'riquadro titoli-riquadro' },
     h('h2', {}, 'Titoli'),
     voce(t.generale, 'Titolo generale', perAbitudini),
-    h('div', { class: 'titoli-aree' }, t.aree.map((a) => voce(a, a.tema, a.tema === 'Produttività' ? perPomodori : perAbitudini))),
+    h('div', { class: 'titoli-aree' }, t.aree.map((a) => voce(a, a.tema, a.tema === 'Produttività' ? perPomodori : perAbitudini)), casellaStorico()),
+    pannelloStorico(),
     h('details', { class: 'spiegazione' }, h('summary', {}, 'Come si sale di titolo'),
       h('p', { class: 'nota' }, 'Ogni abitudine chiede un certo numero di volte nella sua durata (per esempio ogni giorno per 90 giorni = 90 volte). '
         + 'Ogni 10% delle volte fatte sali di un gradino; al 100% entro la scadenza arrivi al titolo massimo. Le spunte in più non contano, '

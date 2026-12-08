@@ -24,6 +24,13 @@ const radice = document.getElementById('alfred');
 let sessione = null;
 let ultimoControllo = 0;
 let cassettoAperto = false;
+// Barra laterale nascosta (solo sul Mac): scelta ricordata sul dispositivo, per lasciare più spazio alla pagina.
+let barraChiusa = localStorage.getItem('alfred-barra') === 'chiusa';
+function cambiaBarra() {
+  barraChiusa = !barraChiusa;
+  localStorage.setItem('alfred-barra', barraChiusa ? 'chiusa' : 'aperta');
+  disegna();
+}
 
 const STRUMENTI = [
   ['#/calendario', 'Calendario', '▦'],
@@ -60,8 +67,15 @@ function barraLaterale() {
   const attiva = (href) => (qui === href || qui.startsWith(`${href}/`) || (href.startsWith('#/progetto') && qui === href) ? 'attiva' : '');
   const daPianificare = listaDaPianificare().length;
   const chiudi = () => { cassettoAperto = false; };
-  return h('nav', { class: `laterale-barra ${cassettoAperto ? 'aperta' : ''}`, 'aria-label': 'Navigazione' },
-    h('button', { class: 'marchio', title: 'Schermata principale', onclick: () => { chiudi(); apriPrincipale(); } }, 'Alfred'),
+  const interruttore = h('button', {
+    class: 'barra-interruttore', onclick: cambiaBarra, 'aria-expanded': barraChiusa ? 'false' : 'true',
+    title: barraChiusa ? 'Mostra la barra laterale' : 'Nascondi la barra laterale',
+    'aria-label': barraChiusa ? 'Mostra la barra laterale' : 'Nascondi la barra laterale',
+  }, barraChiusa ? '»' : '«');
+  return h('nav', { class: `laterale-barra ${cassettoAperto ? 'aperta' : ''} ${barraChiusa ? 'chiusa' : ''}`, 'aria-label': 'Navigazione' },
+    h('div', { class: 'barra-cima' },
+      h('button', { class: 'marchio', title: 'Schermata principale', onclick: () => { chiudi(); apriPrincipale(); } }, 'Alfred'),
+      interruttore),
     h('div', { class: 'gruppo' },
       h('h2', {}, 'Strumenti'),
       STRUMENTI.map(([href, nome, segno]) => h('a', { href, class: attiva(href), onclick: chiudi },
@@ -137,12 +151,14 @@ function disegnaPagina() {
     return;
   }
   const vecchio = radice.querySelector('main');
-  const scorrimento = vecchio ? [vecchio.scrollTop, vecchio.querySelector('.colonne, .bacheca-mobili')?.scrollLeft || 0] : [0, 0];
+  const scorrimento = vecchio ? [vecchio.scrollTop, vecchio.querySelector('.colonne, .bacheca-mobili')?.scrollLeft || 0, vecchio.querySelector('.macro-griglia')?.scrollLeft || 0] : [0, 0, 0];
   const principale = h('main', {}, statoAggiornamenti(), contenuto());
-  radice.replaceChildren(h('div', { class: 'ossatura' }, barraLaterale(), principale, barraTelefono()));
+  radice.replaceChildren(h('div', { class: `ossatura ${barraChiusa ? 'barra-chiusa' : ''}` }, barraLaterale(), principale, barraTelefono()));
   principale.scrollTop = scorrimento[0];
   const orizzontale = principale.querySelector('.colonne, .bacheca-mobili');
   if (orizzontale) orizzontale.scrollLeft = scorrimento[1];
+  const macro = principale.querySelector('.macro-griglia');
+  if (macro) macro.scrollLeft = scorrimento[2];
 }
 
 function disegnaAccesso(messaggio) {
