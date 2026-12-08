@@ -208,5 +208,453 @@
   "autore": "Mark Zuckerberg",
   "fonte": "motto interno di Facebook fino al 2014",
   "livello": 1
+ },
+ {
+  "id": "bu-031",
+  "testo": "Poiché il suo scopo è creare un cliente, l'impresa ha due funzioni fondamentali, e solo due: il marketing e l'innovazione.",
+  "autore": "Peter Drucker",
+  "fonte": "The Practice of Management (1954), cap. 5",
+  "livello": 2
+ },
+ {
+  "id": "bu-032",
+  "testo": "I dirigenti efficaci si chiedevano: «Che cosa va fatto?» e «Che cosa è giusto per l'impresa?»",
+  "autore": "Peter Drucker",
+  "fonte": "«What Makes an Effective Executive», Harvard Business Review, 2004",
+  "livello": 2
+ },
+ {
+  "id": "bu-033",
+  "testo": "L'imprenditore cerca sempre il cambiamento, vi risponde e lo sfrutta come un'opportunità.",
+  "autore": "Peter Drucker",
+  "fonte": "Innovazione e imprenditorialità (1985), cap. 2",
+  "livello": 2
+ },
+ {
+  "id": "bu-034",
+  "testo": "Il più grande pericolo nei tempi turbolenti non è la turbolenza: è agire con la logica di ieri.",
+  "autore": "Peter Drucker",
+  "fonte": "Managing in Turbulent Times (1980)",
+  "livello": 1
+ },
+ {
+  "id": "bu-035",
+  "testo": "Perdete denaro per l'azienda e sarò comprensivo; perdete un briciolo di reputazione per l'azienda e sarò spietato.",
+  "autore": "Warren Buffett",
+  "fonte": "testimonianza al Congresso degli Stati Uniti sul caso Salomon, 1991",
+  "livello": 2
+ },
+ {
+  "id": "bu-036",
+  "testo": "Solo quando la marea si ritira si scopre chi stava nuotando nudo.",
+  "autore": "Warren Buffett",
+  "fonte": "lettera agli azionisti di Berkshire Hathaway, 2001",
+  "livello": 1
+ },
+ {
+  "id": "bu-037",
+  "testo": "Il tempo è amico dell'azienda eccellente e nemico di quella mediocre.",
+  "autore": "Warren Buffett",
+  "fonte": "lettera agli azionisti di Berkshire Hathaway, 1989",
+  "livello": 1
+ },
+ {
+  "id": "bu-038",
+  "testo": "Il nostro periodo di possesso preferito è per sempre.",
+  "autore": "Warren Buffett",
+  "fonte": "lettera agli azionisti di Berkshire Hathaway, 1988",
+  "livello": 2
+ },
+ {
+  "id": "bu-039",
+  "testo": "Mai, mai pensare ad altro quando dovresti pensare al potere degli incentivi.",
+  "autore": "Charlie Munger",
+  "fonte": "«The Psychology of Human Misjudgment», discorso a Harvard, 1995",
+  "livello": 2
+ },
+ {
+  "id": "bu-040",
+  "testo": "C'è un solo capo: il cliente. E può licenziare tutti in azienda, dal presidente in giù, semplicemente spendendo i suoi soldi altrove.",
+  "autore": "Sam Walton",
+  "fonte": "Made in America (1992)",
+  "livello": 1
+ },
+ {
+  "id": "bu-041",
+  "testo": "Mettete tutte le uova nello stesso paniere, e poi sorvegliate quel paniere.",
+  "autore": "Andrew Carnegie",
+  "fonte": "discorso «The Road to Business Success», 1885",
+  "livello": 2
+ },
+ {
+  "id": "bu-042",
+  "testo": "L'uomo che muore ricco muore disonorato.",
+  "autore": "Andrew Carnegie",
+  "fonte": "Il vangelo della ricchezza (1889)",
+  "livello": 3
+ },
+ {
+  "id": "bu-043",
+  "testo": "Può l'industria darsi dei fini? Si trovano questi semplicemente nell'indice dei profitti? Non vi è, al di là del ritmo apparente, qualcosa di più affascinante, una destinazione, una vocazione anche nella vita di una fabbrica?",
+  "autore": "Adriano Olivetti",
+  "fonte": "discorso ai lavoratori di Pozzuoli, 23 aprile 1955",
+  "livello": 3
+ },
+ {
+  "id": "bu-044",
+  "testo": "L'innovazione non ha nulla a che fare con quanti soldi spendi in ricerca. Ha a che fare con le persone che hai, con come sei guidato e con quanto ne capisci.",
+  "autore": "Steve Jobs",
+  "fonte": "intervista a BusinessWeek, 1998",
+  "livello": 2
+ },
+ {
+  "id": "bu-045",
+  "testo": "L'unico modo di fare un ottimo lavoro è amare quello che fai. Se non l'hai ancora trovato, continua a cercare. Non accontentarti.",
+  "autore": "Steve Jobs",
+  "fonte": "discorso all'Università di Stanford, 2005",
+  "livello": 1
+ },
+ {
+  "id": "bu-046",
+  "testo": "Ricordare che morirò presto è lo strumento più importante che abbia mai trovato per aiutarmi a fare le grandi scelte della vita.",
+  "autore": "Steve Jobs",
+  "fonte": "discorso all'Università di Stanford, 2005",
+  "livello": 2
+ },
+ {
+  "id": "bu-047",
+  "testo": "Tutto ciò che ti circonda e che chiami vita è stato costruito da persone non più intelligenti di te. Puoi cambiarlo, puoi influenzarlo.",
+  "autore": "Steve Jobs",
+  "fonte": "intervista alla Santa Clara Valley Historical Association, 1994",
+  "livello": 1
+ },
+ {
+  "id": "bu-048",
+  "testo": "La maggior parte delle decisioni andrebbe presa con circa il 70% delle informazioni che vorresti avere. Se aspetti il 90%, nella maggior parte dei casi sei lento.",
+  "autore": "Jeff Bezos",
+  "fonte": "lettera agli azionisti di Amazon, 2016",
+  "livello": 2
+ },
+ {
+  "id": "bu-049",
+  "testo": "Alcune decisioni sono porte a senso unico: irreversibili, vanno prese con lentezza e cura. La maggior parte invece sono porte a due sensi, e vanno prese in fretta.",
+  "autore": "Jeff Bezos",
+  "fonte": "lettera agli azionisti di Amazon, 2015",
+  "livello": 3
+ },
+ {
+  "id": "bu-050",
+  "testo": "Il fallimento e l'invenzione sono gemelli inseparabili.",
+  "autore": "Jeff Bezos",
+  "fonte": "lettera agli azionisti di Amazon, 2015",
+  "livello": 1
+ },
+ {
+  "id": "bu-051",
+  "testo": "Alla fine, siamo le nostre scelte. Costruitevi una grande storia.",
+  "autore": "Jeff Bezos",
+  "fonte": "discorso all'Università di Princeton, 2010",
+  "livello": 1
+ },
+ {
+  "id": "bu-052",
+  "testo": "Ogni momento negli affari accade una volta sola.",
+  "autore": "Peter Thiel",
+  "fonte": "Da zero a uno (2014), prefazione",
+  "livello": 2
+ },
+ {
+  "id": "bu-053",
+  "testo": "Quale verità importante pochissime persone condividono con te?",
+  "autore": "Peter Thiel",
+  "fonte": "Da zero a uno (2014), cap. 1",
+  "livello": 3
+ },
+ {
+  "id": "bu-054",
+  "testo": "Dolore più riflessione uguale progresso.",
+  "autore": "Ray Dalio",
+  "fonte": "Principi (2017)",
+  "livello": 1
+ },
+ {
+  "id": "bu-055",
+  "testo": "Prima chi, poi cosa: prima le persone giuste sull'autobus, poi la direzione.",
+  "autore": "Jim Collins",
+  "fonte": "Good to Great (2001), cap. 3",
+  "livello": 1
+ },
+ {
+  "id": "bu-056",
+  "testo": "Bisogna mantenere la fede incrollabile di prevalere alla fine e, insieme, avere la disciplina di affrontare i fatti più brutali della realtà presente.",
+  "autore": "Jim Collins",
+  "fonte": "Good to Great (2001), cap. 4, il paradosso di Stockdale",
+  "livello": 3
+ },
+ {
+  "id": "bu-057",
+  "testo": "Il risultato di un manager è il risultato delle unità organizzative che dirige o che influenza.",
+  "autore": "Andy Grove",
+  "fonte": "High Output Management (1983)",
+  "livello": 2
+ },
+ {
+  "id": "bu-058",
+  "testo": "Il nome di una persona è, per quella persona, il suono più dolce e importante in qualsiasi lingua.",
+  "autore": "Dale Carnegie",
+  "fonte": "Come trattare gli altri e farseli amici (1936)",
+  "livello": 1
+ },
+ {
+  "id": "bu-059",
+  "testo": "L'unico modo per uscire vincitori da una discussione è evitarla.",
+  "autore": "Dale Carnegie",
+  "fonte": "Come trattare gli altri e farseli amici (1936)",
+  "livello": 1
+ },
+ {
+  "id": "bu-060",
+  "testo": "Puoi avere tutto ciò che vuoi dalla vita, se aiuti abbastanza altre persone a ottenere ciò che vogliono.",
+  "autore": "Zig Ziglar",
+  "fonte": "See You at the Top (1975)",
+  "livello": 1
+ },
+ {
+  "id": "bu-061",
+  "testo": "Il consumatore non è un idiota: è tua moglie.",
+  "autore": "David Ogilvy",
+  "fonte": "Confessioni di un pubblicitario (1963)",
+  "livello": 1
+ },
+ {
+  "id": "bu-062",
+  "testo": "Se ognuno di noi assume persone più piccole di noi, diventeremo un'azienda di nani. Ma se ognuno assume persone più grandi di noi, diventeremo un'azienda di giganti.",
+  "autore": "David Ogilvy",
+  "fonte": "Confessioni di un pubblicitario (1963)",
+  "livello": 1
+ },
+ {
+  "id": "bu-063",
+  "testo": "La pubblicità è vendita. I suoi principi sono i principi della vendita.",
+  "autore": "Claude Hopkins",
+  "fonte": "Scientific Advertising (1923)",
+  "livello": 1
+ },
+ {
+  "id": "bu-064",
+  "testo": "Un principe che non sia savio per se stesso non può essere consigliato bene.",
+  "autore": "Niccolò Machiavelli",
+  "fonte": "Il Principe XXIII",
+  "livello": 3
+ },
+ {
+  "id": "bu-065",
+  "testo": "Il consumo è l'unico fine e scopo di ogni produzione.",
+  "autore": "Adam Smith",
+  "fonte": "La ricchezza delle nazioni IV, 8",
+  "livello": 3
+ },
+ {
+  "id": "bu-066",
+  "testo": "Il processo di distruzione creatrice è il fatto essenziale del capitalismo.",
+  "autore": "Joseph Schumpeter",
+  "fonte": "Capitalismo, socialismo e democrazia (1942), cap. 7",
+  "livello": 3
+ },
+ {
+  "id": "bu-067",
+  "testo": "Gran parte delle nostre decisioni di fare qualcosa di positivo nasce dagli spiriti animali: uno stimolo spontaneo all'azione anziché all'inazione.",
+  "autore": "John Maynard Keynes",
+  "fonte": "Teoria generale (1936), cap. 12",
+  "livello": 3
+ },
+ {
+  "id": "bu-068",
+  "testo": "Il segreto dell'investimento sano si riassume in tre parole: margine di sicurezza.",
+  "autore": "Benjamin Graham",
+  "fonte": "L'investitore intelligente (1949), cap. 20",
+  "livello": 1
+ },
+ {
+  "id": "bu-069",
+  "testo": "Il problema principale dell'investitore, e persino il suo peggior nemico, è probabilmente se stesso.",
+  "autore": "Benjamin Graham",
+  "fonte": "L'investitore intelligente (1949), cap. 8",
+  "livello": 2
+ },
+ {
+  "id": "bu-070",
+  "testo": "Sappi che cosa possiedi, e sappi perché lo possiedi.",
+  "autore": "Peter Lynch",
+  "fonte": "One Up on Wall Street (1989)",
+  "livello": 1
+ },
+ {
+  "id": "bu-071",
+  "testo": "Non cercate l'ago nel pagliaio: comprate il pagliaio.",
+  "autore": "John Bogle",
+  "fonte": "Il piccolo libro dell'investimento di buon senso (2007)",
+  "livello": 1
+ },
+ {
+  "id": "bu-072",
+  "testo": "La suprema arte della guerra è sottomettere il nemico senza combattere.",
+  "autore": "Sun Tzu",
+  "fonte": "L'arte della guerra III",
+  "livello": 2
+ },
+ {
+  "id": "bu-073",
+  "testo": "Come l'acqua non ha forma costante, così in guerra non ci sono condizioni costanti.",
+  "autore": "Sun Tzu",
+  "fonte": "L'arte della guerra VI",
+  "livello": 3
+ },
+ {
+  "id": "bu-074",
+  "testo": "Lungo è il cammino attraverso i precetti, breve ed efficace attraverso gli esempi.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 6, 5",
+  "livello": 1
+ },
+ {
+  "id": "bu-075",
+  "testo": "L'uomo nobile comprende ciò che è giusto; l'uomo meschino comprende ciò che è vantaggioso.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi IV, 16",
+  "livello": 2
+ },
+ {
+  "id": "bu-076",
+  "testo": "Non avere fretta, non guardare ai piccoli vantaggi. Chi ha fretta non arriva; chi guarda ai piccoli vantaggi non compie grandi imprese.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi XIII, 17",
+  "livello": 2
+ },
+ {
+  "id": "bu-077",
+  "testo": "Del capo migliore la gente sa appena che esiste. Quando l'opera è compiuta, tutti dicono: «L'abbiamo fatto da noi».",
+  "autore": "Lao Tzu",
+  "fonte": "Tao Te Ching 17",
+  "livello": 3
+ },
+ {
+  "id": "bu-078",
+  "testo": "I piani non servono a nulla, ma la pianificazione è tutto.",
+  "autore": "Dwight D. Eisenhower",
+  "fonte": "discorso alla National Defense Executive Reserve Conference, 1957",
+  "livello": 1
+ },
+ {
+  "id": "bu-079",
+  "testo": "Nessun piano operativo sopravvive con certezza al primo contatto con il grosso delle forze nemiche.",
+  "autore": "Helmuth von Moltke",
+  "fonte": "«Sulla strategia» (1871)",
+  "livello": 3
+ },
+ {
+  "id": "bu-080",
+  "testo": "La cultura non è un aspetto del gioco: è il gioco.",
+  "autore": "Lou Gerstner",
+  "fonte": "Who Says Elephants Can't Dance? (2002)",
+  "livello": 2
+ },
+ {
+  "id": "bu-081",
+  "testo": "Bisogna ragionare per principi primi, non per analogia.",
+  "autore": "Elon Musk",
+  "fonte": "intervista a Kevin Rose, 2012",
+  "livello": 2
+ },
+ {
+  "id": "bu-082",
+  "testo": "Il successo è un pessimo maestro: induce le persone intelligenti a credere di non poter perdere.",
+  "autore": "Bill Gates",
+  "fonte": "La strada che porta a domani (1995)",
+  "livello": 1
+ },
+ {
+  "id": "bu-083",
+  "testo": "Sopravvalutiamo sempre il cambiamento dei prossimi due anni e sottovalutiamo quello dei prossimi dieci.",
+  "autore": "Bill Gates",
+  "fonte": "La strada che porta a domani (1995)",
+  "livello": 2
+ },
+ {
+  "id": "bu-084",
+  "testo": "Patti chiari, amicizia lunga.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "bu-085",
+  "testo": "Chi non risica non rosica.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "bu-086",
+  "testo": "Ricorda che il credito è denaro.",
+  "autore": "Benjamin Franklin",
+  "fonte": "Consigli a un giovane commerciante (1748)",
+  "livello": 1
+ },
+ {
+  "id": "bu-087",
+  "testo": "Bada alle piccole spese: una piccola falla affonda una grande nave.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "bu-088",
+  "testo": "Chi vive di speranza muore digiuno.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "bu-089",
+  "testo": "Eliminate la paura, perché ciascuno possa lavorare con efficacia per l'azienda.",
+  "autore": "W. Edwards Deming",
+  "fonte": "Out of the Crisis (1982), ottavo dei 14 punti",
+  "livello": 2
+ },
+ {
+  "id": "bu-090",
+  "testo": "Davanti a un problema chiedi «perché?» cinque volte: la vera causa verrà alla luce.",
+  "autore": "Taiichi Ōno",
+  "fonte": "Lo spirito Toyota (1978)",
+  "livello": 1
+ },
+ {
+  "id": "bu-091",
+  "testo": "Rendita annua venti sterline, spesa annua diciannove sterline, diciannove scellini e sei pence: risultato, felicità. Rendita annua venti sterline, spesa annua venti sterline e sei pence: risultato, miseria.",
+  "autore": "Charles Dickens",
+  "fonte": "David Copperfield (1850), cap. 12, il consiglio di Micawber",
+  "livello": 1
+ },
+ {
+  "id": "bu-092",
+  "testo": "La fortuna aiuta gli audaci.",
+  "autore": "Virgilio",
+  "fonte": "Eneide X, 284",
+  "livello": 1
+ },
+ {
+  "id": "bu-093",
+  "testo": "Il tempo è la misura degli affari, come il denaro lo è delle merci.",
+  "autore": "Francis Bacon",
+  "fonte": "Saggi, «Della sollecitudine» (1625)",
+  "livello": 2
+ },
+ {
+  "id": "bu-094",
+  "testo": "Sapevo che a ottant'anni non mi sarei pentito di averci provato. Mi sarei pentito di non averlo fatto.",
+  "autore": "Jeff Bezos",
+  "fonte": "intervista all'Academy of Achievement, 2001",
+  "livello": 1
  }
 ]

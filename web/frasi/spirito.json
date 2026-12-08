@@ -208,5 +208,705 @@
   "autore": "Sant'Agostino",
   "fonte": "Commento alla prima lettera di Giovanni VII, 8",
   "livello": 3
+ },
+ {
+  "id": "sp-031",
+  "testo": "Dio infatti ha tanto amato il mondo da dare il Figlio unigenito, perché chiunque crede in lui non vada perduto, ma abbia la vita eterna.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 3, 16",
+  "livello": 1
+ },
+ {
+  "id": "sp-032",
+  "testo": "Io sono la via, la verità e la vita.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 14, 6",
+  "livello": 1
+ },
+ {
+  "id": "sp-033",
+  "testo": "Nessuno ha un amore più grande di questo: dare la sua vita per i propri amici.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 15, 13",
+  "livello": 1
+ },
+ {
+  "id": "sp-034",
+  "testo": "Nel mondo avete tribolazioni, ma abbiate coraggio: io ho vinto il mondo!",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 16, 33",
+  "livello": 1
+ },
+ {
+  "id": "sp-035",
+  "testo": "Come io ho amato voi, così amatevi anche voi gli uni gli altri.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 13, 34",
+  "livello": 1
+ },
+ {
+  "id": "sp-036",
+  "testo": "Se il chicco di grano, caduto in terra, non muore, rimane solo; se invece muore, produce molto frutto.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 12, 24",
+  "livello": 3
+ },
+ {
+  "id": "sp-037",
+  "testo": "Così risplenda la vostra luce davanti agli uomini, perché vedano le vostre opere buone e rendano gloria al Padre vostro che è nei cieli.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 5, 16",
+  "livello": 1
+ },
+ {
+  "id": "sp-038",
+  "testo": "Dov'è il tuo tesoro, là sarà anche il tuo cuore.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 6, 21",
+  "livello": 1
+ },
+ {
+  "id": "sp-039",
+  "testo": "Cercate anzitutto il regno di Dio e la sua giustizia, e tutte queste cose vi saranno date in aggiunta.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 6, 33",
+  "livello": 1
+ },
+ {
+  "id": "sp-040",
+  "testo": "Quale vantaggio avrà un uomo se guadagnerà il mondo intero, ma perderà la propria vita?",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 16, 26",
+  "livello": 2
+ },
+ {
+  "id": "sp-041",
+  "testo": "Sia invece il vostro parlare: «sì, sì», «no, no»; il di più viene dal Maligno.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 5, 37",
+  "livello": 2
+ },
+ {
+  "id": "sp-042",
+  "testo": "Amate i vostri nemici e pregate per quelli che vi perseguitano.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 5, 44",
+  "livello": 3
+ },
+ {
+  "id": "sp-043",
+  "testo": "Quando preghi, entra nella tua camera, chiudi la porta e prega il Padre tuo, che è nel segreto.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 6, 6",
+  "livello": 2
+ },
+ {
+  "id": "sp-044",
+  "testo": "Credo; aiuta la mia incredulità!",
+  "autore": "Vangelo di Marco",
+  "fonte": "Mc 9, 24",
+  "livello": 2
+ },
+ {
+  "id": "sp-045",
+  "testo": "Se qualcuno vuole venire dietro a me, rinneghi se stesso, prenda la sua croce e mi segua.",
+  "autore": "Vangelo di Marco",
+  "fonte": "Mc 8, 34",
+  "livello": 3
+ },
+ {
+  "id": "sp-046",
+  "testo": "Chi vuole diventare grande tra voi sarà vostro servitore. Anche il Figlio dell'uomo infatti non è venuto per farsi servire, ma per servire.",
+  "autore": "Vangelo di Marco",
+  "fonte": "Mc 10, 43-45",
+  "livello": 2
+ },
+ {
+  "id": "sp-047",
+  "testo": "A chiunque fu dato molto, molto sarà chiesto.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 12, 48",
+  "livello": 2
+ },
+ {
+  "id": "sp-048",
+  "testo": "Chi è degno di fiducia in cose di poco conto, è degno di fiducia anche in cose importanti.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 16, 10",
+  "livello": 1
+ },
+ {
+  "id": "sp-049",
+  "testo": "Chi di voi, volendo costruire una torre, non siede prima a calcolarne la spesa e a vedere se ha i mezzi per portarla a termine?",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 14, 28",
+  "livello": 2
+ },
+ {
+  "id": "sp-050",
+  "testo": "Nessuno che mette mano all'aratro e poi si volge indietro è adatto per il regno di Dio.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 9, 62",
+  "livello": 2
+ },
+ {
+  "id": "sp-051",
+  "testo": "Marta, Marta, tu ti affanni e ti agiti per molte cose, ma di una cosa sola c'è bisogno.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 10, 41-42",
+  "livello": 2
+ },
+ {
+  "id": "sp-052",
+  "testo": "Prendi il largo e calate le reti per la pesca.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 5, 4",
+  "livello": 1
+ },
+ {
+  "id": "sp-053",
+  "testo": "La tribolazione produce pazienza, la pazienza una virtù provata e la virtù provata la speranza.",
+  "autore": "Lettera ai Romani",
+  "fonte": "Rm 5, 3-4",
+  "livello": 2
+ },
+ {
+  "id": "sp-054",
+  "testo": "Siate lieti nella speranza, costanti nella tribolazione, perseveranti nella preghiera.",
+  "autore": "Lettera ai Romani",
+  "fonte": "Rm 12, 12",
+  "livello": 1
+ },
+ {
+  "id": "sp-055",
+  "testo": "Non lasciarti vincere dal male, ma vinci il male con il bene.",
+  "autore": "Lettera ai Romani",
+  "fonte": "Rm 12, 21",
+  "livello": 1
+ },
+ {
+  "id": "sp-056",
+  "testo": "Ora dunque rimangono queste tre cose: la fede, la speranza e la carità. Ma la più grande di tutte è la carità!",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 13, 13",
+  "livello": 1
+ },
+ {
+  "id": "sp-057",
+  "testo": "Sia che mangiate sia che beviate sia che facciate qualsiasi altra cosa, fate tutto per la gloria di Dio.",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 10, 31",
+  "livello": 1
+ },
+ {
+  "id": "sp-058",
+  "testo": "Vigilate, state saldi nella fede, comportatevi in modo virile, siate forti. Tutto si faccia tra voi nella carità.",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 16, 13-14",
+  "livello": 1
+ },
+ {
+  "id": "sp-059",
+  "testo": "Ti basta la mia grazia; la forza infatti si manifesta pienamente nella debolezza. Quando sono debole, è allora che sono forte.",
+  "autore": "Seconda lettera ai Corinzi",
+  "fonte": "2 Cor 12, 9-10",
+  "livello": 3
+ },
+ {
+  "id": "sp-060",
+  "testo": "Anche se il nostro uomo esteriore si va disfacendo, quello interiore invece si rinnova di giorno in giorno.",
+  "autore": "Seconda lettera ai Corinzi",
+  "fonte": "2 Cor 4, 16",
+  "livello": 3
+ },
+ {
+  "id": "sp-061",
+  "testo": "Non stanchiamoci di fare il bene; se infatti non desistiamo, a suo tempo mieteremo.",
+  "autore": "Lettera ai Galati",
+  "fonte": "Gal 6, 9",
+  "livello": 1
+ },
+ {
+  "id": "sp-062",
+  "testo": "Non vivo più io, ma Cristo vive in me.",
+  "autore": "Lettera ai Galati",
+  "fonte": "Gal 2, 20",
+  "livello": 3
+ },
+ {
+  "id": "sp-063",
+  "testo": "Non tramonti il sole sopra la vostra ira.",
+  "autore": "Lettera agli Efesini",
+  "fonte": "Ef 4, 26",
+  "livello": 1
+ },
+ {
+  "id": "sp-064",
+  "testo": "Dimenticando ciò che mi sta alle spalle e proteso verso ciò che mi sta di fronte, corro verso la mèta.",
+  "autore": "Lettera ai Filippesi",
+  "fonte": "Fil 3, 13-14",
+  "livello": 1
+ },
+ {
+  "id": "sp-065",
+  "testo": "Quello che è vero, quello che è nobile, quello che è giusto, quello che è puro, amabile, onorato, questo sia oggetto dei vostri pensieri.",
+  "autore": "Lettera ai Filippesi",
+  "fonte": "Fil 4, 8",
+  "livello": 2
+ },
+ {
+  "id": "sp-066",
+  "testo": "Ho imparato a bastare a me stesso in ogni occasione: so vivere nella povertà come so vivere nell'abbondanza.",
+  "autore": "Lettera ai Filippesi",
+  "fonte": "Fil 4, 11-12",
+  "livello": 2
+ },
+ {
+  "id": "sp-067",
+  "testo": "Qualunque cosa facciate, fatela di buon animo, come per il Signore e non per gli uomini.",
+  "autore": "Lettera ai Colossesi",
+  "fonte": "Col 3, 23",
+  "livello": 1
+ },
+ {
+  "id": "sp-068",
+  "testo": "L'esercizio fisico è utile a poco, mentre la pietà è utile a tutto, portando con sé la promessa della vita presente e di quella futura.",
+  "autore": "Prima lettera a Timoteo",
+  "fonte": "1 Tm 4, 8",
+  "livello": 2
+ },
+ {
+  "id": "sp-069",
+  "testo": "L'avidità del denaro è la radice di tutti i mali.",
+  "autore": "Prima lettera a Timoteo",
+  "fonte": "1 Tm 6, 10",
+  "livello": 1
+ },
+ {
+  "id": "sp-070",
+  "testo": "Dio non ci ha dato uno spirito di timidezza, ma di forza, di carità e di prudenza.",
+  "autore": "Seconda lettera a Timoteo",
+  "fonte": "2 Tm 1, 7",
+  "livello": 1
+ },
+ {
+  "id": "sp-071",
+  "testo": "La fede è fondamento di ciò che si spera e prova di ciò che non si vede.",
+  "autore": "Lettera agli Ebrei",
+  "fonte": "Eb 11, 1",
+  "livello": 3
+ },
+ {
+  "id": "sp-072",
+  "testo": "Siate di quelli che mettono in pratica la Parola, e non ascoltatori soltanto.",
+  "autore": "Lettera di Giacomo",
+  "fonte": "Gc 1, 22",
+  "livello": 1
+ },
+ {
+  "id": "sp-073",
+  "testo": "La fede, se non è seguita dalle opere, in se stessa è morta.",
+  "autore": "Lettera di Giacomo",
+  "fonte": "Gc 2, 17",
+  "livello": 1
+ },
+ {
+  "id": "sp-074",
+  "testo": "Che cos'è la vostra vita? Siete come vapore che appare per un istante e poi scompare.",
+  "autore": "Lettera di Giacomo",
+  "fonte": "Gc 4, 14",
+  "livello": 3
+ },
+ {
+  "id": "sp-075",
+  "testo": "Chi non ama non ha conosciuto Dio, perché Dio è amore.",
+  "autore": "Prima lettera di Giovanni",
+  "fonte": "1 Gv 4, 8",
+  "livello": 1
+ },
+ {
+  "id": "sp-076",
+  "testo": "Fermatevi e sappiate che io sono Dio.",
+  "autore": "Salmi",
+  "fonte": "Sal 46, 11",
+  "livello": 2
+ },
+ {
+  "id": "sp-077",
+  "testo": "Il Signore è mia luce e mia salvezza: di chi avrò timore?",
+  "autore": "Salmi",
+  "fonte": "Sal 27, 1",
+  "livello": 1
+ },
+ {
+  "id": "sp-078",
+  "testo": "Insegnaci a contare i nostri giorni e acquisteremo un cuore saggio.",
+  "autore": "Salmi",
+  "fonte": "Sal 90, 12",
+  "livello": 2
+ },
+ {
+  "id": "sp-079",
+  "testo": "Lampada per i miei passi è la tua parola, luce sul mio cammino.",
+  "autore": "Salmi",
+  "fonte": "Sal 119, 105",
+  "livello": 1
+ },
+ {
+  "id": "sp-080",
+  "testo": "Se il Signore non costruisce la casa, invano si affaticano i costruttori.",
+  "autore": "Salmi",
+  "fonte": "Sal 127, 1",
+  "livello": 1
+ },
+ {
+  "id": "sp-081",
+  "testo": "Crea in me, o Dio, un cuore puro, rinnova in me uno spirito saldo.",
+  "autore": "Salmi",
+  "fonte": "Sal 51, 12",
+  "livello": 2
+ },
+ {
+  "id": "sp-082",
+  "testo": "Chi semina nelle lacrime mieterà nella gioia.",
+  "autore": "Salmi",
+  "fonte": "Sal 126, 5",
+  "livello": 1
+ },
+ {
+  "id": "sp-083",
+  "testo": "Confida nel Signore con tutto il tuo cuore e non affidarti alla tua intelligenza; in tutti i tuoi passi pensa a lui ed egli appianerà i tuoi sentieri.",
+  "autore": "Libro dei Proverbi",
+  "fonte": "Pr 3, 5-6",
+  "livello": 1
+ },
+ {
+  "id": "sp-084",
+  "testo": "Affida al Signore le tue opere e i tuoi progetti riusciranno.",
+  "autore": "Libro dei Proverbi",
+  "fonte": "Pr 16, 3",
+  "livello": 1
+ },
+ {
+  "id": "sp-085",
+  "testo": "Il cuore dell'uomo elabora progetti, ma è il Signore che rende saldi i suoi passi.",
+  "autore": "Libro dei Proverbi",
+  "fonte": "Pr 16, 9",
+  "livello": 1
+ },
+ {
+  "id": "sp-086",
+  "testo": "Va' dalla formica, o pigro, guarda le sue abitudini e diventa saggio.",
+  "autore": "Libro dei Proverbi",
+  "fonte": "Pr 6, 6",
+  "livello": 1
+ },
+ {
+  "id": "sp-087",
+  "testo": "Il ferro si affila con il ferro e l'uomo affina il volto del suo prossimo.",
+  "autore": "Libro dei Proverbi",
+  "fonte": "Pr 27, 17",
+  "livello": 2
+ },
+ {
+  "id": "sp-088",
+  "testo": "Hai visto un uomo svelto nel suo lavoro? Starà al servizio dei re.",
+  "autore": "Libro dei Proverbi",
+  "fonte": "Pr 22, 29",
+  "livello": 1
+ },
+ {
+  "id": "sp-089",
+  "testo": "Prima della rovina viene l'orgoglio e prima della caduta lo spirito altero.",
+  "autore": "Libro dei Proverbi",
+  "fonte": "Pr 16, 18",
+  "livello": 2
+ },
+ {
+  "id": "sp-090",
+  "testo": "Il giusto cade sette volte e si rialza.",
+  "autore": "Libro dei Proverbi",
+  "fonte": "Pr 24, 16",
+  "livello": 1
+ },
+ {
+  "id": "sp-091",
+  "testo": "Tutto ciò che la tua mano è in grado di fare, fallo finché ne sei capace.",
+  "autore": "Qoèlet",
+  "fonte": "Qo 9, 10",
+  "livello": 1
+ },
+ {
+  "id": "sp-092",
+  "testo": "Non temere, perché io sono con te; non smarrirti, perché io sono il tuo Dio. Ti rendo forte e ti vengo in aiuto.",
+  "autore": "Libro di Isaia",
+  "fonte": "Is 41, 10",
+  "livello": 1
+ },
+ {
+  "id": "sp-093",
+  "testo": "Ecco, io faccio una cosa nuova: proprio ora germoglia, non ve ne accorgete?",
+  "autore": "Libro di Isaia",
+  "fonte": "Is 43, 19",
+  "livello": 2
+ },
+ {
+  "id": "sp-094",
+  "testo": "I miei pensieri non sono i vostri pensieri, le vostre vie non sono le mie vie.",
+  "autore": "Libro di Isaia",
+  "fonte": "Is 55, 8",
+  "livello": 3
+ },
+ {
+  "id": "sp-095",
+  "testo": "Io conosco i progetti che ho fatto a vostro riguardo: progetti di pace e non di sventura, per concedervi un futuro pieno di speranza.",
+  "autore": "Libro di Geremia",
+  "fonte": "Ger 29, 11",
+  "livello": 1
+ },
+ {
+  "id": "sp-096",
+  "testo": "Uomo, ti è stato insegnato ciò che è buono e ciò che richiede il Signore da te: praticare la giustizia, amare la bontà, camminare umilmente con il tuo Dio.",
+  "autore": "Libro di Michea",
+  "fonte": "Mi 6, 8",
+  "livello": 2
+ },
+ {
+  "id": "sp-097",
+  "testo": "Il Signore Dio prese l'uomo e lo pose nel giardino di Eden, perché lo coltivasse e lo custodisse.",
+  "autore": "Libro della Genesi",
+  "fonte": "Gen 2, 15",
+  "livello": 2
+ },
+ {
+  "id": "sp-098",
+  "testo": "L'uomo vede l'apparenza, il Signore vede il cuore.",
+  "autore": "Primo libro di Samuele",
+  "fonte": "1 Sam 16, 7",
+  "livello": 2
+ },
+ {
+  "id": "sp-099",
+  "testo": "Tardi ti ho amato, bellezza così antica e così nuova, tardi ti ho amato!",
+  "autore": "Sant'Agostino",
+  "fonte": "Confessioni X, 27",
+  "livello": 3
+ },
+ {
+  "id": "sp-100",
+  "testo": "Colui che ti ha creato senza di te non ti salverà senza di te.",
+  "autore": "Sant'Agostino",
+  "fonte": "Discorsi 169, 13",
+  "livello": 3
+ },
+ {
+  "id": "sp-101",
+  "testo": "Canta, ma cammina: consola col canto la fatica, non amare la pigrizia. Canta e cammina.",
+  "autore": "Sant'Agostino",
+  "fonte": "Discorsi 256, 3",
+  "livello": 2
+ },
+ {
+  "id": "sp-102",
+  "testo": "L'uomo è creato per lodare, riverire e servire Dio nostro Signore, e mediante questo salvare la propria anima.",
+  "autore": "Sant'Ignazio di Loyola",
+  "fonte": "Esercizi spirituali 23, Principio e fondamento",
+  "livello": 3
+ },
+ {
+  "id": "sp-103",
+  "testo": "Non il molto sapere sazia e soddisfa l'anima, ma il sentire e gustare le cose interiormente.",
+  "autore": "Sant'Ignazio di Loyola",
+  "fonte": "Esercizi spirituali 2",
+  "livello": 3
+ },
+ {
+  "id": "sp-104",
+  "testo": "In tempo di desolazione non bisogna mai fare mutamenti, ma restare saldi e costanti nei propositi.",
+  "autore": "Sant'Ignazio di Loyola",
+  "fonte": "Esercizi spirituali 318",
+  "livello": 2
+ },
+ {
+  "id": "sp-105",
+  "testo": "Per me la preghiera è uno slancio del cuore, un semplice sguardo gettato verso il cielo, un grido di riconoscenza e di amore nella prova come nella gioia.",
+  "autore": "Santa Teresa di Lisieux",
+  "fonte": "Storia di un'anima, Manoscritto C",
+  "livello": 1
+ },
+ {
+  "id": "sp-106",
+  "testo": "Se sarete quello che dovete essere, metterete fuoco in tutta Italia.",
+  "autore": "Santa Caterina da Siena",
+  "fonte": "Lettera 368, a Stefano Maconi",
+  "livello": 1
+ },
+ {
+  "id": "sp-107",
+  "testo": "L'ozio è nemico dell'anima.",
+  "autore": "San Benedetto",
+  "fonte": "Regola 48, 1",
+  "livello": 1
+ },
+ {
+  "id": "sp-108",
+  "testo": "Ascolta, o figlio, gli insegnamenti del maestro e porgi l'orecchio del tuo cuore.",
+  "autore": "San Benedetto",
+  "fonte": "Regola, Prologo 1",
+  "livello": 2
+ },
+ {
+  "id": "sp-109",
+  "testo": "Non anteporre nulla all'amore di Cristo.",
+  "autore": "San Benedetto",
+  "fonte": "Regola 4, 21",
+  "livello": 2
+ },
+ {
+  "id": "sp-110",
+  "testo": "Oh, quanto presto passa la gloria del mondo!",
+  "autore": "Tommaso da Kempis",
+  "fonte": "Imitazione di Cristo I, 3",
+  "livello": 2
+ },
+ {
+  "id": "sp-111",
+  "testo": "Se ogni anno estirpassimo un solo vizio, presto diventeremmo perfetti.",
+  "autore": "Tommaso da Kempis",
+  "fonte": "Imitazione di Cristo I, 11",
+  "livello": 2
+ },
+ {
+  "id": "sp-112",
+  "testo": "La grazia non distrugge la natura, ma la perfeziona.",
+  "autore": "San Tommaso d'Aquino",
+  "fonte": "Somma teologica I, q. 1, a. 8, ad 2",
+  "livello": 3
+ },
+ {
+  "id": "sp-113",
+  "testo": "Non abbiate paura! Aprite, anzi, spalancate le porte a Cristo!",
+  "autore": "San Giovanni Paolo II",
+  "fonte": "omelia di inizio pontificato, 22 ottobre 1978",
+  "livello": 1
+ },
+ {
+  "id": "sp-114",
+  "testo": "Chi fa entrare Cristo non perde nulla, nulla, assolutamente nulla di ciò che rende la vita libera, bella e grande.",
+  "autore": "Benedetto XVI",
+  "fonte": "omelia di inizio pontificato, 24 aprile 2005",
+  "livello": 2
+ },
+ {
+  "id": "sp-115",
+  "testo": "Vivere senza una fede, senza un patrimonio da difendere, senza sostenere in una lotta continua la verità, non è vivere, ma vivacchiare.",
+  "autore": "Beato Pier Giorgio Frassati",
+  "fonte": "lettera a Isidoro Bonini, 27 febbraio 1925",
+  "livello": 1
+ },
+ {
+  "id": "sp-116",
+  "testo": "Tutti nascono come originali, ma molti muoiono come fotocopie.",
+  "autore": "Carlo Acutis",
+  "fonte": "citato da papa Francesco, Christus vivit 106",
+  "livello": 1
+ },
+ {
+  "id": "sp-117",
+  "testo": "La gloria di Dio è l'uomo vivente, e la vita dell'uomo è la visione di Dio.",
+  "autore": "Sant'Ireneo di Lione",
+  "fonte": "Contro le eresie IV, 20, 7",
+  "livello": 3
+ },
+ {
+  "id": "sp-118",
+  "testo": "L'ignoranza delle Scritture è ignoranza di Cristo.",
+  "autore": "San Girolamo",
+  "fonte": "Commento a Isaia, prologo",
+  "livello": 2
+ },
+ {
+  "id": "sp-119",
+  "testo": "Alla sera della vita saremo giudicati sull'amore.",
+  "autore": "San Giovanni della Croce",
+  "fonte": "Detti di luce e d'amore 59",
+  "livello": 2
+ },
+ {
+  "id": "sp-120",
+  "testo": "L'orazione non è altro che un rapporto d'amicizia, un trattenersi spesso da solo a solo con Colui da cui sappiamo di essere amati.",
+  "autore": "Santa Teresa d'Avila",
+  "fonte": "Libro della vita 8, 5",
+  "livello": 2
+ },
+ {
+  "id": "sp-121",
+  "testo": "La misura dell'amare Dio è amarlo senza misura.",
+  "autore": "San Bernardo di Chiaravalle",
+  "fonte": "L'amore di Dio I, 1",
+  "livello": 3
+ },
+ {
+  "id": "sp-122",
+  "testo": "Non cerco di capire per credere, ma credo per capire.",
+  "autore": "Sant'Anselmo d'Aosta",
+  "fonte": "Proslogion 1",
+  "livello": 3
+ },
+ {
+  "id": "sp-123",
+  "testo": "Il cuore ha le sue ragioni che la ragione non conosce.",
+  "autore": "Blaise Pascal",
+  "fonte": "Pensieri 277 (Brunschvicg)",
+  "livello": 2
+ },
+ {
+  "id": "sp-124",
+  "testo": "L'ideale cristiano non è stato provato e trovato insufficiente: è stato trovato difficile e lasciato senza provarlo.",
+  "autore": "Gilbert Keith Chesterton",
+  "fonte": "Ciò che non va nel mondo (1910), parte I, cap. 5",
+  "livello": 3
+ },
+ {
+  "id": "sp-125",
+  "testo": "Mira al cielo e avrai in sovrappiù la terra; mira alla terra e non avrai né l'una né l'altro.",
+  "autore": "C. S. Lewis",
+  "fonte": "Il cristianesimo così com'è, libro III, cap. 10",
+  "livello": 2
+ },
+ {
+  "id": "sp-126",
+  "testo": "I guai vengono spesso perché ci si è dato cagione; ma la condotta più cauta e più innocente non basta a tenerli lontani; e quando vengono, o per colpa o senza colpa, la fiducia in Dio li raddolcisce e li rende utili per una vita migliore.",
+  "autore": "Alessandro Manzoni",
+  "fonte": "I promessi sposi, cap. XXXVIII",
+  "livello": 2
+ },
+ {
+  "id": "sp-127",
+  "testo": "E 'n la sua volontade è nostra pace.",
+  "autore": "Dante Alighieri",
+  "fonte": "Paradiso III, 85",
+  "livello": 3
+ },
+ {
+  "id": "sp-128",
+  "testo": "La fede e la ragione sono come le due ali con le quali lo spirito umano s'innalza verso la contemplazione della verità.",
+  "autore": "San Giovanni Paolo II",
+  "fonte": "Fides et ratio (1998), introduzione",
+  "livello": 3
+ },
+ {
+  "id": "sp-129",
+  "testo": "Con il lavoro l'uomo non solo trasforma la natura adattandola alle proprie necessità, ma anche realizza se stesso come uomo, anzi, in un certo senso, diventa più uomo.",
+  "autore": "San Giovanni Paolo II",
+  "fonte": "Laborem exercens (1981) 9",
+  "livello": 3
+ },
+ {
+  "id": "sp-130",
+  "testo": "Padre mio, io mi abbandono a te: fa' di me ciò che ti piace.",
+  "autore": "San Charles de Foucauld",
+  "fonte": "Preghiera di abbandono",
+  "livello": 2
  }
 ]

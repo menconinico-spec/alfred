@@ -208,5 +208,425 @@
   "autore": "Virgilio",
   "fonte": "Georgiche III, 284",
   "livello": 2
+ },
+ {
+  "id": "pr-031",
+  "testo": "Gran parte della vita sfugge a chi fa il male, la maggior parte a chi non fa nulla, tutta a chi fa altro.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 1, 1",
+  "livello": 2
+ },
+ {
+  "id": "pr-032",
+  "testo": "Il più grande ostacolo alla vita è l'attesa, che dipende dal domani e perde l'oggi.",
+  "autore": "Seneca",
+  "fonte": "La brevità della vita 9, 1",
+  "livello": 1
+ },
+ {
+  "id": "pr-033",
+  "testo": "Nessuno tollera che gli occupino i terreni, ma lasciamo che altri invadano la nostra vita: avari del patrimonio, prodighi del tempo, l'unica cosa di cui è onesto essere avari.",
+  "autore": "Seneca",
+  "fonte": "La brevità della vita 3, 1",
+  "livello": 2
+ },
+ {
+  "id": "pr-034",
+  "testo": "Chi è dappertutto non è da nessuna parte.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 2, 2",
+  "livello": 1
+ },
+ {
+  "id": "pr-035",
+  "testo": "La maggior parte di ciò che diciamo e facciamo non è necessaria: chi la elimina avrà più tempo e meno inquietudine. A ogni azione chiediti: è tra le necessarie?",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri IV, 24",
+  "livello": 2
+ },
+ {
+  "id": "pr-036",
+  "testo": "Ogni abitudine e ogni capacità si conserva e cresce con le azioni corrispondenti: quella di camminare camminando, quella di correre correndo.",
+  "autore": "Epitteto",
+  "fonte": "Diatribe II, 18, 1",
+  "livello": 2
+ },
+ {
+  "id": "pr-037",
+  "testo": "Quando allenti per un po' l'attenzione, non credere di poterla riprendere quando vorrai.",
+  "autore": "Epitteto",
+  "fonte": "Diatribe IV, 12, 1",
+  "livello": 2
+ },
+ {
+  "id": "pr-038",
+  "testo": "Il principio è la parte più importante di ogni opera.",
+  "autore": "Platone",
+  "fonte": "Repubblica II, 377a",
+  "livello": 1
+ },
+ {
+  "id": "pr-039",
+  "testo": "Non rimandare a domani e a dopodomani: non riempie il granaio chi lavora svogliato né chi rimanda. L'impegno fa crescere il lavoro.",
+  "autore": "Esiodo",
+  "fonte": "Le opere e i giorni 410-412",
+  "livello": 1
+ },
+ {
+  "id": "pr-040",
+  "testo": "Se aggiungi poco a poco, e lo fai spesso, presto anche il poco diventerà molto.",
+  "autore": "Esiodo",
+  "fonte": "Le opere e i giorni 361-362",
+  "livello": 1
+ },
+ {
+  "id": "pr-041",
+  "testo": "La fatica ostinata vince ogni cosa.",
+  "autore": "Virgilio",
+  "fonte": "Georgiche I, 145-146",
+  "livello": 1
+ },
+ {
+  "id": "pr-042",
+  "testo": "Ci affatica un'operosa inerzia.",
+  "autore": "Orazio",
+  "fonte": "Epistole I, 11, 28",
+  "livello": 3
+ },
+ {
+  "id": "pr-043",
+  "testo": "Opponiti all'inizio: tardi si prepara la medicina, quando i mali si sono rafforzati per i lunghi indugi.",
+  "autore": "Ovidio",
+  "fonte": "Rimedi dell'amore 91-92",
+  "livello": 2
+ },
+ {
+  "id": "pr-044",
+  "testo": "Amici, ho perso una giornata.",
+  "autore": "Tito imperatore",
+  "fonte": "Svetonio, Vita di Tito 8, 1",
+  "livello": 1
+ },
+ {
+  "id": "pr-045",
+  "testo": "Nessun giorno senza una linea.",
+  "autore": "Apelle",
+  "fonte": "Plinio il Vecchio, Storia naturale XXXV, 84",
+  "livello": 1
+ },
+ {
+  "id": "pr-046",
+  "testo": "Ordine: ogni cosa abbia il suo posto; ogni attività il suo tempo.",
+  "autore": "Benjamin Franklin",
+  "fonte": "Autobiografia, parte II (le tredici virtù)",
+  "livello": 1
+ },
+ {
+  "id": "pr-047",
+  "testo": "Risolutezza: decidi di fare ciò che devi; fa' senza mancare ciò che hai deciso.",
+  "autore": "Benjamin Franklin",
+  "fonte": "Autobiografia, parte II (le tredici virtù)",
+  "livello": 1
+ },
+ {
+  "id": "pr-048",
+  "testo": "Operosità: non perdere tempo; sii sempre occupato in qualcosa di utile; elimina ogni azione superflua.",
+  "autore": "Benjamin Franklin",
+  "fonte": "Autobiografia, parte II (le tredici virtù)",
+  "livello": 1
+ },
+ {
+  "id": "pr-049",
+  "testo": "La domanda del mattino: che cosa di buono farò oggi? La domanda della sera: che cosa di buono ho fatto oggi?",
+  "autore": "Benjamin Franklin",
+  "fonte": "Autobiografia, parte II (lo schema della giornata)",
+  "livello": 1
+ },
+ {
+  "id": "pr-050",
+  "testo": "Il tempo perduto non si ritrova più.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "pr-051",
+  "testo": "Un oggi vale due domani.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "pr-052",
+  "testo": "La diligenza è la madre della buona fortuna.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "pr-053",
+  "testo": "Semplicità, semplicità, semplicità! Lasciate che i vostri affari siano due o tre, non cento o mille.",
+  "autore": "Henry David Thoreau",
+  "fonte": "Walden (1854), cap. 2",
+  "livello": 1
+ },
+ {
+  "id": "pr-054",
+  "testo": "Non basta essere occupati: lo sono anche le formiche. La domanda è: di che cosa siamo occupati?",
+  "autore": "Henry David Thoreau",
+  "fonte": "lettera a Harrison Blake, 16 novembre 1857",
+  "livello": 2
+ },
+ {
+  "id": "pr-055",
+  "testo": "Quando danzo, danzo; quando dormo, dormo.",
+  "autore": "Michel de Montaigne",
+  "fonte": "Saggi III, 13",
+  "livello": 2
+ },
+ {
+  "id": "pr-056",
+  "testo": "Dividere ciascuna delle difficoltà che esaminavo in quante più parti possibile, e quante ne servivano per risolverle meglio.",
+  "autore": "Cartesio",
+  "fonte": "Discorso sul metodo, parte II",
+  "livello": 2
+ },
+ {
+  "id": "pr-057",
+  "testo": "Quando un uomo sa che sarà impiccato fra due settimane, la sua mente si concentra in modo meraviglioso.",
+  "autore": "Samuel Johnson",
+  "fonte": "James Boswell, Vita di Samuel Johnson, 19 settembre 1777",
+  "livello": 2
+ },
+ {
+  "id": "pr-058",
+  "testo": "Le catene dell'abitudine di solito sono troppo sottili per essere sentite, finché non diventano troppo forti per essere spezzate.",
+  "autore": "Samuel Johnson",
+  "fonte": "«La visione di Theodore» (1748)",
+  "livello": 2
+ },
+ {
+  "id": "pr-059",
+  "testo": "Non c'è essere umano più infelice di chi non ha alcuna abitudine se non l'indecisione.",
+  "autore": "William James",
+  "fonte": "Principi di psicologia (1890), cap. IV, L'abitudine",
+  "livello": 2
+ },
+ {
+  "id": "pr-060",
+  "testo": "Non permettere mai un'eccezione finché la nuova abitudine non sia ben radicata nella tua vita.",
+  "autore": "William James",
+  "fonte": "Principi di psicologia (1890), cap. IV, L'abitudine",
+  "livello": 1
+ },
+ {
+  "id": "pr-061",
+  "testo": "Sii così bravo che non possano ignorarti.",
+  "autore": "Steve Martin",
+  "fonte": "intervista a Charlie Rose, 2007",
+  "livello": 1
+ },
+ {
+  "id": "pr-062",
+  "testo": "Rendilo evidente, rendilo attraente, rendilo facile, rendilo soddisfacente.",
+  "autore": "James Clear",
+  "fonte": "Atomic Habits (2018), le quattro leggi",
+  "livello": 1
+ },
+ {
+  "id": "pr-063",
+  "testo": "Non saltare mai due volte.",
+  "autore": "James Clear",
+  "fonte": "Atomic Habits (2018), cap. 16",
+  "livello": 1
+ },
+ {
+  "id": "pr-064",
+  "testo": "Comincia con la fine in mente.",
+  "autore": "Stephen Covey",
+  "fonte": "Le 7 regole per avere successo (1989), seconda abitudine",
+  "livello": 1
+ },
+ {
+  "id": "pr-065",
+  "testo": "La chiave non è dare priorità a ciò che c'è nella tua agenda, ma mettere in agenda le tue priorità.",
+  "autore": "Stephen Covey",
+  "fonte": "Le 7 regole per avere successo (1989), terza abitudine",
+  "livello": 1
+ },
+ {
+  "id": "pr-066",
+  "testo": "Se non sei tu a stabilire le priorità della tua vita, lo farà qualcun altro.",
+  "autore": "Greg McKeown",
+  "fonte": "Essenzialismo (2014)",
+  "livello": 1
+ },
+ {
+  "id": "pr-067",
+  "testo": "Qual è l'unica cosa che puoi fare, tale che facendola tutto il resto diventi più facile o inutile?",
+  "autore": "Gary Keller",
+  "fonte": "The ONE Thing (2013)",
+  "livello": 1
+ },
+ {
+  "id": "pr-068",
+  "testo": "Il pomodoro è indivisibile: una volta cominciato, deve suonare.",
+  "autore": "Francesco Cirillo",
+  "fonte": "La Tecnica del Pomodoro, le regole",
+  "livello": 1
+ },
+ {
+  "id": "pr-069",
+  "testo": "Ci vuole sempre più tempo di quanto ti aspetti, anche se tieni conto della legge di Hofstadter.",
+  "autore": "Douglas Hofstadter",
+  "fonte": "Gödel, Escher, Bach (1979)",
+  "livello": 2
+ },
+ {
+  "id": "pr-070",
+  "testo": "Il tempo è la risorsa più scarsa: se non lo si gestisce, non si può gestire nient'altro.",
+  "autore": "Peter Drucker",
+  "fonte": "The Effective Executive (1967), cap. 2",
+  "livello": 1
+ },
+ {
+  "id": "pr-071",
+  "testo": "Focalizzarsi significa dire di no: no alle cento altre buone idee che ci sono.",
+  "autore": "Steve Jobs",
+  "fonte": "Worldwide Developers Conference, 1997",
+  "livello": 2
+ },
+ {
+  "id": "pr-072",
+  "testo": "La vita bene spesa lunga è.",
+  "autore": "Leonardo da Vinci",
+  "fonte": "Codice Trivulziano",
+  "livello": 1
+ },
+ {
+  "id": "pr-073",
+  "testo": "Ché perder tempo a chi più sa più spiace.",
+  "autore": "Dante Alighieri",
+  "fonte": "Purgatorio III, 78",
+  "livello": 2
+ },
+ {
+  "id": "pr-074",
+  "testo": "Chi vuol esser lieto, sia: di doman non c'è certezza.",
+  "autore": "Lorenzo de' Medici",
+  "fonte": "Trionfo di Bacco e Arianna",
+  "livello": 1
+ },
+ {
+  "id": "pr-075",
+  "testo": "Chi tempo ha e tempo aspetta, tempo perde.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "pr-076",
+  "testo": "Chi la dura la vince.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "pr-077",
+  "testo": "Roma non fu fatta in un giorno.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "pr-078",
+  "testo": "Le cose difficili del mondo cominciano sempre da ciò che è facile; le grandi cose del mondo cominciano sempre da ciò che è piccolo.",
+  "autore": "Lao Tzu",
+  "fonte": "Tao Te Ching 63",
+  "livello": 3
+ },
+ {
+  "id": "pr-079",
+  "testo": "È come costruire un monte: se manca un solo cesto di terra e mi fermo, sono io che mi sono fermato.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi, libro IX",
+  "livello": 3
+ },
+ {
+  "id": "pr-080",
+  "testo": "Lavoravo sempre finché non avevo concluso qualcosa, e mi fermavo quando sapevo che cosa sarebbe successo dopo: così ero sicuro di poter andare avanti il giorno seguente.",
+  "autore": "Ernest Hemingway",
+  "fonte": "Festa mobile (1964)",
+  "livello": 2
+ },
+ {
+  "id": "pr-081",
+  "testo": "Un piccolo compito quotidiano, se è davvero quotidiano, batterà le fatiche di un Ercole che lavora a strappi.",
+  "autore": "Anthony Trollope",
+  "fonte": "Autobiografia (1883), cap. 7",
+  "livello": 1
+ },
+ {
+  "id": "pr-082",
+  "testo": "Un uomo che osa sprecare un'ora di tempo non ha scoperto il valore della vita.",
+  "autore": "Charles Darwin",
+  "fonte": "lettera alla sorella Susan, 4 agosto 1836",
+  "livello": 1
+ },
+ {
+  "id": "pr-083",
+  "testo": "Non avrei mai potuto fare ciò che ho fatto senza le abitudini di puntualità, ordine e diligenza, e senza la decisione di concentrarmi su una cosa sola alla volta.",
+  "autore": "Charles Dickens",
+  "fonte": "David Copperfield (1850), cap. 42",
+  "livello": 2
+ },
+ {
+  "id": "pr-084",
+  "testo": "La procrastinazione è la ladra del tempo.",
+  "autore": "Edward Young",
+  "fonte": "I pensieri notturni (1742), Notte I",
+  "livello": 1
+ },
+ {
+  "id": "pr-085",
+  "testo": "C'è tempo per tutto nel corso della giornata, se fai una cosa alla volta; ma non basta un anno, se vuoi farne due insieme.",
+  "autore": "Lord Chesterfield",
+  "fonte": "Lettere al figlio",
+  "livello": 1
+ },
+ {
+  "id": "pr-086",
+  "testo": "Sii rapido, ma non avere fretta.",
+  "autore": "John Wooden",
+  "fonte": "massima ripetuta ai suoi giocatori, in Wooden: A Lifetime of Observations and Reflections (1997)",
+  "livello": 1
+ },
+ {
+  "id": "pr-087",
+  "testo": "Al mattino ti svegli, ed ecco: il tuo borsellino è magicamente pieno di ventiquattro ore del tessuto non ancora tessuto della tua vita.",
+  "autore": "Arnold Bennett",
+  "fonte": "Come vivere con 24 ore al giorno (1908), cap. 2",
+  "livello": 2
+ },
+ {
+  "id": "pr-088",
+  "testo": "Scrivi nel tuo cuore che ogni giorno è il giorno migliore dell'anno.",
+  "autore": "Ralph Waldo Emerson",
+  "fonte": "Società e solitudine (1870), «Lavori e giorni»",
+  "livello": 1
+ },
+ {
+  "id": "pr-089",
+  "testo": "Il modo in cui passiamo le nostre giornate è, naturalmente, il modo in cui passiamo la nostra vita.",
+  "autore": "Annie Dillard",
+  "fonte": "Vivere scrivendo (1989)",
+  "livello": 3
+ },
+ {
+  "id": "pr-090",
+  "testo": "L'ispirazione è un ospite che non ama visitare i pigri.",
+  "autore": "Pëtr Il'ič Čajkovskij",
+  "fonte": "lettera a Nadežda von Meck, 1878",
+  "livello": 1
  }
 ]

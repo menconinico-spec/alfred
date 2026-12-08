@@ -208,5 +208,383 @@
   "autore": "Proverbio italiano",
   "fonte": "tradizione popolare",
   "livello": 1
+ },
+ {
+  "id": "co-031",
+  "testo": "Mantenete questa regola di vita sana e salutare: concedete al corpo solo quanto basta alla buona salute. Il cibo plachi la fame, la bevanda spenga la sete, la veste tenga lontano il freddo, la casa ripari dalle intemperie.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 8, 5",
+  "livello": 2
+ },
+ {
+  "id": "co-032",
+  "testo": "Stabilisci alcuni giorni in cui, contento di pochissimo e del cibo più povero, con una veste ruvida, tu dica a te stesso: «È questo che temevo?»",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 18, 5",
+  "livello": 3
+ },
+ {
+  "id": "co-033",
+  "testo": "È contro natura tormentare il proprio corpo. La filosofia esige frugalità, non penitenza.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 5, 4-5",
+  "livello": 2
+ },
+ {
+  "id": "co-034",
+  "testo": "Bisogna concedere riposo all'animo: riposato, si rialzerà migliore e più vigoroso.",
+  "autore": "Seneca",
+  "fonte": "La tranquillità dell'animo 17, 5",
+  "livello": 1
+ },
+ {
+  "id": "co-035",
+  "testo": "L'uomo non è soltanto anima né soltanto corpo, ma un composto dei due: chi si esercita deve dunque prendersi cura di entrambi.",
+  "autore": "Musonio Rufo",
+  "fonte": "Diatribe VI, Sull'esercizio",
+  "livello": 2
+ },
+ {
+  "id": "co-036",
+  "testo": "Quando ti sarai abituato a una vita frugale nelle cose del corpo, non vantartene. E se vuoi esercitarti alla fatica, fallo per te e non per gli altri.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 47",
+  "livello": 2
+ },
+ {
+  "id": "co-037",
+  "testo": "Delle cose del corpo prendi solo quanto serve all'uso: cibo, bevanda, vesti, casa. Elimina tutto ciò che è per ostentazione o per lusso.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 33, 7",
+  "livello": 2
+ },
+ {
+  "id": "co-038",
+  "testo": "È vergognoso che in questa vita, mentre il corpo non si arrende, sia l'anima ad arrendersi per prima.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VI, 29",
+  "livello": 2
+ },
+ {
+  "id": "co-039",
+  "testo": "Curava il proprio corpo con misura: non come chi è attaccato alla vita né per vanità, ma senza trascurarlo, così da aver raramente bisogno di medici e medicine.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri I, 16 (su Antonino Pio)",
+  "livello": 2
+ },
+ {
+  "id": "co-040",
+  "testo": "Dal mio precettore ho imparato a sopportare la fatica, ad aver bisogno di poco e a lavorare con le mie mani.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri I, 5",
+  "livello": 1
+ },
+ {
+  "id": "co-041",
+  "testo": "In ogni dolore ricorda che non è né insopportabile né eterno, se tieni a mente i suoi limiti e non vi aggiungi nulla con l'immaginazione.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VII, 64 (citando Epicuro)",
+  "livello": 2
+ },
+ {
+  "id": "co-042",
+  "testo": "Se vogliamo considerare l'eccellenza e la dignità della natura umana, capiremo quanto sia turpe abbandonarsi al lusso e alla mollezza, e quanto onesto vivere con parsimonia, continenza, austerità e sobrietà.",
+  "autore": "Cicerone",
+  "fonte": "I doveri I, 106",
+  "livello": 2
+ },
+ {
+  "id": "co-043",
+  "testo": "L'abitudine alle fatiche rende più facile sopportare il dolore.",
+  "autore": "Cicerone",
+  "fonte": "Tuscolane II, 35",
+  "livello": 1
+ },
+ {
+  "id": "co-044",
+  "testo": "Bisogna esercitare il corpo e prepararlo in modo che possa obbedire al senno e alla ragione nel portare a termine gli impegni e nel sopportare la fatica.",
+  "autore": "Cicerone",
+  "fonte": "I doveri I, 79",
+  "livello": 1
+ },
+ {
+  "id": "co-045",
+  "testo": "L'esercizio e la temperanza possono conservare anche nella vecchiaia qualcosa dell'antico vigore.",
+  "autore": "Cicerone",
+  "fonte": "Cato maior de senectute 34",
+  "livello": 1
+ },
+ {
+  "id": "co-046",
+  "testo": "Il dolore è inevitabile. La sofferenza è facoltativa.",
+  "autore": "Haruki Murakami",
+  "fonte": "L'arte di correre (2007), prefazione, mantra di un maratoneta",
+  "livello": 1
+ },
+ {
+  "id": "co-047",
+  "testo": "Scrittore (e corridore). Almeno non ha mai camminato.",
+  "autore": "Haruki Murakami",
+  "fonte": "L'arte di correre (2007), l'epitaffio che desidera",
+  "livello": 1
+ },
+ {
+  "id": "co-048",
+  "testo": "Né la sazietà, né il digiuno, né altro è buono quando oltrepassa la misura della natura.",
+  "autore": "Ippocrate",
+  "fonte": "Aforismi II, 4",
+  "livello": 2
+ },
+ {
+  "id": "co-049",
+  "testo": "Il cibo e l'esercizio, pur avendo proprietà opposte, collaborano a produrre la salute.",
+  "autore": "Ippocrate",
+  "fonte": "Sul regime I, 2",
+  "livello": 2
+ },
+ {
+  "id": "co-050",
+  "testo": "La salute è una cosa preziosa, e la sola che meriti davvero che vi si impieghino non solo il tempo, il sudore, la fatica e i beni, ma anche la vita per ottenerla.",
+  "autore": "Michel de Montaigne",
+  "fonte": "Saggi II, 37",
+  "livello": 2
+ },
+ {
+  "id": "co-051",
+  "testo": "In generale, nove decimi della nostra felicità si fondano unicamente sulla salute.",
+  "autore": "Arthur Schopenhauer",
+  "fonte": "Aforismi sulla saggezza del vivere, cap. II",
+  "livello": 2
+ },
+ {
+  "id": "co-052",
+  "testo": "La più grande delle follie è sacrificare la salute per qualsiasi altra cosa: guadagno, carriera, erudizione, fama.",
+  "autore": "Arthur Schopenhauer",
+  "fonte": "Aforismi sulla saggezza del vivere, cap. II",
+  "livello": 2
+ },
+ {
+  "id": "co-053",
+  "testo": "Stare seduti il meno possibile; non credere a nessun pensiero che non sia nato all'aria aperta e in libero movimento.",
+  "autore": "Friedrich Nietzsche",
+  "fonte": "Ecce homo, «Perché sono così accorto», 1",
+  "livello": 2
+ },
+ {
+  "id": "co-054",
+  "testo": "Penso di non poter conservare la salute e l'animo se non passo almeno quattro ore al giorno, e di solito di più, a camminare per boschi, colline e campi, libero da ogni impegno.",
+  "autore": "Henry David Thoreau",
+  "fonte": "Camminare (1862)",
+  "livello": 2
+ },
+ {
+  "id": "co-055",
+  "testo": "Esercitate continuamente il suo corpo; rendetelo robusto e sano, per renderlo saggio e ragionevole.",
+  "autore": "Jean-Jacques Rousseau",
+  "fonte": "Emilio, libro II",
+  "livello": 1
+ },
+ {
+  "id": "co-056",
+  "testo": "Camminare ha qualcosa che anima e ravviva le mie idee: quasi non riesco a pensare quando sto fermo; bisogna che il mio corpo sia in movimento perché vi si metta la mente.",
+  "autore": "Jean-Jacques Rousseau",
+  "fonte": "Confessioni, libro IV",
+  "livello": 2
+ },
+ {
+  "id": "co-057",
+  "testo": "Per allungare la vita, accorcia i pasti.",
+  "autore": "Benjamin Franklin",
+  "fonte": "Poor Richard's Almanack, 1733",
+  "livello": 1
+ },
+ {
+  "id": "co-058",
+  "testo": "Temperanza: non mangiare fino all'intorpidimento; non bere fino all'ebbrezza.",
+  "autore": "Benjamin Franklin",
+  "fonte": "Autobiografia, parte II (le tredici virtù)",
+  "livello": 1
+ },
+ {
+  "id": "co-059",
+  "testo": "La forma fisica non è solo una delle chiavi più importanti di un corpo sano: è la base di un'attività intellettuale dinamica e creativa.",
+  "autore": "John F. Kennedy",
+  "fonte": "«The Soft American», Sports Illustrated, 26 dicembre 1960",
+  "livello": 1
+ },
+ {
+  "id": "co-060",
+  "testo": "Massima efficacia, mutuo benessere e prosperità.",
+  "autore": "Jigorō Kanō",
+  "fonte": "i due principi del judo (Seiryoku zen'yō, Jita kyōei)",
+  "livello": 2
+ },
+ {
+  "id": "co-061",
+  "testo": "Mille giorni di allenamento per forgiare, diecimila giorni per affinare.",
+  "autore": "Miyamoto Musashi",
+  "fonte": "Il libro dei cinque anelli, Libro dell'Acqua",
+  "livello": 3
+ },
+ {
+  "id": "co-062",
+  "testo": "Il sonno è la cosa più efficace che possiamo fare ogni giorno per rimettere in salute il cervello e il corpo.",
+  "autore": "Matthew Walker",
+  "fonte": "Perché dormiamo (2017)",
+  "livello": 1
+ },
+ {
+  "id": "co-063",
+  "testo": "Il sonno innocente, il sonno che dipana la matassa arruffata degli affanni, balsamo delle menti ferite, nutrimento principale al banchetto della vita.",
+  "autore": "William Shakespeare",
+  "fonte": "Macbeth II, 2",
+  "livello": 2
+ },
+ {
+  "id": "co-064",
+  "testo": "Benedetto chi inventò il sonno, mantello che copre tutti i pensieri umani.",
+  "autore": "Miguel de Cervantes",
+  "fonte": "Don Chisciotte, parte II, cap. 68",
+  "livello": 1
+ },
+ {
+  "id": "co-065",
+  "testo": "L'inerzia infiacchisce il corpo, la fatica lo rafforza: quella porta una vecchiaia precoce, questa una lunga giovinezza.",
+  "autore": "Aulo Cornelio Celso",
+  "fonte": "La medicina I, 1",
+  "livello": 1
+ },
+ {
+  "id": "co-066",
+  "testo": "Disprezza i piaceri: nuoce il piacere comprato col dolore.",
+  "autore": "Orazio",
+  "fonte": "Epistole I, 2, 55",
+  "livello": 2
+ },
+ {
+  "id": "co-067",
+  "testo": "Vedi come l'ozio guasta il corpo pigro, come le acque si corrompono se non si muovono.",
+  "autore": "Ovidio",
+  "fonte": "Epistulae ex Ponto I, 5, 5-6",
+  "livello": 1
+ },
+ {
+  "id": "co-068",
+  "testo": "Ciò che non ha il suo alternarsi di riposo non dura.",
+  "autore": "Ovidio",
+  "fonte": "Heroides IV, 89",
+  "livello": 1
+ },
+ {
+  "id": "co-069",
+  "testo": "Presto spezzerai l'arco se lo terrai sempre teso; se invece lo allenti, sarà pronto quando vorrai.",
+  "autore": "Fedro",
+  "fonte": "Favole III, 14",
+  "livello": 1
+ },
+ {
+  "id": "co-070",
+  "testo": "Dedica ogni giorno circa due ore all'esercizio. Camminare è il miglior esercizio possibile: abituati a camminare molto a lungo.",
+  "autore": "Thomas Jefferson",
+  "fonte": "lettera a Peter Carr, 19 agosto 1785",
+  "livello": 1
+ },
+ {
+  "id": "co-071",
+  "testo": "Un corpo forte rende forte la mente.",
+  "autore": "Thomas Jefferson",
+  "fonte": "lettera a Peter Carr, 19 agosto 1785",
+  "livello": 1
+ },
+ {
+  "id": "co-072",
+  "testo": "Non predico la dottrina della quiete ignobile, ma quella della vita faticosa, la vita della fatica e dello sforzo, del lavoro e della lotta.",
+  "autore": "Theodore Roosevelt",
+  "fonte": "discorso «The Strenuous Life», Chicago, 10 aprile 1899",
+  "livello": 1
+ },
+ {
+  "id": "co-073",
+  "testo": "Una mela al giorno toglie il medico di torno.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "co-074",
+  "testo": "Chi ha la salute è ricco e non lo sa.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "co-075",
+  "testo": "Ne uccide più la gola che la spada.",
+  "autore": "Proverbio latino",
+  "fonte": "tradizione medievale («Plures occidit gula quam gladius»)",
+  "livello": 1
+ },
+ {
+  "id": "co-076",
+  "testo": "Se ti mancano i medici, siano tuoi medici queste tre cose: animo lieto, riposo e dieta moderata.",
+  "autore": "Scuola medica salernitana",
+  "fonte": "Regimen sanitatis salernitanum",
+  "livello": 1
+ },
+ {
+  "id": "co-077",
+  "testo": "Quando pensi di aver finito, sei solo al quaranta per cento di ciò che puoi dare.",
+  "autore": "David Goggins",
+  "fonte": "Can't Hurt Me (2018), la regola del 40%",
+  "livello": 1
+ },
+ {
+  "id": "co-078",
+  "testo": "Socrate non trascurava il corpo e biasimava chi lo trascurava. Disapprovava il mangiare troppo e poi faticare troppo, ma approvava lo smaltire con l'esercizio quanto l'anima accetta con piacere.",
+  "autore": "Senofonte",
+  "fonte": "Memorabili I, 2, 4",
+  "livello": 2
+ },
+ {
+  "id": "co-079",
+  "testo": "La forma fisica è il primo requisito della felicità.",
+  "autore": "Joseph Pilates",
+  "fonte": "Return to Life Through Contrology (1945)",
+  "livello": 1
+ },
+ {
+  "id": "co-080",
+  "testo": "La fatica e il piacere, diversissimi per natura, sono uniti tra loro da un vincolo naturale.",
+  "autore": "Tito Livio",
+  "fonte": "Storia di Roma V, 4, 4",
+  "livello": 2
+ },
+ {
+  "id": "co-081",
+  "testo": "Davanti al valore gli dèi immortali hanno posto il sudore: lungo e ripido è il sentiero che vi conduce, e aspro all'inizio; ma quando si giunge in cima, diventa facile.",
+  "autore": "Esiodo",
+  "fonte": "Le opere e i giorni 289-292",
+  "livello": 3
+ },
+ {
+  "id": "co-082",
+  "testo": "Il pane e l'acqua danno il piacere più grande quando li porta alla bocca chi ne ha bisogno.",
+  "autore": "Epicuro",
+  "fonte": "Lettera a Meneceo 131",
+  "livello": 2
+ },
+ {
+  "id": "co-083",
+  "testo": "La voce della carne: non avere fame, non avere sete, non avere freddo.",
+  "autore": "Epicuro",
+  "fonte": "Sentenze Vaticane 33",
+  "livello": 3
+ },
+ {
+  "id": "co-084",
+  "testo": "La salute del corpo e la serenità dell'anima: questo è il fine della vita felice.",
+  "autore": "Epicuro",
+  "fonte": "Lettera a Meneceo 128",
+  "livello": 2
  }
 ]

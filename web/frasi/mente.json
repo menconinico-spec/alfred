@@ -208,5 +208,523 @@
   "autore": "Orazio",
   "fonte": "Epistole I, 2, 40",
   "livello": 1
+ },
+ {
+  "id": "me-031",
+  "testo": "Togli l'opinione, e sarà tolto il «sono stato danneggiato»; togli il «sono stato danneggiato», e sarà tolto il danno.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri IV, 7",
+  "livello": 2
+ },
+ {
+  "id": "me-032",
+  "testo": "Il modo migliore di vendicarti è non diventare simile a chi ti ha fatto del male.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VI, 6",
+  "livello": 1
+ },
+ {
+  "id": "me-033",
+  "testo": "Non ti turbi il futuro: lo affronterai, se sarà necessario, con la stessa ragione di cui ti servi ora per il presente.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VII, 8",
+  "livello": 1
+ },
+ {
+  "id": "me-034",
+  "testo": "Sii come il promontorio contro cui si infrangono di continuo le onde: resta saldo, e intorno a lui si placa il ribollire dell'acqua.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri IV, 49",
+  "livello": 2
+ },
+ {
+  "id": "me-035",
+  "testo": "Quali saranno i tuoi pensieri abituali, tale sarà la tua mente: perché l'anima si tinge dei pensieri.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri V, 16",
+  "livello": 2
+ },
+ {
+  "id": "me-036",
+  "testo": "Al mattino comincia col dire a te stesso: incontrerò l'indiscreto, l'ingrato, l'arrogante, l'invidioso. Nessuno di loro può farmi del male.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri II, 1",
+  "livello": 2
+ },
+ {
+  "id": "me-037",
+  "testo": "Non lasciarti turbare dall'immagine di tutta la tua vita; ma a ogni difficoltà presente chiediti: che cosa c'è qui di insopportabile?",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VIII, 36",
+  "livello": 2
+ },
+ {
+  "id": "me-038",
+  "testo": "Ciascuno ama se stesso più di tutti, eppure tiene in maggior conto l'opinione degli altri su di sé che la propria.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri XII, 4",
+  "livello": 2
+ },
+ {
+  "id": "me-039",
+  "testo": "Bada di non diventare un Cesare, di non tingerti di porpora. Conservati semplice, buono, puro, serio, amico del giusto, coraggioso nei doveri.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VI, 30",
+  "livello": 3
+ },
+ {
+  "id": "me-040",
+  "testo": "Non vivere come se dovessi vivere diecimila anni. Il destino incombe: finché vivi, finché puoi, diventa buono.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri IV, 17",
+  "livello": 2
+ },
+ {
+  "id": "me-041",
+  "testo": "Ciascuno vive soltanto il presente, questo istante; il resto o è già vissuto o è incerto.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri III, 10",
+  "livello": 3
+ },
+ {
+  "id": "me-042",
+  "testo": "Quando qualcuno ti irrita, sappi che è il tuo giudizio a irritarti.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 20",
+  "livello": 1
+ },
+ {
+  "id": "me-043",
+  "testo": "Se vuoi progredire, accetta di sembrare sciocco e ingenuo riguardo alle cose esterne.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 13",
+  "livello": 2
+ },
+ {
+  "id": "me-044",
+  "testo": "È impossibile che uno impari ciò che crede di sapere già.",
+  "autore": "Epitteto",
+  "fonte": "Diatribe II, 17, 1",
+  "livello": 1
+ },
+ {
+  "id": "me-045",
+  "testo": "Gli uomini, mentre insegnano, imparano.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 7, 8",
+  "livello": 1
+ },
+ {
+  "id": "me-046",
+  "testo": "Il nostro male non viene da fuori: è dentro di noi.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 50, 4",
+  "livello": 2
+ },
+ {
+  "id": "me-047",
+  "testo": "Bisogna continuare a imparare finché non si sa; e, se crediamo al proverbio, finché si vive.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 76, 3",
+  "livello": 1
+ },
+ {
+  "id": "me-048",
+  "testo": "Quale tuo vizio hai sanato oggi? A quale difetto hai resistito? In che cosa sei migliore?",
+  "autore": "Seneca",
+  "fonte": "L'ira III, 36, 1 (l'esame della sera di Sestio)",
+  "livello": 2
+ },
+ {
+  "id": "me-049",
+  "testo": "Ogni giorno moriamo: ogni giorno ci viene tolta una parte della vita.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 24, 20",
+  "livello": 3
+ },
+ {
+  "id": "me-050",
+  "testo": "La sventura è occasione di virtù.",
+  "autore": "Seneca",
+  "fonte": "La provvidenza 4, 6",
+  "livello": 2
+ },
+ {
+  "id": "me-051",
+  "testo": "Il destino guida chi lo accetta, trascina chi gli resiste.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 107, 11 (traducendo Cleante)",
+  "livello": 2
+ },
+ {
+  "id": "me-052",
+  "testo": "È proprio di uno stomaco viziato assaggiare molte cose: leggi sempre autori di provato valore.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 2, 4",
+  "livello": 2
+ },
+ {
+  "id": "me-053",
+  "testo": "Dobbiamo imitare le api: raccogliere da letture diverse, poi fondere in un solo sapore ciò che abbiamo raccolto.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 84, 3-5",
+  "livello": 2
+ },
+ {
+  "id": "me-054",
+  "testo": "Tutti gli uomini per natura desiderano sapere.",
+  "autore": "Aristotele",
+  "fonte": "Metafisica I, 1",
+  "livello": 1
+ },
+ {
+  "id": "me-055",
+  "testo": "Almeno in questo sono più sapiente di lui: ciò che non so, non credo nemmeno di saperlo.",
+  "autore": "Socrate",
+  "fonte": "Platone, Apologia di Socrate 21d",
+  "livello": 2
+ },
+ {
+  "id": "me-056",
+  "testo": "La prima e la migliore delle vittorie è vincere se stessi.",
+  "autore": "Platone",
+  "fonte": "Leggi I, 626e",
+  "livello": 2
+ },
+ {
+  "id": "me-057",
+  "testo": "Non si può discendere due volte nello stesso fiume.",
+  "autore": "Eraclito",
+  "fonte": "frammento 91",
+  "livello": 3
+ },
+ {
+  "id": "me-058",
+  "testo": "L'uomo è solo una canna, la più debole della natura; ma è una canna che pensa.",
+  "autore": "Blaise Pascal",
+  "fonte": "Pensieri 347 (Brunschvicg)",
+  "livello": 3
+ },
+ {
+  "id": "me-059",
+  "testo": "Il mio mestiere e la mia arte è vivere.",
+  "autore": "Michel de Montaigne",
+  "fonte": "Saggi II, 6",
+  "livello": 2
+ },
+ {
+  "id": "me-060",
+  "testo": "Chi teme di soffrire soffre già di ciò che teme.",
+  "autore": "Michel de Montaigne",
+  "fonte": "Saggi III, 13",
+  "livello": 1
+ },
+ {
+  "id": "me-061",
+  "testo": "Meglio una testa ben fatta che una testa ben piena.",
+  "autore": "Michel de Montaigne",
+  "fonte": "Saggi I, 26",
+  "livello": 2
+ },
+ {
+  "id": "me-062",
+  "testo": "Se si ha il proprio perché della vita, si sopporta quasi ogni come.",
+  "autore": "Friedrich Nietzsche",
+  "fonte": "Crepuscolo degli idoli, Massime e frecce 12",
+  "livello": 2
+ },
+ {
+  "id": "me-063",
+  "testo": "Dalla scuola di guerra della vita: ciò che non mi uccide mi rende più forte.",
+  "autore": "Friedrich Nietzsche",
+  "fonte": "Crepuscolo degli idoli, Massime e frecce 8",
+  "livello": 1
+ },
+ {
+  "id": "me-064",
+  "testo": "Chi lotta con i mostri deve guardarsi dal diventare egli stesso un mostro. E se guarderai a lungo nell'abisso, anche l'abisso guarderà dentro di te.",
+  "autore": "Friedrich Nietzsche",
+  "fonte": "Al di là del bene e del male 146",
+  "livello": 3
+ },
+ {
+  "id": "me-065",
+  "testo": "Che cosa dice la tua coscienza? «Devi diventare ciò che sei».",
+  "autore": "Friedrich Nietzsche",
+  "fonte": "La gaia scienza 270",
+  "livello": 3
+ },
+ {
+  "id": "me-066",
+  "testo": "La vita può essere capita solo all'indietro, ma deve essere vissuta in avanti.",
+  "autore": "Søren Kierkegaard",
+  "fonte": "Diario, 1843",
+  "livello": 3
+ },
+ {
+  "id": "me-067",
+  "testo": "Mi sono sforzato di non deridere, non compiangere, non detestare le azioni umane, ma di comprenderle.",
+  "autore": "Baruch Spinoza",
+  "fonte": "Trattato politico I, 4",
+  "livello": 3
+ },
+ {
+  "id": "me-068",
+  "testo": "Chi conosce gli altri è sapiente; chi conosce se stesso è illuminato. Chi vince gli altri è forte; chi vince se stesso è potente.",
+  "autore": "Lao Tzu",
+  "fonte": "Tao Te Ching 33",
+  "livello": 2
+ },
+ {
+  "id": "me-069",
+  "testo": "Sapere di sapere ciò che si sa, e sapere di non sapere ciò che non si sa: questo è sapere.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi II, 17",
+  "livello": 1
+ },
+ {
+  "id": "me-070",
+  "testo": "Imparare senza riflettere è fatica perduta; riflettere senza imparare è pericoloso.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi II, 15",
+  "livello": 2
+ },
+ {
+  "id": "me-071",
+  "testo": "Solo quando arriva il freddo dell'anno si capisce che il pino e il cipresso sono gli ultimi a perdere le foglie.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi, libro IX",
+  "livello": 3
+ },
+ {
+  "id": "me-072",
+  "testo": "Non è il critico che conta. Il merito è di chi sta davvero nell'arena, con il volto segnato da polvere, sudore e sangue; che lotta con valore, sbaglia e torna a mancare il colpo, ma che se fallisce, fallisce osando grandemente.",
+  "autore": "Theodore Roosevelt",
+  "fonte": "discorso «Citizenship in a Republic», Sorbona, 23 aprile 1910",
+  "livello": 1
+ },
+ {
+  "id": "me-073",
+  "testo": "Svuota la mente. Sii informe, senza forma, come l'acqua. Sii acqua, amico mio.",
+  "autore": "Bruce Lee",
+  "fonte": "serie Longstreet, episodio «The Way of the Intercepting Fist», 1971",
+  "livello": 2
+ },
+ {
+  "id": "me-074",
+  "testo": "Come il ferro senza esercizio arrugginisce e l'acqua ferma si corrompe, così l'ingegno senza esercizio si guasta.",
+  "autore": "Leonardo da Vinci",
+  "fonte": "Codice Atlantico",
+  "livello": 1
+ },
+ {
+  "id": "me-075",
+  "testo": "Acquista in gioventù ciò che ristori il danno della tua vecchiaia: se la vecchiaia ha per cibo la sapienza, adoperati da giovane perché quel nutrimento non le manchi.",
+  "autore": "Leonardo da Vinci",
+  "fonte": "Codice Atlantico",
+  "livello": 2
+ },
+ {
+  "id": "me-076",
+  "testo": "Non ragioniam di lor, ma guarda e passa.",
+  "autore": "Dante Alighieri",
+  "fonte": "Inferno III, 51",
+  "livello": 1
+ },
+ {
+  "id": "me-077",
+  "testo": "Vien dietro a me, e lascia dir le genti: sta come torre ferma, che non crolla già mai la cima per soffiar di venti.",
+  "autore": "Dante Alighieri",
+  "fonte": "Purgatorio V, 13-15",
+  "livello": 2
+ },
+ {
+  "id": "me-078",
+  "testo": "Sii sincero con te stesso; e ne seguirà, come la notte segue il giorno, che non potrai essere falso con nessuno.",
+  "autore": "William Shakespeare",
+  "fonte": "Amleto I, 3",
+  "livello": 1
+ },
+ {
+  "id": "me-079",
+  "testo": "I codardi muoiono molte volte prima della loro morte; il valoroso assapora la morte una volta sola.",
+  "autore": "William Shakespeare",
+  "fonte": "Giulio Cesare II, 2",
+  "livello": 2
+ },
+ {
+  "id": "me-080",
+  "testo": "Ciò che hai ereditato dai padri, riconquistalo, per possederlo davvero.",
+  "autore": "Johann Wolfgang von Goethe",
+  "fonte": "Faust I, vv. 682-683",
+  "livello": 3
+ },
+ {
+  "id": "me-081",
+  "testo": "Sapere aude! Abbi il coraggio di servirti della tua propria intelligenza!",
+  "autore": "Immanuel Kant",
+  "fonte": "Risposta alla domanda: che cos'è l'Illuminismo? (1784)",
+  "livello": 2
+ },
+ {
+  "id": "me-082",
+  "testo": "Non basta avere un buon ingegno: l'essenziale è applicarlo bene.",
+  "autore": "Cartesio",
+  "fonte": "Discorso sul metodo, parte I",
+  "livello": 1
+ },
+ {
+  "id": "me-083",
+  "testo": "Alcuni libri vanno assaggiati, altri inghiottiti, e pochi masticati e digeriti.",
+  "autore": "Francis Bacon",
+  "fonte": "Saggi, «Degli studi» (1625)",
+  "livello": 1
+ },
+ {
+  "id": "me-084",
+  "testo": "La lettura rende l'uomo completo, la conversazione lo rende pronto, la scrittura lo rende preciso.",
+  "autore": "Francis Bacon",
+  "fonte": "Saggi, «Degli studi» (1625)",
+  "livello": 1
+ },
+ {
+  "id": "me-085",
+  "testo": "La conoscenza stessa è potere.",
+  "autore": "Francis Bacon",
+  "fonte": "Meditationes sacrae (1597)",
+  "livello": 1
+ },
+ {
+  "id": "me-086",
+  "testo": "La filosofia è scritta in questo grandissimo libro che continuamente ci sta aperto innanzi agli occhi, io dico l'universo.",
+  "autore": "Galileo Galilei",
+  "fonte": "Il Saggiatore (1623), cap. 6",
+  "livello": 3
+ },
+ {
+  "id": "me-087",
+  "testo": "La mente non ha bisogno, come un vaso, di essere riempita, ma come la legna, di una scintilla che la accenda.",
+  "autore": "Plutarco",
+  "fonte": "L'arte di ascoltare 18 (Moralia 48c)",
+  "livello": 2
+ },
+ {
+  "id": "me-088",
+  "testo": "La filosofia è la coltivazione dell'animo.",
+  "autore": "Cicerone",
+  "fonte": "Tuscolane II, 13",
+  "livello": 2
+ },
+ {
+  "id": "me-089",
+  "testo": "Questi studi nutrono la giovinezza, dilettano la vecchiaia, adornano la fortuna, offrono rifugio e conforto nelle avversità.",
+  "autore": "Cicerone",
+  "fonte": "In difesa del poeta Archia 16",
+  "livello": 2
+ },
+ {
+  "id": "me-090",
+  "testo": "Ricordati di conservare la mente serena nelle difficoltà.",
+  "autore": "Orazio",
+  "fonte": "Odi II, 3, 1-2",
+  "livello": 1
+ },
+ {
+  "id": "me-091",
+  "testo": "L'ira è una breve follia.",
+  "autore": "Orazio",
+  "fonte": "Epistole I, 2, 62",
+  "livello": 1
+ },
+ {
+  "id": "me-092",
+  "testo": "Forse un giorno anche questo ricordare sarà piacevole.",
+  "autore": "Virgilio",
+  "fonte": "Eneide I, 203",
+  "livello": 1
+ },
+ {
+  "id": "me-093",
+  "testo": "Possono, perché credono di potere.",
+  "autore": "Virgilio",
+  "fonte": "Eneide V, 231",
+  "livello": 1
+ },
+ {
+  "id": "me-094",
+  "testo": "Sono un uomo: niente di ciò che è umano lo ritengo estraneo a me.",
+  "autore": "Terenzio",
+  "fonte": "Il punitore di se stesso, v. 77",
+  "livello": 2
+ },
+ {
+  "id": "me-095",
+  "testo": "Niente è misero se non quando lo ritieni tale.",
+  "autore": "Severino Boezio",
+  "fonte": "La consolazione della filosofia II, prosa 4",
+  "livello": 2
+ },
+ {
+  "id": "me-096",
+  "testo": "Nulla può darti pace se non te stesso.",
+  "autore": "Ralph Waldo Emerson",
+  "fonte": "Fiducia in se stessi (1841)",
+  "livello": 1
+ },
+ {
+  "id": "me-097",
+  "testo": "Una sciocca coerenza è lo spauracchio delle piccole menti.",
+  "autore": "Ralph Waldo Emerson",
+  "fonte": "Fiducia in se stessi (1841)",
+  "livello": 2
+ },
+ {
+  "id": "me-098",
+  "testo": "Andai nei boschi perché volevo vivere con saggezza, affrontare solo i fatti essenziali della vita, e vedere se non riuscivo a imparare quel che essa aveva da insegnarmi.",
+  "autore": "Henry David Thoreau",
+  "fonte": "Walden (1854), cap. 2",
+  "livello": 2
+ },
+ {
+  "id": "me-099",
+  "testo": "Niente nella vita è così importante come pensi che sia mentre ci stai pensando.",
+  "autore": "Daniel Kahneman",
+  "fonte": "Pensieri lenti e veloci (2011), cap. 38",
+  "livello": 2
+ },
+ {
+  "id": "me-100",
+  "testo": "Quando non siamo più in grado di cambiare una situazione, siamo chiamati a cambiare noi stessi.",
+  "autore": "Viktor Frankl",
+  "fonte": "Uno psicologo nei lager (1946), parte II",
+  "livello": 2
+ },
+ {
+  "id": "me-101",
+  "testo": "Ogni giorno o due fai qualcosa per nessun'altra ragione se non che preferiresti non farla.",
+  "autore": "William James",
+  "fonte": "Principi di psicologia (1890), cap. IV, L'abitudine",
+  "livello": 2
+ },
+ {
+  "id": "me-102",
+  "testo": "Vedo persone salire nella vita che non sono le più intelligenti, ma sono macchine per imparare: ogni sera vanno a letto un po' più sagge di quando si sono alzate.",
+  "autore": "Charlie Munger",
+  "fonte": "discorso alla University of Southern California, 2007",
+  "livello": 1
+ },
+ {
+  "id": "me-103",
+  "testo": "L'intelligenza è un dono, la gentilezza è una scelta.",
+  "autore": "Jeff Bezos",
+  "fonte": "discorso all'Università di Princeton, 2010",
+  "livello": 1
+ },
+ {
+  "id": "me-104",
+  "testo": "Nel campo dell'osservazione il caso favorisce solo le menti preparate.",
+  "autore": "Louis Pasteur",
+  "fonte": "lezione all'Università di Lilla, 7 dicembre 1854",
+  "livello": 2
  }
 ]
