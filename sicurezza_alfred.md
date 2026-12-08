@@ -17,6 +17,7 @@ Aggiornato: 29 novembre 2026. Descrive solo ciò che esiste. Dove una misura non
 - Il programma `finanze/leggi_fogli.py` scrive nell'archivio con la chiave di servizio letta da `.env.segreti`, solo sulle tabelle delle finanze e solo per l'unico utente reale (si ferma se ne trova più di uno). Non esegue pagamenti e non contatta banche.
 - Il rapporto di `/finanze` è scritto da Claude Code: i numeri letti dai fogli passano quindi dal servizio Claude dell'abbonamento dell'utilizzatore, come ogni altra conversazione.
 - Le prove automatiche usano un utente separato che non vede i dati dell'utilizzatore, e viceversa.
+- I file audio della voce (saluti, complimenti, pomodoro) stanno nello spazio privato `voci` dell'archivio, nella cartella dell'utente: li legge solo lui (regola sulle righe di `storage.objects`); li carica `voci/carica_voci.mjs` con la chiave di servizio, solo per l'unico utente reale. Non sono nel codice pubblico.
 - Fanno eccezione le prove con Google (`prove/google.prova.mjs` e `prove/routine.prova.mjs`): Google è collegato all'utente reale, quindi la prova apre una sessione a suo nome con la chiave di servizio, senza password e senza inviare email, usa solo dati fittizi, li toglie e chiude la sessione.
 
 ## Dove stanno le chiavi

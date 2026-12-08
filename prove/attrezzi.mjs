@@ -63,13 +63,15 @@ export const MAC = { width: 1440, height: 900, deviceScaleFactor: 1 };
 export const IPHONE = { width: 393, height: 852, deviceScaleFactor: 2, isMobile: true, hasTouch: true };
 
 /** Apre la pagina di Alfred. Con `sessione` l'utente risulta già entrato. */
-export async function apriPagina(browser, { sessione = null, schermo = MAC, percorso = '', prima = null, conPrincipale = false } = {}) {
+export async function apriPagina(browser, { sessione = null, schermo = MAC, percorso = '', prima = null, conPrincipale = false, feste = false } = {}) {
   const contesto = await browser.createBrowserContext();
   const pagina = await contesto.newPage();
   await pagina.setViewport(schermo);
   const errori = [];
   pagina.on('pageerror', (e) => errori.push(`errore di pagina: ${e.message}`));
   pagina.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource|ERR_INTERNET_DISCONNECTED/.test(m.text())) errori.push(`console: ${m.text()}`); });
+  // La festa a tutto schermo di un titolo nuovo coprirebbe i pulsanti delle altre prove: si accende solo dove serve.
+  if (!feste) await pagina.evaluateOnNewDocument(() => localStorage.setItem('alfred-feste', 'no'));
   if (sessione) {
     await pagina.evaluateOnNewDocument((chiave, valore) => localStorage.setItem(chiave, valore),
       `sb-${RIF}-auth-token`, JSON.stringify(sessione));

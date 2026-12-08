@@ -8,6 +8,7 @@ import {
 } from '../abitudini.js';
 import { riquadroMacro } from './macro_obiettivi.js';
 import { riquadroScheda, moduloScheda, schedeAttive, inScheda, allineaScheda } from './schede.js';
+import { riquadroTitoli, titoloDellAbitudine } from './titoli.js';
 import { TEMI } from '../macro_obiettivi.js';
 import { DURATE, DURATA_PREDEFINITA, triggerSuggerito, sequenza, inCalendario, orarioTesto, ora } from '../schede.js';
 
@@ -79,7 +80,8 @@ export function vistaAbitudini() {
         h('span', {}, ab.segno ? `${ab.segno} ` : '', ab.nome),
         h('small', {}, frequenzaTesto(ab),
           ab.frequenza === 'volte_settimana' ? ` · questa settimana ${fatteNellaSettimana(ab, m, lunedi)} su ${ab.volte_settimana}` : '',
-          s.attuale ? ` · serie di ${s.attuale} ${s.unita}` : '')));
+          s.attuale ? ` · serie di ${s.attuale} ${s.unita}` : '',
+          titoloDellAbitudine(ab) ? h('span', { class: 'titolo-segno' }, ` · ${titoloDellAbitudine(ab)}`) : null)));
   };
 
   return h('div', { class: 'pagina abitudini' },
@@ -88,6 +90,7 @@ export function vistaAbitudini() {
         h('button', { onclick: () => moduloScheda(null) }, '+ Nuova scheda'),
         h('button', { class: 'primario', onclick: () => apriModulo(null) }, '+ Nuova abitudine'))),
     riquadroMacro(),
+    riquadroTitoli(),
     striscia,
     h('p', { class: 'nota' }, futuro ? `${giornoTesto(giorno)}: giorno futuro, non si può ancora registrare.`
       : (c.totale ? `${giorno === oggi ? 'Oggi' : giornoTesto(giorno)}: ${c.fatte} su ${c.totale} fatte.` : `${giorno === oggi ? 'Oggi' : giornoTesto(giorno)}: nessuna abitudine prevista.`)),

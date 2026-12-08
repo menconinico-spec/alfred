@@ -870,6 +870,127 @@ try {
       (errori19.length ? `; ERRORI: ${errori19.slice(0, 3).join(' ‖ ')}` : ''));
   }
 
+  // ---------- 20: titoli e livelli delle abitudini ----------
+  {
+    const [sil] = await db('abitudini', 'POST', { nome: 'Silenzio (prova)', tema: 'Spirito', inizio: g(-9), durata_giorni: 10 });
+    await db('abitudini_registrazioni', 'POST', [-9, -8].map((n) => ({ abitudine_id: sil.id, giorno: g(n), valore: 1 })));
+    const a20 = await apriPagina(browser, { sessione, percorso: '#/abitudini', feste: true });
+    const p20 = a20.pagina;
+    await p20.waitForSelector('.festa-titolo', { timeout: 20000 }).catch(() => {});
+    await pausa(p20, 400);
+    await foto(p20, '20-festa-titolo-mac');
+    const festa1 = await p20.$eval('.festa-titolo', (e) => e.innerText.replace(/\s+/g, ' ')).catch(() => '');
+    await clicca(p20, '.festa-titolo button', 'Grazie Alfred').catch(() => {}); await new Promise((r) => setTimeout(r, 600));
+    const salvati1 = await db(`titoli_raggiunti?chiave=eq.abitudine:${sil.id}&select=gradino,titolo,nome`);
+    const riquadro = await testo(p20, '.titoli-riquadro').catch(() => '');
+    const riga = await p20.evaluate(() => [...document.querySelectorAll('.abitudine')].find((e) => e.innerText.includes('Silenzio (prova)'))?.innerText.replace(/\s+/g, ' '));
+    await foto(p20, '20-titoli-abitudini-mac');
+    // Si toglie una spunta: il titolo raggiunto resta e non c'è una nuova festa
+    await db(`abitudini_registrazioni?abitudine_id=eq.${sil.id}&giorno=eq.${g(-8)}`, 'DELETE');
+    await p20.reload({ waitUntil: 'networkidle0' }); await pausa(p20, 1200);
+    const dopoCalo = { festa: !!(await p20.$('.festa-titolo')),
+      riga: await p20.evaluate(() => [...document.querySelectorAll('.abitudine')].find((e) => e.innerText.includes('Silenzio (prova)'))?.innerText.replace(/\s+/g, ' ')) };
+    // Tutte le volte entro la scadenza: titolo massimo
+    await db('abitudini_registrazioni', 'POST', [-8, -7, -6, -5, -4, -3, -2, -1, 0].map((n) => ({ abitudine_id: sil.id, giorno: g(n), valore: 1 })));
+    await p20.reload({ waitUntil: 'networkidle0' });
+    await p20.waitForSelector('.festa-titolo', { timeout: 20000 }).catch(() => {}); await pausa(p20, 300);
+    const festa2 = await p20.$eval('.festa-titolo', (e) => e.innerText.replace(/\s+/g, ' ')).catch(() => '');
+    const salvati2 = await db(`titoli_raggiunti?chiave=eq.abitudine:${sil.id}&select=gradino,titolo&order=gradino`);
+    const errori20 = [...a20.errori];
+    await a20.contesto.close();
+    // iPhone: riquadro dei titoli e festa dentro lo schermo
+    const t20 = await apriPagina(browser, { sessione, schermo: IPHONE, percorso: '#/abitudini' });
+    await t20.pagina.waitForSelector('.titoli-riquadro', { timeout: 20000 });
+    await t20.pagina.$eval('.titoli-riquadro', (e) => e.scrollIntoView()); await pausa(t20.pagina, 300);
+    const sbordaT = await t20.pagina.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+    await foto(t20.pagina, '20-titoli-iphone');
+    await t20.pagina.evaluate(() => import('./js/viste/titoli.js').then((m) => m.festa({ chiave: 'generale', titolo: 'Padre degli Dei', gradino: 12 }, 2)));
+    await pausa(t20.pagina, 600);
+    const festaT = await t20.pagina.evaluate(() => { const r = document.querySelector('.festa-corpo').getBoundingClientRect(); return r.left >= 0 && r.right <= window.innerWidth + 1; });
+    await foto(t20.pagina, '20-festa-iphone');
+    errori20.push(...t20.errori);
+    await t20.contesto.close();
+    esito('20', 'Titoli: gradino ogni 10% delle volte richieste, festa con complimento, titolo che non si perde, titolo massimo al 100%',
+      /Nuovo titolo/i.test(festa1) && /Pellegrino|Novizio/.test(festa1) && /Signore/.test(festa1)
+        && salvati1.length === 1 && salvati1[0].gradino === 2 && salvati1[0].titolo === 'Pellegrino'
+        && /Titolo generale/.test(riquadro) && /Corpo/.test(riquadro) && /Business/.test(riquadro) && /pomodori da 30 minuti/.test(riquadro)
+        && /Pellegrino/.test(riga || '') && !dopoCalo.festa && /Pellegrino/.test(dopoCalo.riga || '')
+        && /Illuminato/.test(festa2) && salvati2.map((x) => x.gradino).join(',') === '2,10'
+        && !sbordaT && festaT && errori20.length === 0,
+      `prima festa «${festa1.slice(0, 160)}»; salvati ${JSON.stringify(salvati1)}; riquadro «${riquadro.replace(/\s+/g, ' ').slice(0, 220)}»; riga «${riga}»; ` +
+      `dopo aver tolto una spunta: ${JSON.stringify(dopoCalo)}; al 100%: «${festa2.slice(0, 120)}», salvati ${JSON.stringify(salvati2)}; iPhone dentro lo schermo: riquadro ${!sbordaT}, festa ${festaT}` +
+      (errori20.length ? `; ERRORI: ${errori20.slice(0, 3).join(' ‖ ')}` : ''));
+  }
+
+  // ---------- 21: pomodoro in Gestione del tempo ----------
+  {
+    const fa = (sec) => new Date(Date.now() - sec * 1000).toISOString();
+    const seq = () => crypto.randomUUID();
+    const a21 = await apriPagina(browser, { sessione, percorso: '#/tempo' });
+    const p21 = a21.pagina;
+    await p21.waitForSelector('.riquadro.pomodoro', { timeout: 20000 }); await pausa(p21, 300);
+    const pronto = await testo(p21, '.riquadro.pomodoro');
+    // Tempi su misura dal modulo
+    await p21.click('.pomodoro-tempi summary');
+    const metti = (nome, v) => p21.$eval(`.pomodoro-tempi input[name=${nome}]`, (e, x) => { e.value = x; }, v);
+    await metti('minuti_lavoro', '25'); await metti('minuti_pausa', '7'); await metti('pomodori_sequenza', '3'); await metti('minuti_pausa_lunga', '20');
+    await clicca(p21, '.pomodoro-tempi button', 'Salva i tempi'); await pausa(p21, 500);
+    const tempi = (await db('pomodoro_impostazioni?select=minuti_lavoro,minuti_pausa,pomodori_sequenza,minuti_pausa_lunga'))[0];
+    // Avvio: un pomodoro da 25 minuti, primo di 3
+    await clicca(p21, '.riquadro.pomodoro button', 'Avvia'); await pausa(p21, 1500);
+    const avviato = (await db('pomodori?select=numero,totale,minuti_lavoro,minuti_pausa,stato&order=inizio.desc&limit=1'))[0];
+    const inCorso = await p21.evaluate(() => ({ testo: document.querySelector('.riquadro.pomodoro').innerText.replace(/\s+/g, ' '), titolo: document.title }));
+    await foto(p21, '21-pomodoro-in-corso-mac');
+    await clicca(p21, '.riquadro.pomodoro button', 'Interrompi'); await pausa(p21, 600);
+    const interrotto = (await db('pomodori?select=stato&order=inizio.desc&limit=1'))[0];
+    const pulisci = () => db('pomodori?id=not.is.null', 'DELETE'); // ogni scenario parte senza pomodori più recenti
+    await pulisci();
+    // Lavoro finito mentre la pagina era aperta: si segna completato e parte la pausa
+    const s1 = seq();
+    await db('pomodori', 'POST', { sequenza_id: s1, numero: 1, totale: 2, inizio: fa(61), minuti_lavoro: 1, minuti_pausa: 1, stato: 'in_corso' });
+    await p21.reload({ waitUntil: 'networkidle0' }); await new Promise((r) => setTimeout(r, 2500));
+    const completato = (await db(`pomodori?sequenza_id=eq.${s1}&select=numero,stato`));
+    const inPausa = await testo(p21, '.riquadro.pomodoro');
+    await foto(p21, '21-pomodoro-pausa-mac');
+    // Pausa appena finita: parte da solo il successivo; finita da molto: la sequenza aspetta un tocco
+    await pulisci();
+    const s2 = seq();
+    await db('pomodori', 'POST', { sequenza_id: s2, numero: 1, totale: 2, inizio: fa(125), minuti_lavoro: 1, minuti_pausa: 1, stato: 'completato' });
+    await p21.reload({ waitUntil: 'networkidle0' }); await new Promise((r) => setTimeout(r, 2500));
+    const ripartito = await db(`pomodori?sequenza_id=eq.${s2}&select=numero,stato&order=numero`);
+    await db(`pomodori?sequenza_id=eq.${s2}&numero=eq.2`, 'DELETE');
+    await db(`pomodori?sequenza_id=eq.${s2}`, 'PATCH', { inizio: fa(600) });
+    await p21.reload({ waitUntil: 'networkidle0' }); await new Promise((r) => setTimeout(r, 2000));
+    const fermo = await testo(p21, '.riquadro.pomodoro');
+    const fermoDb = (await db(`pomodori?sequenza_id=eq.${s2}&select=id`)).length;
+    // Produttività: 10 pomodori da 30 minuti = primo titolo
+    await db('pomodori', 'POST', Array.from({ length: 10 }, (_, k) => ({ sequenza_id: seq(), numero: 1, totale: 1, inizio: fa(86400 * 2 + k * 3600), minuti_lavoro: 30, minuti_pausa: 5, stato: 'completato' })));
+    await p21.goto(p21.url().replace(/#.*/, '#/abitudini')); await p21.reload({ waitUntil: 'networkidle0' }); await pausa(p21, 600);
+    const produttivita = await p21.evaluate(() => [...document.querySelectorAll('.titolo-voce')].find((e) => e.innerText.includes('Produttività'))?.innerText.replace(/\s+/g, ' '));
+    const errori21 = [...a21.errori];
+    await a21.contesto.close();
+    const t21 = await apriPagina(browser, { sessione, schermo: IPHONE, percorso: '#/tempo' });
+    await t21.pagina.waitForSelector('.riquadro.pomodoro', { timeout: 20000 }); await pausa(t21.pagina, 300);
+    const sborda21 = await t21.pagina.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+    await foto(t21.pagina, '21-pomodoro-iphone');
+    errori21.push(...t21.errori);
+    await t21.contesto.close();
+    esito('21', 'Pomodoro: tempi su misura, avvio, interruzione che non conta, fine del lavoro, sequenza che riparte o aspetta, titoli di Produttività',
+      /Pronto/.test(pronto) && /30:00/.test(pronto)
+        && tempi?.minuti_lavoro === 25 && tempi.minuti_pausa === 7 && tempi.pomodori_sequenza === 3 && tempi.minuti_pausa_lunga === 20
+        && avviato?.numero === 1 && avviato.totale === 3 && avviato.minuti_lavoro === 25 && avviato.minuti_pausa === 7 && avviato.stato === 'in_corso'
+        && /Concentrazione · 1 di 3/.test(inCorso.testo) && /2[45]:\d\d/.test(inCorso.testo) && /concentrazione/.test(inCorso.titolo) && /buon lavoro in focus/i.test(inCorso.testo)
+        && interrotto?.stato === 'interrotto'
+        && completato[0]?.stato === 'completato' && /Pausa lunga/.test(inPausa) === false && /Pausa · dopo il 1 di 2/.test(inPausa) && /Niente telefono/.test(inPausa)
+        && ripartito.length === 2 && ripartito[1].numero === 2
+        && /Sequenza in attesa/.test(fermo) && /Continua la sequenza \(2 di 2\)/.test(fermo) && fermoDb === 1
+        && /Apprendista del workflow/.test(produttivita || '') && !sborda21 && errori21.length === 0,
+      `pronto «${pronto.replace(/\s+/g, ' ').slice(0, 90)}»; tempi salvati ${JSON.stringify(tempi)}; avviato ${JSON.stringify(avviato)}; in corso «${inCorso.testo.slice(0, 140)}», scheda del browser «${inCorso.titolo}»; ` +
+      `interrotto → ${interrotto?.stato}; lavoro finito → ${JSON.stringify(completato)}, «${inPausa.replace(/\s+/g, ' ').slice(0, 140)}»; pausa appena finita → ${JSON.stringify(ripartito)}; ` +
+      `pausa finita da tempo → «${fermo.replace(/\s+/g, ' ').slice(0, 120)}» (righe ${fermoDb}); Produttività «${produttivita}»; iPhone dentro lo schermo: ${!sborda21}` +
+      (errori21.length ? `; ERRORI: ${errori21.slice(0, 3).join(' ‖ ')}` : ''));
+  }
+
   // ---------- 10b: disposizione Mac e iPhone ----------
   const larghezze = async (p) => p.evaluate(() => ({
     barra: getComputedStyle(document.querySelector('.laterale-barra')).position,

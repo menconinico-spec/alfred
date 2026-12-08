@@ -9,6 +9,7 @@ import { h } from '../ui.js';
 import { S, attivitaDelProgetto } from '../archivio.js';
 import { partiRoma, giornoRoma, aggiungiGiorni, giornoTesto, oraTesto } from '../fuso.js';
 import { fasciaAccoglienza } from '../riepilogo.js';
+import { haVoce, suonaVoce, FILE_SALUTO } from '../voci.js';
 import { eAperta, blocchiFuturi } from '../stato.js';
 import { datiDiOggi, anello, listaDaFare, listaIndietro, impegniDiOggi, listaImpegni, abitudiniDiOggi } from './oggi.js';
 import { apriAttivita, colore } from './attivita.js';
@@ -160,7 +161,7 @@ export function apriPrincipale() {
           h('p', { class: 'pr-marchio' }, 'ALFRED'),
           h('h1', {}, f.saluto),
           ora,
-          vocePagina ? h('button', { class: 'pr-ascolta', onclick: () => parla(f.frase) }, '▶ Ascolta Alfred') : null),
+          vocePagina ? h('button', { class: 'pr-ascolta', onclick: () => { if (haVoce(FILE_SALUTO[f.fascia])) suonaVoce(FILE_SALUTO[f.fascia]).then((ok) => { if (!ok) parla(f.frase); }); else parla(f.frase); } }, '▶ Ascolta Alfred') : null),
         fascia,
         nucleo,
         h('p', { class: 'pr-suggerimento' }, 'Tocca il cervello per entrare nella gestione · tocca una cartella per aprire il progetto')),

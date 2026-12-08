@@ -726,3 +726,46 @@ button.macro-carta:hover, button.macro-carta:focus-visible { border-color: var(-
 .evento.routine { background: color-mix(in srgb, #f6bf26 26%, var(--superficie)); color: var(--testo); border-left: 3px dashed #f6bf26; border-radius: 4px 6px 6px 4px; }
 .evento.routine small { color: var(--testo-tenue); }
 .evento.routine:hover { background: color-mix(in srgb, #f6bf26 38%, var(--superficie)); }
+
+/* titoli e livelli delle abitudini */
+.titoli-riquadro h2 { margin: 0 0 .6rem; }
+.titolo-voce { display: flex; flex-direction: column; gap: .2rem; padding: .7rem .8rem; border: 1px solid var(--bordo); border-radius: 10px; background: var(--superficie); min-width: 0; }
+.titolo-voce.generale { border-color: var(--accento); margin-bottom: .7rem; }
+.titolo-voce.generale .titolo-nome { font-size: 1.5rem; }
+.titolo-area { margin: 0; font-size: .78rem; letter-spacing: .08em; color: var(--testo-tenue); }
+.titolo-nome { margin: 0; font-size: 1.05rem; font-weight: 700; color: var(--accento); overflow-wrap: anywhere; }
+.titolo-gradini { display: flex; gap: 3px; margin: .15rem 0; }
+.titolo-gradini span { flex: 1; height: 5px; border-radius: 3px; background: color-mix(in srgb, var(--accento) 14%, transparent); }
+.titolo-gradini span.pieno { background: var(--accento); box-shadow: 0 0 6px color-mix(in srgb, var(--accento) 60%, transparent); }
+.titoli-aree { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .6rem; }
+@media (max-width: 760px) { .titoli-aree { grid-template-columns: repeat(2, minmax(0, 1fr)); } .titoli-aree .titolo-voce { padding: .55rem .6rem; } .titoli-aree .titolo-nome { font-size: .95rem; } }
+.titolo-segno { color: var(--accento); }
+.festa-titolo { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; background: radial-gradient(circle at center, #2a1f05ee, #000000f2 70%); cursor: pointer; animation: festa-entra .5s ease-out; overflow: hidden; }
+.festa-titolo.in-uscita { opacity: 0; transition: opacity .4s; }
+.festa-raggi { position: absolute; width: 160vmax; height: 160vmax; background: repeating-conic-gradient(from 0deg, #ffc92826 0 6deg, transparent 6deg 18deg); animation: festa-gira 30s linear infinite; pointer-events: none; }
+.festa-corpo { position: relative; text-align: center; padding: 2rem 1.5rem; max-width: 34rem; display: flex; flex-direction: column; align-items: center; gap: .5rem; }
+.festa-etichetta { margin: 0; letter-spacing: .3em; font-size: .85rem; color: #fff6dc; text-transform: uppercase; }
+.festa-titolo-nome { margin: 0; font-size: clamp(2.2rem, 8vw, 4.2rem); color: #ffc928; text-shadow: 0 0 18px #ffc928aa, 0 0 42px #ffc92855; animation: festa-pulsa 2.4s ease-in-out infinite; overflow-wrap: anywhere; }
+.festa-di { margin: 0; color: #efe9d6; font-size: 1.05rem; }
+.festa-complimento { margin: .6rem 0 .4rem; color: #fff6dc; font-size: 1.15rem; font-style: italic; }
+.festa-altri { margin: 0; color: #a39e8e; font-size: .9rem; }
+@keyframes festa-entra { from { opacity: 0; transform: scale(1.08); } to { opacity: 1; transform: none; } }
+@keyframes festa-gira { to { transform: rotate(360deg); } }
+@keyframes festa-pulsa { 50% { text-shadow: 0 0 28px #ffc928, 0 0 64px #ffc92888; } }
+.movimento-ridotto :is(.festa-titolo, .festa-raggi, .festa-titolo-nome) { animation: none !important; }
+
+/* pomodoro (Gestione del tempo) */
+.riquadro.pomodoro .testata { margin-bottom: .2rem; }
+.pomodoro-centro { display: flex; flex-direction: column; align-items: center; gap: .35rem; padding: .4rem 0 .6rem; text-align: center; }
+.pomodoro-fase { margin: 0; letter-spacing: .08em; color: var(--testo-tenue); font-size: .9rem; }
+.pomodoro-orologio { margin: 0; font-size: clamp(3rem, 12vw, 5.2rem); font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; color: var(--accento); }
+.pomodoro.in-lavoro .pomodoro-orologio { text-shadow: 0 0 22px color-mix(in srgb, var(--accento) 55%, transparent); }
+.pomodoro.in-pausa .pomodoro-orologio { color: #7fd3a0; }
+.pomodoro-pallini { display: flex; gap: .4rem; }
+.pomodoro-pallini span { width: .8rem; height: .8rem; border-radius: 50%; border: 1px solid var(--accento); }
+.pomodoro-pallini span.fatto { background: var(--accento); }
+.pomodoro-pallini span.ora { background: color-mix(in srgb, var(--accento) 40%, transparent); box-shadow: 0 0 8px var(--accento); }
+.pomodoro-frase { margin: .2rem 0; max-width: 30rem; font-style: italic; color: var(--testo); }
+.pomodoro-centro .azioni { justify-content: center; flex-wrap: wrap; }
+.pomodoro-tempi summary { cursor: pointer; color: var(--testo-tenue); }
+.campo-tempo { display: flex; flex-direction: column; gap: .25rem; font-size: .88rem; }

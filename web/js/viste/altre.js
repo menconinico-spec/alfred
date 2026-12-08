@@ -1,5 +1,6 @@
 // Elenco delle attività, gestione del tempo, dati e collegamenti.
 
+import { riquadroPomodoro } from './pomodoro.js';
 import { h, avviso, conferma, apriFinestra } from '../ui.js';
 import {
   S, sb, contesto, attivitaDelProgetto, schedeDi, sottoschedeDi,
@@ -46,6 +47,7 @@ export function vistaTempo() {
   const oggi = giornoRoma(new Date());
   return h('div', { class: 'pagina' },
     h('header', { class: 'testata' }, h('h1', {}, 'Gestione del tempo')),
+    riquadroPomodoro(),
     h('p', { class: 'nota' }, 'Previsto: somma delle durate che hai indicato. Pianificato: blocchi in calendario. Effettivo: solo tempi che hai confermato tu. Dove manca un dato trovi scritto che manca, non uno zero.'),
     S.progetti.map((p) => {
       const tutte = attivitaDelProgetto(p.id);

@@ -7,12 +7,12 @@ export const sb = window.supabase.createClient(CONFIG.url, CONFIG.chiavePubblica
   auth: { flowType: 'pkce', persistSession: true, autoRefreshToken: true, detectSessionInUrl: true },
 });
 
-export const TABELLE = ['progetti', 'obiettivi', 'schede', 'sottoschede', 'attivita', 'blocchi', 'registrazioni_tempo', 'abitudini_schede', 'abitudini', 'abitudini_registrazioni', 'macro_obiettivi',
+export const TABELLE = ['progetti', 'obiettivi', 'schede', 'sottoschede', 'attivita', 'blocchi', 'registrazioni_tempo', 'abitudini_schede', 'abitudini', 'abitudini_registrazioni', 'macro_obiettivi', 'titoli_raggiunti', 'pomodoro_impostazioni', 'pomodori',
   'fin_conti', 'fin_ricorrenze', 'fin_debiti', 'fin_obiettivi', 'fin_letture', 'fin_movimenti', 'fin_impostazioni'];
 
 export const S = {
   progetti: [], obiettivi: [], schede: [], sottoschede: [], attivita: [], blocchi: [],
-  registrazioni_tempo: [], abitudini_schede: [], abitudini: [], abitudini_registrazioni: [], macro_obiettivi: [], cronologia: [], sinc: null,
+  registrazioni_tempo: [], abitudini_schede: [], abitudini: [], abitudini_registrazioni: [], macro_obiettivi: [], titoli_raggiunti: [], pomodoro_impostazioni: [], pomodori: [], cronologia: [], sinc: null,
   fin_conti: [], fin_ricorrenze: [], fin_debiti: [], fin_obiettivi: [], fin_letture: [], fin_movimenti: [], fin_impostazioni: [],
   caricato: false,
   ultimoRiuscito: null, // ultimo scambio riuscito con l'archivio
@@ -51,7 +51,7 @@ async function esegui(richiesta) {
 const ORDINE = {
   progetti: 'posizione', obiettivi: 'posizione', schede: 'posizione', sottoschede: 'posizione',
   attivita: 'posizione', blocchi: 'inizio', registrazioni_tempo: 'creato_il',
-  abitudini_schede: 'posizione', abitudini: 'posizione', abitudini_registrazioni: 'giorno', macro_obiettivi: 'posizione',
+  abitudini_schede: 'posizione', abitudini: 'posizione', abitudini_registrazioni: 'giorno', macro_obiettivi: 'posizione', titoli_raggiunti: 'raggiunto_il', pomodoro_impostazioni: 'creato_il', pomodori: 'inizio',
   fin_conti: 'posizione', fin_ricorrenze: 'posizione', fin_debiti: 'posizione', fin_obiettivi: 'posizione',
   fin_letture: 'letto_il', fin_movimenti: 'riga', fin_impostazioni: 'creato_il',
 };

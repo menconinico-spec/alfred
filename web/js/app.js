@@ -15,6 +15,9 @@ import { apriEsito } from './viste/attivita.js';
 import { vistaAbitudini } from './viste/abitudini.js';
 import { vistaFinanze } from './viste/finanze.js';
 import { apriPrincipale, aggiornaPrincipale, principaleDovuta } from './viste/principale.js';
+import { controllaTitoli } from './viste/titoli.js';
+import { preparaVoci, sbloccaAlPrimoTocco } from './voci.js';
+import { avviaOrologioPomodoro } from './viste/pomodoro.js';
 
 const radice = document.getElementById('alfred');
 let sessione = null;
@@ -214,9 +217,15 @@ async function avvia() {
   segnalaAccesso();
   disegna();
   allinea();
+  preparaVoci();
+  controllaTitoli();
+  avviaOrologioPomodoro();
 }
 
 alCambio(disegna);
+// Dopo ogni cambio (una spunta, un pomodoro) si guarda se è salito un titolo.
+alCambio(() => setTimeout(controllaTitoli, 0));
+sbloccaAlPrimoTocco();
 window.addEventListener('hashchange', () => { cassettoAperto = false; disegna(); });
 window.addEventListener('online', () => { caricaTutto().catch(() => {}); });
 window.addEventListener('offline', () => { S.errore = 'Sei senza rete: quello che vedi potrebbe non essere aggiornato e le modifiche non verranno salvate.'; disegna(); });
