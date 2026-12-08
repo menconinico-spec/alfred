@@ -71,3 +71,11 @@ export async function eventi(da, a) {
 }
 
 export function svuotaEventi() { memoriaEventi.clear(); memoriaOccupati.clear(); }
+
+/**
+ * Scrive (o aggiorna) in Google Calendar la routine di una scheda, come evento che si ripete.
+ * Restituisce { conflitto: true } se nel frattempo l'evento è stato cambiato in Google: si riscrive solo con forza.
+ */
+export const scriviScheda = (schedaId, forza = false) => chiama('scrivi_scheda', { scheda_id: schedaId, forza });
+/** Toglie dal calendario la routine di una scheda; la scheda resta. */
+export const togliScheda = (schedaId) => chiama('togli_scheda', { scheda_id: schedaId });

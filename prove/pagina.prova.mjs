@@ -14,6 +14,7 @@ import { partiRoma } from '../web/js/fuso.js';
 
 const browser = await apriBrowser();
 let sessione;
+let a19chiamate = [];
 try {
   // ---------- 10a: accesso obbligatorio ----------
   {
@@ -740,6 +741,126 @@ try {
       `scadenza rapida 90 giorni: ${scadenza} (attesa ${g(89)}); salvato ${JSON.stringify(salvato)}; carte: ${JSON.stringify(carte)}; ` +
       `serie corta registrata come raggiunta il ${corta?.raggiunto_il}; avviso con 5 attivi: ${!!allertaCon5}, con 6: «${allerta}»; a mano raggiunto il ${aMano?.raggiunto_il}; ` +
       `schermata principale ${JSON.stringify(fascia)}, clic → ${JSON.stringify(dopoClic)}; iPhone dentro lo schermo: principale ${!sbordaPrincipale}, pagina ${!sbordaPagina}`);
+  }
+
+  // ---------- 19: schede delle abitudini (routine), sequenza, tema, durata e routine nel calendario ----------
+  {
+    let conflitto = false;
+    const risposte = {
+      eventi: { calendari: [], eventi: [] }, sincronizza: { modifiche: [], eventi_letti: 0, eventi_non_di_alfred: 0 },
+      segnale: { attivo: false }, occupato: { occupati: [], calendari_letti: 0, calendari_non_letti: 0 },
+      // La funzione finta fa quello che fa la vera sull'archivio: segna l'evento sulla scheda e la restituisce.
+      scrivi_scheda: async (p) => {
+        if (conflitto && !p.forza) return { conflitto: true };
+        const [scheda] = await db(`abitudini_schede?id=eq.${p.scheda_id}`, 'PATCH', { google_evento_id: p.scheda_id.replaceAll('-', ''), google_etag: '"finto"', in_calendario_dal: g(0), allineato_il: new Date().toISOString() });
+        return { scheda, evento: { id: p.scheda_id.replaceAll('-', '') } };
+      },
+      togli_scheda: { ok: true },
+    };
+    const a19 = await apriPagina(browser, { sessione, percorso: '#/abitudini', prima: (p) => funzioneFinta(p, risposte).then((c) => { a19chiamate = c; }) });
+    const p19 = a19.pagina;
+    await p19.waitForSelector('.pagina.abitudini', { timeout: 20000 }); await pausa(p19, 300);
+    // Nuova scheda dal modulo
+    await clicca(p19, 'button', '+ Nuova scheda');
+    await p19.type('dialog[open] input[name=titolo]', 'Routine del mattino (prova)');
+    await p19.select('dialog[open] select[name=tema]', 'Spirito'); await pausa(p19, 150);
+    await p19.type('dialog[open] input[name=trigger]', 'Appena suona la sveglia');
+    const orario = (nome, v) => p19.$eval(`dialog[open] input[name=${nome}]`, (e, x) => { e.value = x; }, v);
+    await orario('trigger_ora', '06:30'); await orario('ora_inizio', '06:30'); await orario('ora_fine', '07:15');
+    await foto(p19, '19-modulo-scheda-mac');
+    await clicca(p19, 'dialog[open] button', 'Crea la scheda');
+    await p19.waitForFunction(() => !document.querySelector('dialog[open]'), { timeout: 20000 });
+    await p19.waitForFunction(() => document.querySelector('.scheda-routine')?.innerText.includes('In Google Calendar'), { timeout: 20000 }).catch(() => {});
+    const scheda = (await db('abitudini_schede?select=id,titolo,tema,trigger_testo,trigger_ora,ora_inizio,ora_fine,giorni,google_evento_id'))[0];
+    const statoDopoCreazione = await testo(p19, '.scheda-routine');
+    // Prima abitudine dalla scheda: trigger proposto = trigger della scheda, durata su misura (45 giorni)
+    const aggiungi = async (nome, durata) => {
+      await clicca(p19, '.scheda-routine button', '+ Aggiungi abitudine');
+      await p19.waitForSelector('dialog[open] input[name=nome]');
+      const proposta = await p19.$eval('dialog[open] input[name=trigger]', (e) => e.placeholder);
+      const schedaScelta = await p19.$eval('dialog[open] select[name=scheda]', (e) => e.selectedOptions[0].textContent);
+      const temaProposto = await p19.$eval('dialog[open] select[name=tema]', (e) => e.selectedOptions[0].textContent);
+      await p19.type('dialog[open] input[name=nome]', nome);
+      if (durata) { await p19.$eval('dialog[open] input[name=durata]', (e) => { e.value = ''; }); await p19.type('dialog[open] input[name=durata]', String(durata)); }
+      await clicca(p19, 'dialog[open] button', 'Crea l\'abitudine');
+      await p19.waitForFunction(() => !document.querySelector('dialog[open]'), { timeout: 20000 }); await pausa(p19, 400);
+      return { proposta, schedaScelta, temaProposto };
+    };
+    const primo = await aggiungi('Meditazione (prova)', 45);
+    const secondo = await aggiungi('Diario (prova)');
+    const abitudini = await db(`abitudini?scheda_id=eq.${scheda?.id}&select=nome,tema,trigger_testo,durata_giorni,ordine_scheda&order=ordine_scheda`);
+    const passiPrima = await p19.$$eval('.scheda-routine .passo', (els) => els.map((e) => e.querySelector('.abitudine-nome > span, .nota')?.textContent.trim()));
+    const sciolteConScheda = await p19.evaluate(() => [...document.querySelectorAll('.abitudine')].filter((e) => !e.closest('.scheda-routine') && /Meditazione \(prova\)|Diario \(prova\)/.test(e.innerText)).length);
+    await foto(p19, '19-scheda-abitudini-mac');
+    // Si sposta su la seconda: la sequenza cambia e la routine in Google viene riscritta
+    const chiamatePrima = a19chiamate.filter((c) => c.azione === 'scrivi_scheda').length;
+    await p19.click('.scheda-routine .passo:nth-child(2) button[aria-label^="Sposta su"]'); await pausa(p19, 900);
+    const dopoSpostamento = await db(`abitudini?scheda_id=eq.${scheda?.id}&select=nome,trigger_testo&order=ordine_scheda`);
+    const ordineDopo = dopoSpostamento.map((x) => x.nome);
+    const passiDopo = await p19.$$eval('.scheda-routine .passo', (els) => els.map((e) => e.querySelector('.abitudine-nome > span, .nota')?.textContent.trim()));
+    const chiamateDopo = a19chiamate.filter((c) => c.azione === 'scrivi_scheda').length;
+    // Dettagli di un'abitudine: scheda, tema, trigger, durata
+    await clicca(p19, '.scheda-routine .abitudine-nome', 'Meditazione (prova)');
+    const dettagliTesto = await p19.$eval('dialog[open] .dettagli-abitudine', (e) => e.innerText.replace(/\s+/g, ' ')).catch(() => '');
+    await p19.click('dialog[open] .finestra-testa button'); await pausa(p19, 200);
+    // Cambiata in Google: Alfred chiede, poi riscrive forzando
+    conflitto = true;
+    await clicca(p19, '.scheda-routine button', 'Modifica');
+    await p19.$eval('dialog[open] input[name=titolo]', (e) => { e.value = 'Routine del mattino presto (prova)'; });
+    await clicca(p19, 'dialog[open] button', 'Salva');
+    await p19.waitForFunction(() => document.querySelector('dialog[open]')?.innerText.includes('cambiata in Google Calendar'), { timeout: 20000 });
+    const domanda = await testo(p19, 'dialog[open]');
+    await clicca(p19, 'dialog[open] button', 'Riscrivi da Alfred'); await pausa(p19, 800);
+    conflitto = false;
+    const scritture = a19chiamate.filter((c) => c.azione === 'scrivi_scheda');
+    const forzata = scritture.at(-1);
+    // Calendario di Alfred: la routine compare ogni giorno all'orario della scheda
+    await p19.goto(p19.url().replace(/#.*/, '#/calendario')); await pausa(p19, 300);
+    await p19.evaluate(() => localStorage.setItem('alfred-vista-calendario', 'settimana'));
+    await p19.reload({ waitUntil: 'networkidle0' });
+    await p19.waitForSelector('.evento.routine', { timeout: 20000 }).catch(() => {}); await pausa(p19, 300);
+    await foto(p19, '19-routine-calendario-mac');
+    const cal = await p19.evaluate(() => ({
+      routine: document.querySelectorAll('.evento.routine').length,
+      testo: document.querySelector('.evento.routine')?.innerText.replace(/\s+/g, ' '),
+      legenda: document.querySelector('.legenda-calendari')?.innerText.replace(/\s+/g, ' '),
+    }));
+    let finestraRoutine = '';
+    if (cal.routine) { await p19.click('.evento.routine'); await pausa(p19, 300); finestraRoutine = await testo(p19, 'dialog[open]'); await p19.keyboard.press('Escape'); await pausa(p19, 200); }
+    await clicca(p19, '.voce-legenda', 'Routine delle abitudini'); await pausa(p19, 200);
+    const nascoste = await p19.evaluate(() => document.querySelectorAll('.evento.routine').length);
+    await clicca(p19, '.voce-legenda', 'Routine delle abitudini');
+    await p19.evaluate(() => localStorage.removeItem('alfred-vista-calendario'));
+    const errori19 = [...a19.errori];
+    await a19.contesto.close();
+    // iPhone: la scheda resta dentro lo schermo
+    const t19 = await apriPagina(browser, { sessione, schermo: IPHONE, percorso: '#/abitudini', prima: (p) => funzioneFinta(p, risposte) });
+    await t19.pagina.waitForSelector('.scheda-routine .passo', { timeout: 20000 });
+    await t19.pagina.$eval('.scheda-routine', (e) => e.scrollIntoView()); await pausa(t19.pagina, 400);
+    const sborda19 = await t19.pagina.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+    await foto(t19.pagina, '19-scheda-abitudini-iphone');
+    errori19.push(...t19.errori);
+    await t19.contesto.close();
+    const [m, d] = abitudini;
+    esito('19', 'Schede delle abitudini: creazione, sequenza con trigger proposto, tema della scheda, durata su misura, ordine, conflitto con Google, routine nel calendario',
+      scheda?.tema === 'Spirito' && scheda?.ora_inizio === '06:30:00' && scheda?.ora_fine === '07:15:00' && scheda?.giorni?.length === 7 && !!scheda?.google_evento_id
+        && /In Google Calendar/.test(statoDopoCreazione)
+        && primo.proposta === 'Appena suona la sveglia' && /Routine del mattino/.test(primo.schedaScelta) && /Come la scheda \(Spirito\)/.test(primo.temaProposto)
+        && secondo.proposta === 'Dopo: Meditazione (prova)'
+        && m?.nome === 'Meditazione (prova)' && m.tema === 'Spirito' && m.trigger_testo === 'Appena suona la sveglia' && m.durata_giorni === 45
+        && d?.nome === 'Diario (prova)' && d.trigger_testo === 'Dopo: Meditazione (prova)' && d.durata_giorni === 90
+        && JSON.stringify(passiPrima) === JSON.stringify(['Meditazione (prova)', 'Diario (prova)']) && sciolteConScheda === 0
+        && JSON.stringify(ordineDopo) === JSON.stringify(['Diario (prova)', 'Meditazione (prova)']) && JSON.stringify(passiDopo) === JSON.stringify(ordineDopo) && chiamateDopo > chiamatePrima
+        && dopoSpostamento[0]?.trigger_testo === 'Appena suona la sveglia' && dopoSpostamento[1]?.trigger_testo === 'Dopo: Diario (prova)'
+        && /Scheda Routine del mattino/.test(dettagliTesto) && /45 giorni/.test(dettagliTesto)
+        && /cambiata in Google Calendar/.test(domanda) && forzata?.forza === true && forzata?.scheda_id === scheda?.id
+        && cal.routine >= 1 && /Routine delle abitudini/.test(cal.legenda || '') && /Diario \(prova\)/.test(finestraRoutine) && nascoste === 0
+        && !sborda19 && errori19.length === 0,
+      `scheda ${JSON.stringify(scheda)}; stato dopo la creazione «${statoDopoCreazione.replace(/\s+/g, ' ').slice(0, 160)}»; ` +
+      `prima abitudine ${JSON.stringify(primo)}, seconda ${JSON.stringify(secondo)}; salvate ${JSON.stringify(abitudini)}; sequenza ${JSON.stringify(passiPrima)} → ${JSON.stringify(passiDopo)} (archivio ${JSON.stringify(dopoSpostamento)}); ` +
+      `ripetute fra le sciolte: ${sciolteConScheda}; scritture in Google ${chiamatePrima} → ${chiamateDopo}, ultima ${JSON.stringify(forzata)}; dettagli «${dettagliTesto}»; ` +
+      `calendario ${JSON.stringify(cal)}, finestra «${finestraRoutine.replace(/\s+/g, ' ').slice(0, 160)}», nascoste dalla legenda → ${nascoste}; iPhone dentro lo schermo: ${!sborda19}` +
+      (errori19.length ? `; ERRORI: ${errori19.slice(0, 3).join(' ‖ ')}` : ''));
   }
 
   // ---------- 10b: disposizione Mac e iPhone ----------

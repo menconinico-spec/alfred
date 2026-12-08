@@ -702,3 +702,27 @@ button.macro-carta:hover, button.macro-carta:focus-visible { border-color: var(-
   .macro-altri { justify-self: start; }
   .principale.con-macro .pr-nucleo { width: min(78vw, 320px); }
 }
+
+/* schede delle abitudini (routine): sequenza numerata, trigger, dettagli */
+.scheda-routine { border-left: 3px solid #f6bf26; }
+.scheda-trigger { margin: 0 0 .5rem; font-size: .9rem; color: var(--testo); }
+.sequenza { display: flex; flex-direction: column; margin: .2rem 0 .5rem; }
+.passo { display: flex; align-items: center; gap: .6rem; padding: .35rem 0; border-top: 1px solid var(--bordo); position: relative; }
+.passo:first-child { border-top: 0; }
+.passo-numero { flex: none; width: 1.7rem; height: 1.7rem; border-radius: 50%; display: grid; place-items: center; font-size: .8rem; font-weight: 700; background: color-mix(in srgb, #f6bf26 22%, var(--superficie)); color: var(--testo); border: 1px solid #f6bf26; }
+.passo-corpo { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.passo-corpo > .abitudine { border-top: 0; padding: 0; }
+.passo-trigger { color: var(--testo-tenue); font-size: .78rem; padding-left: .3rem; overflow-wrap: anywhere; }
+.passo-frecce { flex: none; display: flex; flex-direction: column; }
+.passo-frecce button.icona { min-height: 22px; padding: 0 .4rem; line-height: 1; }
+.passo-frecce button.icona:disabled { opacity: .25; cursor: default; }
+.passo.non-prevista { opacity: .55; }
+.spiegazione { margin-top: .4rem; font-size: .85rem; }
+.spiegazione summary { cursor: pointer; color: var(--testo-tenue); }
+.dettagli-abitudine { display: grid; grid-template-columns: max-content 1fr; gap: .25rem .8rem; margin: .3rem 0 .8rem; font-size: .9rem; }
+.dettagli-abitudine dt { color: var(--testo-tenue); }
+.dettagli-abitudine dd { margin: 0; overflow-wrap: anywhere; }
+.fila-valore { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; }
+.evento.routine { background: color-mix(in srgb, #f6bf26 26%, var(--superficie)); color: var(--testo); border-left: 3px dashed #f6bf26; border-radius: 4px 6px 6px 4px; }
+.evento.routine small { color: var(--testo-tenue); }
+.evento.routine:hover { background: color-mix(in srgb, #f6bf26 38%, var(--superficie)); }

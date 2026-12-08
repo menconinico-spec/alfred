@@ -416,6 +416,115 @@ async function togliBlocco(uid: string, p: any) {
   return { blocco };
 }
 
+// ---------- schede delle abitudini (routine): un evento che si ripete nel calendario di prova ----------
+
+const BYDAY = ["", "MO", "TU", "WE", "TH", "FR", "SA", "SU"];
+const COLORE_ROUTINE = "5"; // giallo: lo stesso oro di Alfred
+
+/** Giorno di oggi a Roma, 'AAAA-MM-GG'. */
+const oggiRoma = () => new Intl.DateTimeFormat("sv-SE", { timeZone: FUSO }).format(new Date());
+
+/** Primo giorno, da «dal» in poi, che cade in uno dei giorni della settimana indicati (1 = lunedì … 7 = domenica). */
+function primoGiornoUtile(dal: string, giorni: number[]): string {
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(`${dal}T12:00:00Z`);
+    d.setUTCDate(d.getUTCDate() + i);
+    const iso = d.getUTCDay() || 7;
+    if (giorni.includes(iso)) return d.toISOString().slice(0, 10);
+  }
+  return dal;
+}
+
+async function schedaDi(uid: string, id: string) {
+  if (!/^[0-9a-f-]{36}$/.test(id ?? "")) throw new Errore("richiesta", "Scheda non indicata");
+  const righe = await archivio(`abitudini_schede?id=eq.${id}&proprietario=eq.${uid}&select=*`);
+  if (!righe?.length) throw new Errore("richiesta", "Scheda non trovata", 404);
+  return righe[0];
+}
+
+const aggiornaScheda = async (uid: string, id: string, campi: Record<string, unknown>) =>
+  (await archivio(`abitudini_schede?id=eq.${id}&proprietario=eq.${uid}`, "PATCH", campi))[0];
+
+/**
+ * Scrive (o aggiorna) la scheda come evento che si ripete nei suoi giorni, dall'ora di inizio all'ora di fine.
+ * Senza orario o senza giorni (o archiviata) l'evento non serve: se c'era, viene tolto.
+ * Un aggiornamento usa If-Match: se nel frattempo l'evento è stato cambiato in Google non si sovrascrive
+ * (risposta { conflitto: true }), salvo richiesta esplicita dell'utilizzatore (forza).
+ */
+async function scriviScheda(uid: string, p: any) {
+  const s = await schedaDi(uid, p.scheda_id);
+  const giorni: number[] = (s.giorni ?? []).filter((g: number) => g >= 1 && g <= 7).sort();
+  if (s.archiviata || !s.ora_inizio || !s.ora_fine || !giorni.length) {
+    if (s.google_evento_id) await togliScheda(uid, { scheda_id: s.id });
+    return { senza_orario: true };
+  }
+  const abitudini = await archivio(
+    `abitudini?scheda_id=eq.${s.id}&proprietario=eq.${uid}&archiviata=eq.false&select=nome,trigger_testo&order=ordine_scheda,creato_il`,
+  );
+  const gettone = await gettoneGoogle(uid);
+  const cal = await calendarioDiProva(uid, gettone);
+  const dal = s.in_calendario_dal ?? oggiRoma();
+  const giorno = primoGiornoUtile(dal, giorni);
+  const ora = (t: string) => String(t).slice(0, 5);
+  const righe = [
+    `Routine di Alfred${s.tema ? ` · ${s.tema}` : ""}`,
+    s.trigger_testo ? `Trigger: ${s.trigger_testo}${s.trigger_ora ? ` (ore ${ora(s.trigger_ora)})` : ""}` : "",
+    abitudini.length ? `Sequenza:\n${abitudini.map((a: any, i: number) => `${i + 1}. ${a.nome}`).join("\n")}` : "",
+    s.descrizione ?? "",
+  ].filter(Boolean);
+  const corpo = {
+    summary: s.titolo,
+    description: righe.join("\n\n"),
+    start: { dateTime: `${giorno}T${ora(s.ora_inizio)}:00`, timeZone: FUSO },
+    end: { dateTime: `${giorno}T${ora(s.ora_fine)}:00`, timeZone: FUSO },
+    recurrence: [giorni.length === 7 ? "RRULE:FREQ=DAILY" : `RRULE:FREQ=WEEKLY;BYDAY=${giorni.map((g) => BYDAY[g]).join(",")}`],
+    colorId: COLORE_ROUTINE,
+    reminders: { useDefault: false, overrides: [] },
+  };
+  const idEvento = s.id.replaceAll("-", ""); // identificativo fisso: una seconda richiesta non duplica
+  const base = `/calendars/${encodeURIComponent(cal)}/events`;
+  let r;
+  let nuova = false;
+  if (!s.google_evento_id) {
+    r = await google(gettone, "POST", base, { id: idEvento, ...corpo });
+    nuova = r.ok;
+    if (r.stato === 409) r = await google(gettone, "PUT", `${base}/${idEvento}`, corpo); // già presente: si aggiorna
+  } else {
+    r = await google(gettone, "PUT", `${base}/${s.google_evento_id}`, corpo,
+      s.google_etag && !p.forza ? { "If-Match": s.google_etag } : {});
+    if (r.stato === 412) return { conflitto: true };
+    if (r.stato === 404 || r.stato === 410) { // tolto in Google nel frattempo: si riscrive
+      r = await google(gettone, "POST", base, { id: idEvento, ...corpo });
+      if (r.stato === 409) r = await google(gettone, "PUT", `${base}/${idEvento}`, corpo);
+    }
+  }
+  const ev = esigi(r, "scrittura della routine");
+  const scheda = await aggiornaScheda(uid, s.id, {
+    google_evento_id: ev.id, google_etag: ev.etag, in_calendario_dal: dal, allineato_il: new Date().toISOString(),
+  });
+  await cronaca(uid, nuova ? "routine_scritta" : "routine_aggiornata", null, {
+    titolo: s.titolo, giorni, ora_inizio: ora(s.ora_inizio), ora_fine: ora(s.ora_fine),
+  });
+  await segnaRiuscito(uid);
+  return { scheda, evento: { id: ev.id, inizio: ev.start, fine: ev.end, ripetizione: ev.recurrence } };
+}
+
+/** Toglie dal calendario di prova l'evento della scheda. La scheda resta. */
+async function togliScheda(uid: string, p: any) {
+  const s = await schedaDi(uid, p.scheda_id);
+  if (!s.google_evento_id) return { scheda: s, gia_tolta: true };
+  const gettone = await gettoneGoogle(uid);
+  const cal = await calendarioDiProva(uid, gettone);
+  const r = await google(gettone, "DELETE", `/calendars/${encodeURIComponent(cal)}/events/${s.google_evento_id}`);
+  if (!r.ok && r.stato !== 404 && r.stato !== 410) esigi(r, "rimozione della routine");
+  const scheda = await aggiornaScheda(uid, s.id, {
+    google_evento_id: null, google_etag: null, in_calendario_dal: null, allineato_il: new Date().toISOString(),
+  });
+  await cronaca(uid, "routine_tolta", null, { titolo: s.titolo });
+  await segnaRiuscito(uid);
+  return { scheda };
+}
+
 async function sincronizza(uid: string) {
   const gettone = await gettoneGoogle(uid);
   const cal = await calendarioDiProva(uid, gettone);
@@ -444,6 +553,24 @@ async function sincronizza(uid: string) {
 
   const modifiche: any[] = [];
   let estranei = 0;
+  // Gli eventi delle routine (e le loro singole ripetizioni) non sono blocchi: se una routine è stata tolta in Google
+  // lo si registra e la scheda resta senza evento; ogni altra modifica fatta in Google si rileva alla prossima scrittura (If-Match).
+  const routine = new Map((await archivio(
+    `abitudini_schede?proprietario=eq.${uid}&google_evento_id=not.is.null&select=id,titolo,google_evento_id`,
+  ) ?? []).map((x: any) => [x.google_evento_id, x]));
+  let diRoutine = 0;
+  for (let i = eventi.length - 1; i >= 0; i--) {
+    const ev = eventi[i];
+    const r: any = routine.get(ev.id) ?? routine.get(ev.recurringEventId);
+    if (!r) continue;
+    eventi.splice(i, 1);
+    diRoutine++;
+    if (ev.id === r.google_evento_id && ev.status === "cancelled") {
+      await aggiornaScheda(uid, r.id, { google_evento_id: null, google_etag: null, in_calendario_dal: null, allineato_il: new Date().toISOString() });
+      await cronaca(uid, "routine_rimossa_in_google", null, { titolo: r.titolo });
+      modifiche.push({ tipo: "routine_rimossa_in_google", scheda_id: r.id, titolo: r.titolo });
+    }
+  }
   if (eventi.length) {
     const ids = eventi.map((e) => `"${e.id}"`).join(",");
     const blocchi = await archivio(
@@ -488,7 +615,7 @@ async function sincronizza(uid: string) {
   await segnaRiuscito(uid, {
     ...(nuovoSegno ? { token_sync: nuovoSegno } : {}), ultimo_errore: null, ultimo_errore_il: null,
   });
-  return { modifiche, eventi_letti: eventi.length, eventi_non_di_alfred: estranei };
+  return { modifiche, eventi_letti: eventi.length + diRoutine, eventi_non_di_alfred: estranei };
 }
 
 /**
@@ -505,7 +632,7 @@ async function segnale() {
 const AZIONI: Record<string, (uid: string, p: any) => Promise<unknown>> = {
   collega, occupato, crea_blocco: creaBlocco, sposta_blocco: spostaBlocco,
   togli_blocco: togliBlocco, sincronizza, calendari_non_letti: calendariNonLetti, segnale,
-  eventi, ricolora_progetto: ricoloraProgetto,
+  eventi, ricolora_progetto: ricoloraProgetto, scrivi_scheda: scriviScheda, togli_scheda: togliScheda,
 };
 
 Deno.serve(async (richiesta) => {

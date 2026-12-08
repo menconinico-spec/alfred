@@ -39,8 +39,9 @@ Nessun piano a pagamento attivo. Nessuna carta di pagamento inserita.
 - La prova nel browser `pagina.prova.mjs` a volte si interrompe all'avvio per un'attesa scaduta (due volte su una decina di esecuzioni); rieseguita, riesce. Causa non accertata: la prova ora stampa cosa mostra la pagina quando succede.
 - Le fasce orarie per le proposte sono scritte in `web/js/proposta.js`: per cambiarle va modificato quel file.
 - Pagina del progetto: i blocchi si ridimensionano solo dal Mac; su iPhone stanno in colonna a misura automatica. I blocchi non si incastrano da soli: fra blocchi di altezza diversa possono restare spazi vuoti.
-- Abitudini: non hanno promemoria né notifiche e non compaiono nel calendario; l'ordine si cambia solo dal momento della giornata. Le quantità si scrivono con + e −, oppure toccando il numero.
+- Abitudini: non hanno promemoria né notifiche (arriveranno con Telegram). Le abitudini sciolte non compaiono nel calendario e si ordinano per momento della giornata; quelle dentro una scheda si ordinano con le frecce ↑↓ della scheda. Le quantità si scrivono con + e −, oppure toccando il numero.
 - Macro obiettivi: il valore di un obiettivo «numero» (per esempio i km) si aggiorna a mano dalla sua scheda. Con «percentuale» la scadenza è obbligatoria: è il periodo su cui si conta; oggi e la settimana in corso non abbassano la percentuale finché non sono finiti; le spunte in più in una settimana non contano. Un traguardo raggiunto resta raggiunto anche se poi la serie si interrompe («Riapri» lo toglie). Oltre 5 macro obiettivi attivi Alfred avvisa ma non blocca. Nella schermata principale se ne vedono al massimo 5 (gli altri con «+N altri»). Animazione e complimenti a voce al raggiungimento arrivano con titoli e livelli (passo 3): per ora compare solo un avviso scritto con il premio.
+- Schede delle abitudini (routine): un'abitudine sta in una sola scheda. Una scheda con inizio, fine e giorni diventa un evento che si ripete in «Alfred prova» (giallo) e compare anche nel calendario di Alfred. Le routine NON contano come orari occupati per le proposte dei blocchi. Una modifica fatta direttamente in Google all'evento della routine si scopre solo alla scrittura successiva da Alfred: allora Alfred chiede se riscriverla. Se l'evento viene cancellato in Google, alla rilettura la scheda resta senza evento (si riscrive con «Scrivi in Google Calendar»). Senza Google collegato la routine si vede solo nel calendario di Alfred. Durata dell'obiettivo: 90 giorni se non si cambia, qualsiasi numero da 1 a 3650.
 - Se Alfred resta su «Avvio…»: dopo 15 secondi compare il motivo e il pulsante «Ricarica da capo». Se non basta, chiudere l'app dal selettore delle app dell'iPhone e riaprirla.
 - Su iPhone le attività non si trascinano: si spostano dal campo «Posizione» dentro l'attività. Le schede si spostano con le frecce.
 - Eliminare un'attività che ha blocchi in calendario lascia gli eventi in Google senza attività collegata: la pagina avvisa prima.
@@ -63,12 +64,13 @@ Nessun piano a pagamento attivo. Nessuna carta di pagamento inserita.
 
 - Ogni settimana: esportare una copia dei dati.
 - Dopo ogni modifica al codice: `npm run prove` e `node prove/pagina.prova.mjs`.
-- Dopo modifiche alla funzione `calendario`: `node prove/google.prova.mjs fase1`, spostare a mano in Google Calendar il blocco di prova, poi `fase2` (toglie da sé i dati di prova).
+- Dopo modifiche alla funzione `calendario`: `node prove/google.prova.mjs fase1`, spostare a mano in Google Calendar il blocco di prova, poi `fase2` (toglie da sé i dati di prova); poi `node prove/routine.prova.mjs` (routine, ripulisce da sé).
 - Una volta al mese: `/finanze` in Claude Code, dopo aver fatto compilare i fogli.
 - Ogni tanto: aggiornare l'interfaccia Supabase (installata 2.122, disponibile 3.1).
 
 ## Registro delle manutenzioni
 
+- 8 dicembre 2026 (sera): schede delle abitudini (routine) con tema, trigger, orario, giorni e sequenza ordinabile; abitudini con tema, trigger, orari, durata dell'obiettivo (90 giorni se non cambiata) e premio; routine scritte come eventi che si ripetono in «Alfred prova» e mostrate nel calendario di Alfred. Nuova tabella `abitudini_schede`, nuove colonne in `abitudini`, azioni `scrivi_scheda` e `togli_scheda` della funzione.
 - 8 dicembre 2026 (pomeriggio): l'utilizzatore segnala Alfred fermo su «Avvio…» sull'iPhone dopo l'aggiornamento. La pagina pubblicata, aperta come iPhone dal Mac con l'utente di prova, partiva senza errori; causa probabile: file vecchi e nuovi mescolati (GitHub Pages li fa conservare 10 minuti). Rimedi: `sw.js` chiede sempre se un file è cambiato; salvagente dell'avvio con il motivo e «Ricarica da capo»; i macro obiettivi non bloccano la schermata se un file è rimasto vecchio.
 - 8 dicembre 2026: macro obiettivi delle abitudini (riquadro in cima alla pagina Abitudini, fascia sotto il saluto nella schermata principale, quattro modi di misura, scadenza, premio, avviso oltre 5); nuova tabella `macro_obiettivi`.
 - 7 dicembre 2026 (notte): in «Gestione del tempo» il nome del progetto è staccato dal pallino colorato.

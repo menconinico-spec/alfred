@@ -12,12 +12,15 @@ import {
 } from '../fuso.js';
 import { apriAttivita, colore } from './attivita.js';
 import { collegaGoogle } from './altre.js';
+import { ripetizioni, sequenza, giorniTesto } from '../schede.js';
 
 const ALTEZZA_ORA = 44;
 const RILETTURA_MS = 110000; // gli eventi si rileggono da Google ogni due minuti circa, a pagina aperta
 const MESI_LUNGHI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
 const VISTE = [['giorno', 'Giorno'], ['settimana', 'Settimana'], ['mese', 'Mese']];
 const ALFRED = 'Attività di Alfred';
+const ROUTINE = 'Routine delle abitudini';
+const COLORE_ROUTINE = '#f6bf26';
 
 const st = {
   vista: localStorage.getItem('alfred-vista-calendario'),
@@ -82,6 +85,11 @@ function voci(p, voce) {
       elenco.push({ tipo: 'alfred', id: b.id, b, att, titolo: att?.titolo || 'Attività', inizio: b.inizio, fine: b.fine, colore: colore(progetto), progetto: progetto?.nome });
     }
   }
+  if (!st.nascosti.has(ROUTINE)) {
+    for (const r of ripetizioni(S.abitudini_schede || [], p.giorni)) {
+      elenco.push({ tipo: 'routine', id: `r-${r.scheda.id}-${r.giorno}`, scheda: r.scheda, titolo: r.scheda.titolo, inizio: r.inizio, fine: r.fine, colore: COLORE_ROUTINE, calendario: ROUTINE });
+    }
+  }
   if (voce?.modo === 'eventi') {
     const cal = Object.fromEntries((voce.calendari || []).map((c) => [c.cal, c]));
     for (const ev of voce.eventi || []) {
@@ -126,6 +134,18 @@ function affianca(lista) {
 
 function apriEvento(v) {
   if (v.tipo === 'alfred') { if (v.att) apriAttivita(v.att.id); return; }
+  if (v.tipo === 'routine') {
+    const seq = sequenza(v.scheda, S.abitudini);
+    apriFinestra({
+      titolo: v.titolo,
+      corpo: (f) => h('div', { class: 'modulo' },
+        h('p', {}, intervalloTesto(v.inizio, v.fine), ' · ', giorniTesto(v.scheda.giorni)),
+        seq.length ? h('ol', {}, seq.map((a) => h('li', {}, a.nome))) : h('p', { class: 'nota' }, 'Nessuna abitudine nella scheda.'),
+        h('p', { class: 'nota' }, v.scheda.google_evento_id ? 'Routine scritta anche in Google Calendar («Alfred prova»).' : 'Routine non ancora scritta in Google Calendar.'),
+        h('div', { class: 'azioni sinistra' }, h('button', { onclick: () => { f.chiudi(); location.hash = '#/abitudini'; } }, 'Apri le abitudini'))),
+    });
+    return;
+  }
   if (v.tipo !== 'google') return;
   const quando = v.giornata
     ? (aggiungiGiorni(v.inizio, 1) === v.fine ? `${giornoTesto(v.inizio)}, tutto il giorno` : `Dal ${giornoTesto(v.inizio)} al ${giornoTesto(aggiungiGiorni(v.fine, -1))}`)
@@ -154,7 +174,7 @@ function elementoVoce(v, classe = '') {
     return h('div', { class: `evento occupato ${classe}`, title: `Occupato ${oraTesto(v.inizio)}–${oraTesto(v.fine)}` },
       classe ? [h('strong', {}, 'Occupato'), h('small', {}, etichettaOrario(v))] : null);
   }
-  const tipoClasse = v.tipo === 'alfred' ? `alfred b-${v.b.stato}` : 'google';
+  const tipoClasse = v.tipo === 'alfred' ? `alfred b-${v.b.stato}` : v.tipo === 'routine' ? 'routine' : 'google';
   return h('button', {
     class: `evento ${tipoClasse} ${classe}`, style: `--colore:${v.colore};`,
     title: `${v.titolo} · ${v.giornata ? 'tutto il giorno' : etichettaOrario(v)}${v.calendario ? ` · ${v.calendario}` : v.progetto ? ` · ${v.progetto}` : ''}`,
@@ -213,7 +233,7 @@ export function vistaCalendario(ridisegna) {
 
   const calendari = voce?.modo === 'eventi' ? voce.calendari : [];
   const legenda = h('div', { class: 'legenda-calendari' },
-    [{ nome: ALFRED, colore: 'var(--accento)' }, ...calendari].map((c) => h('label', { class: `voce-legenda ${st.nascosti.has(c.nome) ? 'spenta' : ''}`, title: c.non_letto ? 'Google non ha restituito gli eventi di questo calendario' : '' },
+    [{ nome: ALFRED, colore: 'var(--accento)' }, { nome: ROUTINE, colore: COLORE_ROUTINE }, ...calendari].map((c) => h('label', { class: `voce-legenda ${st.nascosti.has(c.nome) ? 'spenta' : ''}`, title: c.non_letto ? 'Google non ha restituito gli eventi di questo calendario' : '' },
       h('input', { type: 'checkbox', checked: !st.nascosti.has(c.nome), onchange: () => commuta(c.nome) }),
       h('span', { class: 'pallino', style: `--colore:${c.colore}` }), c.nome, c.non_letto ? ' (non letto)' : '')));
 

@@ -96,6 +96,10 @@ const TESTI_CRONOLOGIA = {
   giornata_intera_in_google: (d) => `«${d.titolo}» è stato trasformato in Google in un evento di giornata intera: Alfred non ha cambiato nulla`,
   blocco_svolto: (d) => `Tempo confermato: ${durataTesto(d.minuti)} (proposti ${durataTesto(d.proposti)})${d.completata ? ', attività completata' : ''}`,
   blocco_saltato: (d) => `Blocco saltato: ${intervalloTesto(d.inizio, d.fine)}`,
+  routine_scritta: (d) => `Routine «${d.titolo}» scritta in Google Calendar (${d.ora_inizio}–${d.ora_fine})`,
+  routine_aggiornata: (d) => `Routine «${d.titolo}» aggiornata in Google Calendar (${d.ora_inizio}–${d.ora_fine})`,
+  routine_tolta: (d) => `Routine «${d.titolo}» tolta da Google Calendar`,
+  routine_rimossa_in_google: (d) => `Routine «${d.titolo}» rimossa in Google: la scheda resta, senza evento in calendario`,
   ripristino: (d) => `Ripristinata la copia del ${dataOraTesto(d.copia_del)}`,
   esportazione: () => 'Esportata una copia dei dati',
 };

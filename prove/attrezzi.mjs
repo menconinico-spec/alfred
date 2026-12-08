@@ -156,9 +156,9 @@ export async function funzioneFinta(pagina, risposte) {
     const parametri = JSON.parse(r.postData() || '{}');
     chiamate.push(parametri);
     const voce = risposte[parametri.azione];
-    const corpo = typeof voce === 'function' ? voce(parametri) : (voce ?? { errore: 'azione non prevista nella prova', codice: 'richiesta', _stato: 400 });
-    const { _stato = 200, ...resto } = corpo;
-    return r.respond({ status: _stato, headers: intestazioni, body: JSON.stringify(resto) });
+    // La risposta può essere fissa, calcolata o attesa (una promessa, per esempio dopo una scrittura nell'archivio).
+    return Promise.resolve(typeof voce === 'function' ? voce(parametri) : (voce ?? { errore: 'azione non prevista nella prova', codice: 'richiesta', _stato: 400 }))
+      .then(({ _stato = 200, ...resto }) => r.respond({ status: _stato, headers: intestazioni, body: JSON.stringify(resto) }));
   });
   return chiamate;
 }
