@@ -637,6 +637,12 @@ try {
     await clicca(p17, 'button[aria-label="Scegli il tono Energico"]', 'Scegli');
     const app17 = await p17.evaluate(() => ({ aperti: window.__aperti, detti: window.__detti.length, pulito: !location.search }));
     await foto(p17, '17-voce-app');
+    // Alfred.app con la voce registrata (ElevenLabs): niente scelta di voci e toni del Mac
+    await p17.goto(p17.url().replace(/[?#].*/, '') + `?app=mac&voci=${encodeURIComponent(vociApp)}&registrata=1#/dati`, { waitUntil: 'networkidle0' });
+    await p17.waitForFunction(() => document.body.innerText.includes('voce registrata'), { timeout: 20000 }).catch(() => {});
+    const registrata17 = await p17.evaluate(() => ({ voci: document.querySelectorAll('.lista-voci li').length, toni: document.querySelectorAll('.lista-toni li').length,
+      testo: /buongiorno dalle 6 alle 14, buon pomeriggio dalle 14 alle 19/.test(document.querySelector('.pannello-voce')?.innerText || '') }));
+    await foto(p17, '17-voce-registrata');
     errori.push(...v17.errori);
     await v17.contesto.close();
     const reed = 'Reed (italiano (Italia))';
@@ -650,12 +656,13 @@ try {
     const okApp = /^Reed in uso/.test(app1[0]) && /^Alice .*Scegli/.test(app1[1]) && /^Alice in uso/.test(app2[1]) && app17.detti === 0 && app17.pulito
       && JSON.stringify(app17.aperti) === JSON.stringify(['alfred-mac://voce?id=com.apple.voice.compact.it-IT.Alice&velocita=1&altezza=1&prova=1',
         'alfred-mac://voce?id=com.apple.voice.compact.it-IT.Alice&velocita=1&altezza=1', 'alfred-mac://voce?id=com.apple.voice.compact.it-IT.Alice&velocita=1.14&altezza=1.08']);
-    esito('17', 'Scelta della voce e del tono: sul dispositivo e, se aperta da Alfred.app, per l\'app',
-      okDispositivo && okSaluto && okApp && okTono,
+    const okRegistrata = registrata17.voci === 0 && registrata17.toni === 0 && registrata17.testo;
+    esito('17', 'Scelta della voce e del tono: sul dispositivo e, se aperta da Alfred.app, per l\'app (con la voce registrata niente scelta)',
+      okDispositivo && okSaluto && okApp && okTono && okRegistrata,
       `dispositivo: righe ${JSON.stringify(prima17)} → ${JSON.stringify(dopo17)}, voce salvata «${salvata}», frasi dette ${JSON.stringify(detti17)}; ` +
       `toni ${JSON.stringify(toni1.map((t) => t.split(' ')[0]))}, scelto Solenne → salvato «${tonoSalvato}», detto con ${JSON.stringify(dettiTono.map((d) => [d.velocita, d.altezza]))}; su misura ${JSON.stringify(suMisura)}; con l'app in uso ${JSON.stringify(toniApp[4])}; ` +
       `saluto della schermata principale ${f17.frase ? JSON.stringify(saluto17) : 'non previsto a quest\'ora'}; ` +
-      `da Alfred.app: righe ${JSON.stringify(app1)} → ${JSON.stringify(app2)}, indirizzi per l'app ${JSON.stringify(app17.aperti)}, frasi dette dalla pagina ${app17.detti}`);
+      `da Alfred.app: righe ${JSON.stringify(app1)} → ${JSON.stringify(app2)}, indirizzi per l'app ${JSON.stringify(app17.aperti)}, frasi dette dalla pagina ${app17.detti}; con la voce registrata ${JSON.stringify(registrata17)}`);
   }
 
   // ---------- 18: macro obiettivi (pagina Abitudini e schermata principale) ----------

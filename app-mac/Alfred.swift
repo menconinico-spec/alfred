@@ -1,7 +1,8 @@
 // Alfred.app: apre Alfred in una finestra propria di Chrome (la pagina mostra la schermata principale) e a OGNI apertura
-// saluta con una voce italiana del Mac mentre parte la musica (30 secondi): finché Alfred parla la musica resta bassa,
-// poi sale al volume pieno (la voce del Mac è già al massimo: per sentirla si abbassa la musica).
-// Prima apertura della giornata: saluto della fascia (buongiorno, buon pomeriggio, buonasera).
+// saluta mentre parte la musica (30 secondi): finché Alfred parla la musica resta bassa, poi sale al volume pieno.
+// La voce è quella registrata con ElevenLabs (file buongiorno.mp3, buon-pomeriggio.mp3, buonasera.mp3, ben-trovato.mp3
+// dentro l'app, copiati da crea_app.sh dalla cartella privata accoglienza/); se un file manca parla la voce italiana del Mac.
+// Prima apertura della giornata: saluto della fascia (buongiorno 6–14, buon pomeriggio 14–19, buonasera 19–22).
 // Aperture successive: «Ben trovato Signore, a sua disposizione per raggiungere gli obiettivi.»
 // Musica (ora di Roma): 6–19 brano del mattino (Back in Black), 19–22 brano della sera, dalle 22 alle 6 né voce né musica.
 // Le frasi sono le stesse di web/js/riepilogo.js: se si cambiano, cambiarle in entrambi.
@@ -13,7 +14,7 @@
 //
 // Prove: ALFRED_PROVA=1 dice cosa farebbe e non fa nulla; ALFRED_MUTO=1 parla e suona a volume zero;
 // ALFRED_CARTELLA=<cartella> usa un'altra cartella per i segni; ALFRED_DURATA=<secondi> accorcia la musica;
-// ALFRED_NON_APRIRE=1 non apre Chrome. Nell'indirizzo della voce, &muto=1 la fa sentire a volume zero.
+// ALFRED_NON_APRIRE=1 non apre Chrome; ALFRED_ORA=<0-23> finge che sia quell'ora. Nell'indirizzo della voce, &muto=1 la fa sentire a volume zero.
 import AppKit
 import AVFoundation
 
@@ -43,17 +44,26 @@ func adessoRoma() -> (giorno: String, ora: Int) {
   var cal = Calendar(identifier: .gregorian)
   cal.timeZone = TimeZone(identifier: "Europe/Rome")!
   let c = cal.dateComponents([.year, .month, .day, .hour], from: Date())
-  return (String(format: "%04d-%02d-%02d", c.year!, c.month!, c.day!), c.hour!)
+  return (String(format: "%04d-%02d-%02d", c.year!, c.month!, c.day!), Int(ambiente["ALFRED_ORA"] ?? "") ?? c.hour!)
 }
 
-func fascia(_ ora: Int) -> (frase: String?, brano: String?) {
+func fascia(_ ora: Int) -> (frase: String?, registrata: String?, brano: String?) {
   switch ora {
-  case 6..<12: return ("Buongiorno Signore, oggi sarà una grande giornata! Come posso esserti utile?", "mattina.mp3")
-  case 12..<19: return ("Buon pomeriggio Signore, oggi sarà una grande giornata! Come posso esserti utile?", "mattina.mp3")
-  case 19..<22: return ("Buonasera Signore, rendiamo questa serata produttiva.", "sera.mp3")
-  default: return (nil, nil)
+  case 6..<14: return ("Buongiorno Signore, oggi sarà una grande giornata! Come posso esserti utile?", "buongiorno.mp3", "mattina.mp3")
+  case 14..<19: return ("Buon pomeriggio Signore, oggi sarà una grande giornata! Come posso esserti utile?", "buon-pomeriggio.mp3", "mattina.mp3")
+  case 19..<22: return ("Buonasera Signore, rendiamo questa serata produttiva.", "buonasera.mp3", "sera.mp3")
+  default: return (nil, nil, nil)
   }
 }
+let REGISTRATA_RITORNO = "ben-trovato.mp3"
+let REGISTRATE = ["buongiorno.mp3", "buon-pomeriggio.mp3", "buonasera.mp3", REGISTRATA_RITORNO]
+
+/** File audio dentro l'app (cartella Resources), se c'è. */
+func risorsa(_ nome: String) -> URL? {
+  guard let u = Bundle.main.resourceURL?.appendingPathComponent(nome), FileManager.default.fileExists(atPath: u.path) else { return nil }
+  return u
+}
+let tutteRegistrate = REGISTRATE.allSatisfy { risorsa($0) != nil }
 
 /** Tono della voce: velocità da 0,6 a 1,5 e altezza da 0,5 a 2 (1 e 1 = voce naturale). Predefinito: «Maggiordomo». */
 struct Tono { var velocita: Float = 0.94; var altezza: Float = 0.95 }
@@ -102,10 +112,11 @@ func voceScelta() -> AVSpeechSynthesisVoice? {
   return vociProposte.first ?? AVSpeechSynthesisVoice(language: "it-IT")
 }
 
-final class Alfred: NSObject, NSApplicationDelegate, AVSpeechSynthesizerDelegate {
+final class Alfred: NSObject, NSApplicationDelegate, AVSpeechSynthesizerDelegate, AVAudioPlayerDelegate {
   var perIndirizzo = false
   let sintesi = AVSpeechSynthesizer()
   var lettore: AVAudioPlayer?
+  var registrata: AVAudioPlayer?
   var dopoLaVoce: (() -> Void)?
   var turno = 0
   var voceFinita = false
@@ -126,6 +137,8 @@ final class Alfred: NSObject, NSApplicationDelegate, AVSpeechSynthesizerDelegate
   func ricomincia() {
     lettore?.stop()
     lettore = nil
+    registrata?.stop()
+    registrata = nil
     turno += 1
     dopoLaVoce = nil
     if sintesi.isSpeaking { sintesi.stopSpeaking(at: .immediate) }
@@ -171,12 +184,16 @@ final class Alfred: NSObject, NSApplicationDelegate, AVSpeechSynthesizerDelegate
     if let v = voceScelta() { q.append(URLQueryItem(name: "voce", value: v.identifier)) }
     let t = tonoScelto()
     q.append(URLQueryItem(name: "tono", value: "\(t.velocita),\(t.altezza)"))
+    if tutteRegistrate { q.append(URLQueryItem(name: "registrata", value: "1")) }
     c.queryItems = q
     let pagina = c.url!.absoluteString
     // Prima apertura del giorno: saluto della fascia. Dopo: «Ben trovato». Di notte (nessuna frase nella fascia) silenzio.
     let frase = f.frase.map { primaDelGiorno ? $0 : FRASE_RITORNO }
+    let file = f.registrata.map { primaDelGiorno ? $0 : REGISTRATA_RITORNO }
+    let suono = file.flatMap(risorsa)
     if PROVA {
       print("PROVA ora=\(ora) prima-del-giorno=\(primaDelGiorno) voce=\(voceScelta().map(etichetta) ?? "nessuna") tono=\(tonoScelto()) brano=\(f.brano ?? "nessuno") frase=\(frase ?? "nessuna")")
+      print("REGISTRATA \(suono?.lastPathComponent ?? "nessuna (voce del Mac)") tutte=\(tutteRegistrate)")
       print("VOCI \(vociProposte.map(etichetta).joined(separator: ", "))")
       print("INDIRIZZO \(pagina)")
       exit(0)
@@ -192,12 +209,33 @@ final class Alfred: NSObject, NSApplicationDelegate, AVSpeechSynthesizerDelegate
     if primaDelGiorno { scrivi(giorno, FILE_GIORNO) }
     // Voce e musica partono insieme; l'app si chiude quando sono finite entrambe.
     musicaFinita = !(f.brano.map(suona) ?? false)
-    parla(frase, voce: voceScelta(), tono: tonoScelto(), muta: MUTO) {
+    let dopo = {
       self.voceFinita = true
       if let l = self.lettore, !self.inSfumatura, !MUTO { l.setVolume(MUSICA_PIENA, fadeDuration: 1.5) }
       self.forseEsci()
     }
+    // Voce registrata con ElevenLabs; se il file manca o non si apre, la voce del Mac.
+    if let u = suono, ascolta(u, poi: dopo) { return }
+    parla(frase, voce: voceScelta(), tono: tonoScelto(), muta: MUTO, poi: dopo)
   }
+
+  /** Fa sentire un file con la voce registrata. Falso se il file non si apre. */
+  func ascolta(_ u: URL, poi: @escaping () -> Void) -> Bool {
+    guard let r = try? AVAudioPlayer(contentsOf: u) else { return false }
+    turno += 1
+    let questo = turno
+    registrata = r
+    dopoLaVoce = poi
+    r.delegate = self
+    r.volume = MUTO ? 0 : 1
+    r.prepareToPlay()
+    r.play()
+    // Rete di sicurezza: se il lettore non segnala la fine, si prosegue comunque.
+    DispatchQueue.main.asyncAfter(deadline: .now() + r.duration + 3) { if self.turno == questo { self.fineVoce() } }
+    return true
+  }
+
+  func audioPlayerDidFinishPlaying(_ p: AVAudioPlayer, successfully: Bool) { if p === registrata { fineVoce() } }
 
   func parla(_ testo: String, voce: AVSpeechSynthesisVoice?, tono t: Tono, muta: Bool, poi: @escaping () -> Void) {
     turno += 1

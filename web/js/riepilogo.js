@@ -100,11 +100,11 @@ export const FRASE_RITORNO = 'Ben trovato Signore, a sua disposizione per raggiu
 
 /**
  * Saluto della schermata principale (e frase di Alfred.app) secondo l'ora di Roma.
- * 6–12 mattina e 12–19 pomeriggio con Back in Black; 19–22 sera con musica classica; dalle 22 alle 6 silenzio.
+ * 6–14 mattina e 14–19 pomeriggio con Back in Black; 19–22 sera con musica classica; dalle 22 alle 6 silenzio.
  */
 export function fasciaAccoglienza(ora) {
-  if (ora >= 6 && ora < 12) return { fascia: 'mattina', saluto: 'Buongiorno Signore', frase: 'Buongiorno Signore, oggi sarà una grande giornata! Come posso esserti utile?', musica: 'mattina' };
-  if (ora >= 12 && ora < 19) return { fascia: 'pomeriggio', saluto: 'Buon pomeriggio Signore', frase: 'Buon pomeriggio Signore, oggi sarà una grande giornata! Come posso esserti utile?', musica: 'mattina' };
+  if (ora >= 6 && ora < 14) return { fascia: 'mattina', saluto: 'Buongiorno Signore', frase: 'Buongiorno Signore, oggi sarà una grande giornata! Come posso esserti utile?', musica: 'mattina' };
+  if (ora >= 14 && ora < 19) return { fascia: 'pomeriggio', saluto: 'Buon pomeriggio Signore', frase: 'Buon pomeriggio Signore, oggi sarà una grande giornata! Come posso esserti utile?', musica: 'mattina' };
   if (ora >= 19 && ora < 22) return { fascia: 'sera', saluto: 'Buonasera Signore', frase: 'Buonasera Signore, rendiamo questa serata produttiva.', musica: 'sera' };
   return { fascia: 'notte', saluto: 'Buonanotte Signore', frase: null, musica: null };
 }

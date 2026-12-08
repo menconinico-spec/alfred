@@ -48,7 +48,11 @@ if (parametri.get('app') === 'mac') {
   if (parametri.get('voci')) sessionStorage.setItem('alfred-voci-app', parametri.get('voci'));
   if (parametri.get('voce')) sessionStorage.setItem('alfred-voce-app', parametri.get('voce'));
   if (parametri.get('tono')) sessionStorage.setItem('alfred-tono-app', parametri.get('tono'));
+  if (parametri.get('registrata') === '1') sessionStorage.setItem('alfred-voce-registrata', '1'); else sessionStorage.removeItem('alfred-voce-registrata');
 }
+
+/** Vero se Alfred.app saluta con la voce registrata (ElevenLabs): allora voce e toni del Mac non servono. */
+export const voceRegistrata = () => daApp() && sessionStorage.getItem('alfred-voce-registrata') === '1';
 
 /** Vero se la pagina è stata aperta da Alfred.app sul Mac. */
 export const daApp = () => sessionStorage.getItem('alfred-da-app') === 'mac';
@@ -186,6 +190,12 @@ export function pannelloVoce() {
   };
 
   const disegna = () => {
+    if (voceRegistrata()) {
+      zona.replaceChildren(h('h3', {}, 'Voce'),
+        h('p', {}, 'Alfred.app ti saluta con la voce registrata (ElevenLabs): buongiorno dalle 6 alle 14, buon pomeriggio dalle 14 alle 19, buonasera dalle 19 alle 22, «Ben trovato» dalla seconda apertura del giorno.'),
+        h('p', { class: 'nota' }, 'Per cambiare una frase: rigenerala su ElevenLabs, mettila nella cartella «accoglienza» con lo stesso nome e chiedi a Claude di ricreare Alfred.app.'));
+      return;
+    }
     const a = azioni();
     const parlante = conApp() || ('speechSynthesis' in window && vociItaliane().length);
     zona.replaceChildren(...[

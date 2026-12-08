@@ -88,6 +88,8 @@ test('accoglienza: brano del mattino dalle 6 alle 19, musica classica dalle 19 a
   assert.equal(fasciaAccoglienza(6).musica, 'mattina');
   assert.match(fasciaAccoglienza(6).frase, /^Buongiorno Signore, oggi sarà una grande giornata!/);
   assert.equal(fasciaAccoglienza(18).musica, 'mattina');
+  assert.equal(fasciaAccoglienza(13).fascia, 'mattina'); // buongiorno fino alle 14
+  assert.equal(fasciaAccoglienza(14).fascia, 'pomeriggio');
   assert.equal(fasciaAccoglienza(19).musica, 'sera');
   assert.equal(fasciaAccoglienza(19).frase, 'Buonasera Signore, rendiamo questa serata produttiva.');
   assert.equal(fasciaAccoglienza(21).musica, 'sera');

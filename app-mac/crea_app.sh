@@ -4,9 +4,10 @@
 # Uso: zsh app-mac/crea_app.sh [immagine quadrata .png per l'icona]
 #
 # Alfred.app è il programma app-mac/Alfred.swift (serve swiftc degli strumenti di sviluppo di Apple):
-# a ogni apertura saluta con una voce italiana del Mac mentre suonano 30 secondi di musica (bassa sotto la voce):
+# a ogni apertura saluta con la voce registrata con ElevenLabs (o, se manca un file, con una voce italiana del Mac)
+# mentre suonano 30 secondi di musica (bassa sotto la voce):
 # la prima della giornata con il saluto della fascia, le altre con «Ben trovato Signore…»
-# (6–19 brano del mattino, 19–22 brano della sera, dalle 22 alle 6 nulla). Riceve la scelta di voce e tono
+# (buongiorno 6–14, buon pomeriggio 14–19 con il brano del mattino, buonasera 19–22 con il brano della sera, dalle 22 alle 6 nulla). Riceve la scelta di voce e tono
 # dalla pagina con l'indirizzo alfred-mac://voce?id=<identificativo>&velocita=<v>&altezza=<a> (con &prova=1 li fa solo ascoltare).
 # I brani NON sono in questo archivio pubblico: stanno nella cartella privata `../../accoglienza/` e vengono copiati nell'app.
 set -e
@@ -36,6 +37,11 @@ R="$APP/Contents/Resources"
 mv "$PROGRAMMA" "$APP/Contents/MacOS/Alfred"
 if [[ -f "$MUSICA/4 - ACDC  Back In Black.mp3" ]]; then cp "$MUSICA/4 - ACDC  Back In Black.mp3" "$R/mattina.mp3"; else echo "Attenzione: manca il brano del mattino in $MUSICA"; fi
 if [[ -f "$MUSICA/sera - Chopin Notturno op9 n2.mp3" ]]; then cp "$MUSICA/sera - Chopin Notturno op9 n2.mp3" "$R/sera.mp3"; else echo "Attenzione: manca il brano della sera in $MUSICA"; fi
+# Voce registrata con ElevenLabs (frasi fisse): senza un file, per quella frase parla la voce del Mac.
+for coppia in "Buongiorno.mp3:buongiorno.mp3" "Buon pomeriggio.mp3:buon-pomeriggio.mp3" "Buonasera.mp3:buonasera.mp3" "Ben trovato.mp3:ben-trovato.mp3"; do
+  da="${coppia%%:*}"; a="${coppia##*:}"
+  if [[ -f "$MUSICA/$da" ]]; then cp "$MUSICA/$da" "$R/$a"; else echo "Attenzione: manca la voce registrata «$da» in $MUSICA (si userà la voce del Mac)"; fi
+done
 cat > "$APP/Contents/Info.plist" <<'PLIST'
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
