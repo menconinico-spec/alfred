@@ -628,5 +628,243 @@
   "autore": "Pëtr Il'ič Čajkovskij",
   "fonte": "lettera a Nadežda von Meck, 1878",
   "livello": 1
+ },
+ {
+  "id": "pr-091",
+  "testo": "La vita, se sai usarla, è lunga.",
+  "autore": "Seneca",
+  "fonte": "La brevità della vita 2, 1",
+  "livello": 1
+ },
+ {
+  "id": "pr-092",
+  "testo": "Bisogna imparare a vivere per tutta la vita.",
+  "autore": "Seneca",
+  "fonte": "La brevità della vita 7, 3",
+  "livello": 2
+ },
+ {
+  "id": "pr-093",
+  "testo": "Nessuno dà valore al tempo: lo si usa con larghezza, come se fosse gratuito.",
+  "autore": "Seneca",
+  "fonte": "La brevità della vita 8, 1",
+  "livello": 2
+ },
+ {
+  "id": "pr-094",
+  "testo": "Non si deve filosofare quando si avrà tempo libero; bisogna trascurare tutto il resto per potersi dedicare a questo.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 72, 3",
+  "livello": 2
+ },
+ {
+  "id": "pr-095",
+  "testo": "Fra gli altri mali, la stoltezza ha anche questo: comincia sempre a vivere.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 13, 16",
+  "livello": 2
+ },
+ {
+  "id": "pr-096",
+  "testo": "È un punto quello che viviamo, e anche meno di un punto.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 49, 3",
+  "livello": 3
+ },
+ {
+  "id": "pr-097",
+  "testo": "Ricorda da quanto tempo rimandi, e quante volte gli dèi ti hanno concesso una proroga senza che tu ne approfittassi. È ora di capire che al tuo tempo è stato fissato un limite.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri II, 4",
+  "livello": 2
+ },
+ {
+  "id": "pr-098",
+  "testo": "Quanto tempo guadagna chi non guarda a ciò che il vicino ha detto, fatto o pensato, ma solo a ciò che fa lui stesso.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri IV, 18",
+  "livello": 2
+ },
+ {
+  "id": "pr-099",
+  "testo": "Chi rimanda l'ora di vivere bene è come il contadino che aspetta che il fiume finisca di scorrere: ma il fiume scorre, e scorrerà per sempre.",
+  "autore": "Orazio",
+  "fonte": "Epistole I, 2, 41-43",
+  "livello": 2
+ },
+ {
+  "id": "pr-100",
+  "testo": "Non è da saggio dire «vivrò»: troppo tardi è la vita di domani. Vivi oggi.",
+  "autore": "Marziale",
+  "fonte": "Epigrammi I, 15, 11-12",
+  "livello": 1
+ },
+ {
+  "id": "pr-101",
+  "testo": "Il lavoro non è una vergogna; la vergogna è l'ozio.",
+  "autore": "Esiodo",
+  "fonte": "Le opere e i giorni 311",
+  "livello": 1
+ },
+ {
+  "id": "pr-102",
+  "testo": "Chi rimanda lotta sempre con la rovina.",
+  "autore": "Esiodo",
+  "fonte": "Le opere e i giorni 413",
+  "livello": 2
+ },
+ {
+  "id": "pr-103",
+  "testo": "Tempo, divoratore delle cose.",
+  "autore": "Ovidio",
+  "fonte": "Metamorfosi XV, 234",
+  "livello": 2
+ },
+ {
+  "id": "pr-104",
+  "testo": "La pigrizia, come la ruggine, consuma più in fretta di quanto il lavoro logori: la chiave usata è sempre lucente.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "pr-105",
+  "testo": "Si dormirà abbastanza nella tomba.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "pr-106",
+  "testo": "Ara in profondità mentre i pigri dormono.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "pr-107",
+  "testo": "Silenzio: non dire se non ciò che può giovare ad altri o a te; evita le conversazioni futili.",
+  "autore": "Benjamin Franklin",
+  "fonte": "Autobiografia, parte II (le tredici virtù)",
+  "livello": 1
+ },
+ {
+  "id": "pr-108",
+  "testo": "Come se si potesse ammazzare il tempo senza ferire l'eternità.",
+  "autore": "Henry David Thoreau",
+  "fonte": "Walden (1854), cap. 1",
+  "livello": 3
+ },
+ {
+  "id": "pr-109",
+  "testo": "La provvista di tempo è davvero un miracolo quotidiano.",
+  "autore": "Arnold Bennett",
+  "fonte": "Come vivere con 24 ore al giorno (1908), cap. 2",
+  "livello": 2
+ },
+ {
+  "id": "pr-110",
+  "testo": "Conosci il tuo tempo.",
+  "autore": "Peter Drucker",
+  "fonte": "The Effective Executive (1967), cap. 2",
+  "livello": 1
+ },
+ {
+  "id": "pr-111",
+  "testo": "Lavoro di alta qualità = tempo impiegato × intensità della concentrazione.",
+  "autore": "Cal Newport",
+  "fonte": "Deep Work (2016), cap. 1",
+  "livello": 2
+ },
+ {
+  "id": "pr-112",
+  "testo": "Se migliori dell'uno per cento ogni giorno per un anno, alla fine sarai circa trentasette volte migliore.",
+  "autore": "James Clear",
+  "fonte": "Atomic Habits (2018), cap. 1",
+  "livello": 1
+ },
+ {
+  "id": "pr-113",
+  "testo": "L'ambiente è la mano invisibile che plasma il comportamento umano.",
+  "autore": "James Clear",
+  "fonte": "Atomic Habits (2018), cap. 6",
+  "livello": 2
+ },
+ {
+  "id": "pr-114",
+  "testo": "Il modo più efficace di cambiare le tue abitudini è concentrarti non su ciò che vuoi ottenere, ma su chi vuoi diventare.",
+  "autore": "James Clear",
+  "fonte": "Atomic Habits (2018), cap. 2",
+  "livello": 2
+ },
+ {
+  "id": "pr-115",
+  "testo": "Quando cominci una nuova abitudine, dovrebbe richiedere meno di due minuti.",
+  "autore": "James Clear",
+  "fonte": "Atomic Habits (2018), cap. 13",
+  "livello": 1
+ },
+ {
+  "id": "pr-116",
+  "testo": "Se un'azione richiede meno di due minuti, va fatta subito.",
+  "autore": "David Allen",
+  "fonte": "Getting Things Done (2001), la regola dei due minuti",
+  "livello": 1
+ },
+ {
+  "id": "pr-117",
+  "testo": "Ogni abitudine è un ciclo in tre parti: un segnale, una routine, una gratificazione.",
+  "autore": "Charles Duhigg",
+  "fonte": "La dittatura delle abitudini (2012), cap. 1",
+  "livello": 1
+ },
+ {
+  "id": "pr-118",
+  "testo": "Meno, ma meglio.",
+  "autore": "Dieter Rams",
+  "fonte": "Weniger, aber besser (1995)",
+  "livello": 1
+ },
+ {
+  "id": "pr-119",
+  "testo": "O è «sì, assolutamente!», oppure è «no».",
+  "autore": "Derek Sivers",
+  "fonte": "articolo «No “yes.” Either “HELL YEAH!” or “no.”», 2009",
+  "livello": 1
+ },
+ {
+  "id": "pr-120",
+  "testo": "La perfezione si raggiunge non quando non c'è più nulla da aggiungere, ma quando non c'è più nulla da togliere.",
+  "autore": "Antoine de Saint-Exupéry",
+  "fonte": "Terra degli uomini (1939), cap. 3",
+  "livello": 2
+ },
+ {
+  "id": "pr-121",
+  "testo": "Ho fatto questa lettera più lunga solo perché non ho avuto il tempo di farla più breve.",
+  "autore": "Blaise Pascal",
+  "fonte": "Lettere provinciali XVI (1656)",
+  "livello": 2
+ },
+ {
+  "id": "pr-122",
+  "testo": "Ogni affare ha tre parti: la preparazione, l'esame e il compimento. Se cerchi la rapidità, solo la parte di mezzo sia opera di molti; la prima e l'ultima, di pochi.",
+  "autore": "Francis Bacon",
+  "fonte": "Saggi, «Della sollecitudine» (1625)",
+  "livello": 3
+ },
+ {
+  "id": "pr-123",
+  "testo": "Ogni lasciata è persa.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "pr-124",
+  "testo": "Il buongiorno si vede dal mattino.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
  }
 ]

@@ -908,5 +908,656 @@
   "autore": "San Charles de Foucauld",
   "fonte": "Preghiera di abbandono",
   "livello": 2
+ },
+ {
+  "id": "sp-131",
+  "testo": "Beati i poveri in spirito, perché di essi è il regno dei cieli.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 5, 3",
+  "livello": 2
+ },
+ {
+  "id": "sp-132",
+  "testo": "Beati gli operatori di pace, perché saranno chiamati figli di Dio.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 5, 9",
+  "livello": 1
+ },
+ {
+  "id": "sp-133",
+  "testo": "Voi siete la luce del mondo; non può restare nascosta una città che sta sopra un monte.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 5, 14",
+  "livello": 1
+ },
+ {
+  "id": "sp-134",
+  "testo": "Tutto quanto volete che gli uomini facciano a voi, anche voi fatelo a loro.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 7, 12",
+  "livello": 1
+ },
+ {
+  "id": "sp-135",
+  "testo": "Chiunque ascolta queste mie parole e le mette in pratica sarà simile a un uomo saggio, che ha costruito la sua casa sulla roccia.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 7, 24",
+  "livello": 1
+ },
+ {
+  "id": "sp-136",
+  "testo": "Entrate per la porta stretta, perché larga è la porta e spaziosa la via che conduce alla perdizione, e molti sono quelli che vi entrano.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 7, 13",
+  "livello": 3
+ },
+ {
+  "id": "sp-137",
+  "testo": "Imparate da me, che sono mite e umile di cuore, e troverete ristoro per la vostra vita.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 11, 29",
+  "livello": 2
+ },
+ {
+  "id": "sp-138",
+  "testo": "Dove sono due o tre riuniti nel mio nome, lì sono io in mezzo a loro.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 18, 20",
+  "livello": 1
+ },
+ {
+  "id": "sp-139",
+  "testo": "Tutto quello che avete fatto a uno solo di questi miei fratelli più piccoli, l'avete fatto a me.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 25, 40",
+  "livello": 2
+ },
+ {
+  "id": "sp-140",
+  "testo": "Io sono con voi tutti i giorni, fino alla fine del mondo.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 28, 20",
+  "livello": 1
+ },
+ {
+  "id": "sp-141",
+  "testo": "Uomo di poca fede, perché hai dubitato?",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 14, 31",
+  "livello": 2
+ },
+ {
+  "id": "sp-142",
+  "testo": "Nessuno può servire due padroni. Non potete servire Dio e la ricchezza.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 6, 24",
+  "livello": 2
+ },
+ {
+  "id": "sp-143",
+  "testo": "Al mattino presto si alzò quando ancora era buio e, uscito, si ritirò in un luogo deserto, e là pregava.",
+  "autore": "Vangelo di Marco",
+  "fonte": "Mc 1, 35",
+  "livello": 2
+ },
+ {
+  "id": "sp-144",
+  "testo": "Venite in disparte, voi soli, in un luogo deserto, e riposatevi un po'.",
+  "autore": "Vangelo di Marco",
+  "fonte": "Mc 6, 31",
+  "livello": 1
+ },
+ {
+  "id": "sp-145",
+  "testo": "Perché avete paura? Non avete ancora fede?",
+  "autore": "Vangelo di Marco",
+  "fonte": "Mc 4, 40",
+  "livello": 2
+ },
+ {
+  "id": "sp-146",
+  "testo": "Date e vi sarà dato: una misura buona, pigiata, colma e traboccante vi sarà versata nel grembo.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 6, 38",
+  "livello": 1
+ },
+ {
+  "id": "sp-147",
+  "testo": "Ecco la serva del Signore: avvenga per me secondo la tua parola.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 1, 38",
+  "livello": 2
+ },
+ {
+  "id": "sp-148",
+  "testo": "Padre, nelle tue mani consegno il mio spirito.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 23, 46",
+  "livello": 3
+ },
+ {
+  "id": "sp-149",
+  "testo": "La luce splende nelle tenebre e le tenebre non l'hanno vinta.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 1, 5",
+  "livello": 2
+ },
+ {
+  "id": "sp-150",
+  "testo": "Io sono venuto perché abbiano la vita e l'abbiano in abbondanza.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 10, 10",
+  "livello": 1
+ },
+ {
+  "id": "sp-151",
+  "testo": "Io sono la risurrezione e la vita; chi crede in me, anche se muore, vivrà.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 11, 25",
+  "livello": 2
+ },
+ {
+  "id": "sp-152",
+  "testo": "Da questo tutti sapranno che siete miei discepoli: se avete amore gli uni per gli altri.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 13, 35",
+  "livello": 1
+ },
+ {
+  "id": "sp-153",
+  "testo": "Non voi avete scelto me, ma io ho scelto voi e vi ho costituiti perché andiate e portiate frutto, e il vostro frutto rimanga.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 15, 16",
+  "livello": 2
+ },
+ {
+  "id": "sp-154",
+  "testo": "Beati quelli che non hanno visto e hanno creduto!",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 20, 29",
+  "livello": 2
+ },
+ {
+  "id": "sp-155",
+  "testo": "Si è più beati nel dare che nel ricevere!",
+  "autore": "Atti degli Apostoli",
+  "fonte": "At 20, 35",
+  "livello": 1
+ },
+ {
+  "id": "sp-156",
+  "testo": "Se Dio è per noi, chi sarà contro di noi?",
+  "autore": "Lettera ai Romani",
+  "fonte": "Rm 8, 31",
+  "livello": 1
+ },
+ {
+  "id": "sp-157",
+  "testo": "Né morte né vita, né angeli né principati, né presente né avvenire, né potenze, né altezza né profondità, né alcun'altra creatura potrà mai separarci dall'amore di Dio, che è in Cristo Gesù, nostro Signore.",
+  "autore": "Lettera ai Romani",
+  "fonte": "Rm 8, 38-39",
+  "livello": 3
+ },
+ {
+  "id": "sp-158",
+  "testo": "La notte è avanzata, il giorno è vicino. Gettiamo via le opere delle tenebre e indossiamo le armi della luce.",
+  "autore": "Lettera ai Romani",
+  "fonte": "Rm 13, 12",
+  "livello": 2
+ },
+ {
+  "id": "sp-159",
+  "testo": "Dio ha scelto ciò che è stolto per il mondo per confondere i sapienti, e ciò che è debole per il mondo per confondere i forti.",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 1, 27",
+  "livello": 3
+ },
+ {
+  "id": "sp-160",
+  "testo": "Se parlassi le lingue degli uomini e degli angeli, ma non avessi la carità, sarei come bronzo che rimbomba o come cimbalo che strepita.",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 13, 1",
+  "livello": 2
+ },
+ {
+  "id": "sp-161",
+  "testo": "La carità tutto scusa, tutto crede, tutto spera, tutto sopporta.",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 13, 7",
+  "livello": 2
+ },
+ {
+  "id": "sp-162",
+  "testo": "Io dunque corro, ma non come chi è senza mèta; faccio il pugilato, ma non come chi batte l'aria; anzi tratto duramente il mio corpo e lo riduco in schiavitù.",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 9, 26-27",
+  "livello": 3
+ },
+ {
+  "id": "sp-163",
+  "testo": "Camminiamo nella fede e non nella visione.",
+  "autore": "Seconda lettera ai Corinzi",
+  "fonte": "2 Cor 5, 7",
+  "livello": 2
+ },
+ {
+  "id": "sp-164",
+  "testo": "Se uno è in Cristo, è una nuova creatura; le cose vecchie sono passate, ecco, ne sono nate di nuove.",
+  "autore": "Seconda lettera ai Corinzi",
+  "fonte": "2 Cor 5, 17",
+  "livello": 2
+ },
+ {
+  "id": "sp-165",
+  "testo": "Ciascuno dia secondo quanto ha deciso nel suo cuore, non con tristezza né per forza, perché Dio ama chi dona con gioia.",
+  "autore": "Seconda lettera ai Corinzi",
+  "fonte": "2 Cor 9, 7",
+  "livello": 1
+ },
+ {
+  "id": "sp-166",
+  "testo": "Portate i pesi gli uni degli altri.",
+  "autore": "Lettera ai Galati",
+  "fonte": "Gal 6, 2",
+  "livello": 1
+ },
+ {
+  "id": "sp-167",
+  "testo": "Non fatevi illusioni: Dio non si lascia ingannare. Ciascuno raccoglierà quello che avrà seminato.",
+  "autore": "Lettera ai Galati",
+  "fonte": "Gal 6, 7",
+  "livello": 1
+ },
+ {
+  "id": "sp-168",
+  "testo": "Per grazia infatti siete salvati mediante la fede; e ciò non viene da voi, ma è dono di Dio.",
+  "autore": "Lettera agli Efesini",
+  "fonte": "Ef 2, 8",
+  "livello": 3
+ },
+ {
+  "id": "sp-169",
+  "testo": "Rafforzatevi nel Signore e nel vigore della sua potenza. Indossate l'armatura di Dio.",
+  "autore": "Lettera agli Efesini",
+  "fonte": "Ef 6, 10-11",
+  "livello": 2
+ },
+ {
+  "id": "sp-170",
+  "testo": "Colui che ha iniziato in voi quest'opera buona la porterà a compimento.",
+  "autore": "Lettera ai Filippesi",
+  "fonte": "Fil 1, 6",
+  "livello": 1
+ },
+ {
+  "id": "sp-171",
+  "testo": "Per me infatti il vivere è Cristo e il morire un guadagno.",
+  "autore": "Lettera ai Filippesi",
+  "fonte": "Fil 1, 21",
+  "livello": 3
+ },
+ {
+  "id": "sp-172",
+  "testo": "Siate sempre lieti nel Signore, ve lo ripeto: siate lieti.",
+  "autore": "Lettera ai Filippesi",
+  "fonte": "Fil 4, 4",
+  "livello": 1
+ },
+ {
+  "id": "sp-173",
+  "testo": "Rivolgete il pensiero alle cose di lassù, non a quelle della terra.",
+  "autore": "Lettera ai Colossesi",
+  "fonte": "Col 3, 2",
+  "livello": 2
+ },
+ {
+  "id": "sp-174",
+  "testo": "Chi non vuole lavorare, neppure mangi.",
+  "autore": "Seconda lettera ai Tessalonicesi",
+  "fonte": "2 Ts 3, 10",
+  "livello": 1
+ },
+ {
+  "id": "sp-175",
+  "testo": "Combatti la buona battaglia della fede, cerca di raggiungere la vita eterna alla quale sei stato chiamato.",
+  "autore": "Prima lettera a Timoteo",
+  "fonte": "1 Tm 6, 12",
+  "livello": 1
+ },
+ {
+  "id": "sp-176",
+  "testo": "Gesù Cristo è lo stesso ieri e oggi e per sempre!",
+  "autore": "Lettera agli Ebrei",
+  "fonte": "Eb 13, 8",
+  "livello": 2
+ },
+ {
+  "id": "sp-177",
+  "testo": "Ogni correzione, sul momento, non sembra causa di gioia, ma di tristezza; dopo però arreca un frutto di pace e di giustizia a quelli che per suo mezzo sono stati addestrati.",
+  "autore": "Lettera agli Ebrei",
+  "fonte": "Eb 12, 11",
+  "livello": 2
+ },
+ {
+  "id": "sp-178",
+  "testo": "Considerate perfetta letizia quando subite ogni sorta di prove, sapendo che la vostra fede, messa alla prova, produce pazienza.",
+  "autore": "Lettera di Giacomo",
+  "fonte": "Gc 1, 2-3",
+  "livello": 2
+ },
+ {
+  "id": "sp-179",
+  "testo": "Se qualcuno di voi è privo di sapienza, la domandi a Dio, che dona a tutti con semplicità e senza condizioni, e gli sarà data.",
+  "autore": "Lettera di Giacomo",
+  "fonte": "Gc 1, 5",
+  "livello": 1
+ },
+ {
+  "id": "sp-180",
+  "testo": "Ognuno sia pronto ad ascoltare, lento a parlare e lento all'ira.",
+  "autore": "Lettera di Giacomo",
+  "fonte": "Gc 1, 19",
+  "livello": 1
+ },
+ {
+  "id": "sp-181",
+  "testo": "Riversate su di lui ogni vostra preoccupazione, perché egli ha cura di voi.",
+  "autore": "Prima lettera di Pietro",
+  "fonte": "1 Pt 5, 7",
+  "livello": 1
+ },
+ {
+  "id": "sp-182",
+  "testo": "Siate sempre pronti a rispondere a chiunque vi domandi ragione della speranza che è in voi.",
+  "autore": "Prima lettera di Pietro",
+  "fonte": "1 Pt 3, 15",
+  "livello": 2
+ },
+ {
+  "id": "sp-183",
+  "testo": "Nell'amore non c'è timore, al contrario l'amore perfetto scaccia il timore.",
+  "autore": "Prima lettera di Giovanni",
+  "fonte": "1 Gv 4, 18",
+  "livello": 2
+ },
+ {
+  "id": "sp-184",
+  "testo": "Ecco: sto alla porta e busso. Se qualcuno ascolta la mia voce e mi apre la porta, io verrò da lui.",
+  "autore": "Apocalisse",
+  "fonte": "Ap 3, 20",
+  "livello": 2
+ },
+ {
+  "id": "sp-185",
+  "testo": "Gustate e vedete com'è buono il Signore; beato l'uomo che in lui si rifugia.",
+  "autore": "Salmi",
+  "fonte": "Sal 34, 9",
+  "livello": 1
+ },
+ {
+  "id": "sp-186",
+  "testo": "Affida al Signore la tua via, confida in lui ed egli agirà.",
+  "autore": "Salmi",
+  "fonte": "Sal 37, 5",
+  "livello": 1
+ },
+ {
+  "id": "sp-187",
+  "testo": "Solo in Dio riposa l'anima mia: da lui la mia salvezza.",
+  "autore": "Salmi",
+  "fonte": "Sal 62, 2",
+  "livello": 2
+ },
+ {
+  "id": "sp-188",
+  "testo": "Alzo gli occhi verso i monti: da dove mi verrà l'aiuto? Il mio aiuto viene dal Signore, che ha fatto cielo e terra.",
+  "autore": "Salmi",
+  "fonte": "Sal 121, 1-2",
+  "livello": 1
+ },
+ {
+  "id": "sp-189",
+  "testo": "Io ti rendo grazie: hai fatto di me una meraviglia stupenda.",
+  "autore": "Salmi",
+  "fonte": "Sal 139, 14",
+  "livello": 1
+ },
+ {
+  "id": "sp-190",
+  "testo": "Come la cerva anela ai corsi d'acqua, così l'anima mia anela a te, o Dio.",
+  "autore": "Salmi",
+  "fonte": "Sal 42, 2",
+  "livello": 2
+ },
+ {
+  "id": "sp-191",
+  "testo": "Beato l'uomo che nella legge del Signore trova la sua gioia: è come albero piantato lungo corsi d'acqua, che dà frutto a suo tempo.",
+  "autore": "Salmi",
+  "fonte": "Sal 1, 1-3",
+  "livello": 1
+ },
+ {
+  "id": "sp-192",
+  "testo": "Benedici il Signore, anima mia, non dimenticare tutti i suoi benefici.",
+  "autore": "Salmi",
+  "fonte": "Sal 103, 2",
+  "livello": 1
+ },
+ {
+  "id": "sp-193",
+  "testo": "Il timore del Signore è principio della scienza.",
+  "autore": "Libro dei Proverbi",
+  "fonte": "Pr 1, 7",
+  "livello": 2
+ },
+ {
+  "id": "sp-194",
+  "testo": "Una risposta gentile calma la collera, una parola pungente eccita l'ira.",
+  "autore": "Libro dei Proverbi",
+  "fonte": "Pr 15, 1",
+  "livello": 1
+ },
+ {
+  "id": "sp-195",
+  "testo": "Meglio essere in due che uno solo: se cadono, l'uno rialza l'altro.",
+  "autore": "Qoèlet",
+  "fonte": "Qo 4, 9-10",
+  "livello": 1
+ },
+ {
+  "id": "sp-196",
+  "testo": "Vanità delle vanità, tutto è vanità.",
+  "autore": "Qoèlet",
+  "fonte": "Qo 1, 2",
+  "livello": 3
+ },
+ {
+  "id": "sp-197",
+  "testo": "Figlio, se ti presenti per servire il Signore, prepàrati alla tentazione.",
+  "autore": "Libro del Siracide",
+  "fonte": "Sir 2, 1",
+  "livello": 2
+ },
+ {
+  "id": "sp-198",
+  "testo": "Nella conversione e nella calma sta la vostra salvezza, nell'abbandono confidente sta la vostra forza.",
+  "autore": "Libro di Isaia",
+  "fonte": "Is 30, 15",
+  "livello": 2
+ },
+ {
+  "id": "sp-199",
+  "testo": "Si dimentica forse una donna del suo bambino? Anche se costoro si dimenticassero, io invece non ti dimenticherò mai.",
+  "autore": "Libro di Isaia",
+  "fonte": "Is 49, 15",
+  "livello": 1
+ },
+ {
+  "id": "sp-200",
+  "testo": "Le misericordie del Signore non sono finite, non è esaurita la sua compassione; si rinnovano ogni mattina.",
+  "autore": "Libro delle Lamentazioni",
+  "fonte": "Lam 3, 22-23",
+  "livello": 1
+ },
+ {
+  "id": "sp-201",
+  "testo": "Il Signore combatterà per voi, e voi starete tranquilli.",
+  "autore": "Libro dell'Esodo",
+  "fonte": "Es 14, 14",
+  "livello": 2
+ },
+ {
+  "id": "sp-202",
+  "testo": "Dopo il terremoto, un fuoco, ma il Signore non era nel fuoco. Dopo il fuoco, il sussurro di una brezza leggera.",
+  "autore": "Primo libro dei Re",
+  "fonte": "1 Re 19, 12",
+  "livello": 3
+ },
+ {
+  "id": "sp-203",
+  "testo": "Il Signore ha dato, il Signore ha tolto, sia benedetto il nome del Signore!",
+  "autore": "Libro di Giobbe",
+  "fonte": "Gb 1, 21",
+  "livello": 3
+ },
+ {
+  "id": "sp-204",
+  "testo": "Dammi la castità e la continenza, ma non subito.",
+  "autore": "Sant'Agostino",
+  "fonte": "Confessioni VIII, 7, 17",
+  "livello": 2
+ },
+ {
+  "id": "sp-205",
+  "testo": "Viviamo bene, e i tempi saranno buoni: noi siamo i tempi; quali siamo noi, tali sono i tempi.",
+  "autore": "Sant'Agostino",
+  "fonte": "Discorsi 80, 8",
+  "livello": 2
+ },
+ {
+  "id": "sp-206",
+  "testo": "Che io conosca me, che io conosca te.",
+  "autore": "Sant'Agostino",
+  "fonte": "Soliloqui II, 1, 1",
+  "livello": 3
+ },
+ {
+  "id": "sp-207",
+  "testo": "Tu eri più dentro di me della mia parte più intima e più in alto della mia parte più alta.",
+  "autore": "Sant'Agostino",
+  "fonte": "Confessioni III, 6, 11",
+  "livello": 3
+ },
+ {
+  "id": "sp-208",
+  "testo": "Anche tra le pentole cammina il Signore.",
+  "autore": "Santa Teresa d'Avila",
+  "fonte": "Libro delle fondazioni 5, 8",
+  "livello": 1
+ },
+ {
+  "id": "sp-209",
+  "testo": "Nel cuore della Chiesa, mia Madre, io sarò l'Amore.",
+  "autore": "Santa Teresa di Lisieux",
+  "fonte": "Storia di un'anima, Manoscritto B",
+  "livello": 3
+ },
+ {
+  "id": "sp-210",
+  "testo": "Dove è carità e sapienza, ivi non è timore né ignoranza.",
+  "autore": "San Francesco d'Assisi",
+  "fonte": "Ammonizioni 27",
+  "livello": 2
+ },
+ {
+  "id": "sp-211",
+  "testo": "Preferisco sentire la compunzione che saperne la definizione.",
+  "autore": "Tommaso da Kempis",
+  "fonte": "Imitazione di Cristo I, 1",
+  "livello": 2
+ },
+ {
+  "id": "sp-212",
+  "testo": "Ogni giorno dobbiamo rinnovare il nostro proposito e infiammarci al fervore, come se oggi fosse il primo giorno della nostra conversione.",
+  "autore": "Tommaso da Kempis",
+  "fonte": "Imitazione di Cristo I, 19",
+  "livello": 2
+ },
+ {
+  "id": "sp-213",
+  "testo": "Avere ogni giorno davanti agli occhi la morte.",
+  "autore": "San Benedetto",
+  "fonte": "Regola 4, 47",
+  "livello": 3
+ },
+ {
+  "id": "sp-214",
+  "testo": "E non disperare mai della misericordia di Dio.",
+  "autore": "San Benedetto",
+  "fonte": "Regola 4, 74",
+  "livello": 1
+ },
+ {
+  "id": "sp-215",
+  "testo": "Chi ha speranza vive diversamente; gli è stata donata una vita nuova.",
+  "autore": "Benedetto XVI",
+  "fonte": "Spe salvi (2007) 2",
+  "livello": 2
+ },
+ {
+  "id": "sp-216",
+  "testo": "All'inizio dell'essere cristiano non c'è una decisione etica o una grande idea, bensì l'incontro con un avvenimento, con una Persona, che dà alla vita un nuovo orizzonte e con ciò la direzione decisiva.",
+  "autore": "Benedetto XVI",
+  "fonte": "Deus caritas est (2005) 1",
+  "livello": 3
+ },
+ {
+  "id": "sp-217",
+  "testo": "La gioia del Vangelo riempie il cuore e la vita intera di coloro che si incontrano con Gesù.",
+  "autore": "Papa Francesco",
+  "fonte": "Evangelii gaudium (2013) 1",
+  "livello": 1
+ },
+ {
+  "id": "sp-218",
+  "testo": "Verso l'alto.",
+  "autore": "Beato Pier Giorgio Frassati",
+  "fonte": "dedica sulla sua ultima fotografia in montagna, 7 giugno 1925",
+  "livello": 1
+ },
+ {
+  "id": "sp-219",
+  "testo": "Gli angeli possono volare perché prendono se stessi alla leggera.",
+  "autore": "Gilbert Keith Chesterton",
+  "fonte": "Ortodossia (1908), cap. 7",
+  "livello": 2
+ },
+ {
+  "id": "sp-220",
+  "testo": "Dio ci sussurra nei nostri piaceri, ci parla nella nostra coscienza, ma grida nei nostri dolori: il dolore è il suo megafono per risvegliare un mondo sordo.",
+  "autore": "C. S. Lewis",
+  "fonte": "Il problema della sofferenza (1940), cap. 6",
+  "livello": 3
+ },
+ {
+  "id": "sp-221",
+  "testo": "Chi dava a voi tanta giocondità è per tutto; e non turba mai la gioia de' suoi figli, se non per prepararne loro una più certa e più grande.",
+  "autore": "Alessandro Manzoni",
+  "fonte": "I promessi sposi, cap. VIII",
+  "livello": 2
+ },
+ {
+  "id": "sp-222",
+  "testo": "L'amor che move il sole e l'altre stelle.",
+  "autore": "Dante Alighieri",
+  "fonte": "Paradiso XXXIII, 145",
+  "livello": 3
+ },
+ {
+  "id": "sp-223",
+  "testo": "Sono frumento di Dio, e sarò macinato dai denti delle fiere per diventare pane puro di Cristo.",
+  "autore": "Sant'Ignazio di Antiochia",
+  "fonte": "Lettera ai Romani 4, 1",
+  "livello": 3
  }
 ]

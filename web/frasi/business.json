@@ -656,5 +656,299 @@
   "autore": "Jeff Bezos",
   "fonte": "intervista all'Academy of Achievement, 2001",
   "livello": 1
+ },
+ {
+  "id": "bu-095",
+  "testo": "Il profitto non è la spiegazione, la causa o la ragione delle decisioni di un'impresa, ma la verifica della loro validità.",
+  "autore": "Peter Drucker",
+  "fonte": "The Practice of Management (1954), cap. 5",
+  "livello": 2
+ },
+ {
+  "id": "bu-096",
+  "testo": "Gli imprenditori innovano. L'innovazione è lo strumento specifico dell'imprenditorialità.",
+  "autore": "Peter Drucker",
+  "fonte": "Innovazione e imprenditorialità (1985)",
+  "livello": 2
+ },
+ {
+  "id": "bu-097",
+  "testo": "Se non sei disposto a tenere un titolo per dieci anni, non pensare nemmeno di tenerlo per dieci minuti.",
+  "autore": "Warren Buffett",
+  "fonte": "lettera agli azionisti di Berkshire Hathaway, 1996",
+  "livello": 2
+ },
+ {
+  "id": "bu-098",
+  "testo": "Non è molto importante quanto sia grande il tuo cerchio di competenza; conoscerne i confini, invece, è vitale.",
+  "autore": "Warren Buffett",
+  "fonte": "lettera agli azionisti di Berkshire Hathaway, 1996",
+  "livello": 2
+ },
+ {
+  "id": "bu-099",
+  "testo": "Nel breve periodo il mercato è una macchina che vota; nel lungo periodo è una bilancia.",
+  "autore": "Benjamin Graham",
+  "fonte": "citato da Warren Buffett, lettera agli azionisti di Berkshire Hathaway, 1993",
+  "livello": 2
+ },
+ {
+  "id": "bu-100",
+  "testo": "L'investimento è più intelligente quando è condotto come un affare.",
+  "autore": "Benjamin Graham",
+  "fonte": "L'investitore intelligente (1949), cap. 20",
+  "livello": 2
+ },
+ {
+  "id": "bu-101",
+  "testo": "Per il vero investitore le oscillazioni dei prezzi hanno un solo significato: gli danno l'occasione di comprare con saggezza quando i prezzi crollano e di vendere con saggezza quando salgono molto.",
+  "autore": "Benjamin Graham",
+  "fonte": "L'investitore intelligente (1949), cap. 8",
+  "livello": 3
+ },
+ {
+  "id": "bu-102",
+  "testo": "Tutto ruota attorno al lungo periodo.",
+  "autore": "Jeff Bezos",
+  "fonte": "lettera agli azionisti di Amazon, 1997",
+  "livello": 1
+ },
+ {
+  "id": "bu-103",
+  "testo": "Sii in disaccordo e impegnati.",
+  "autore": "Jeff Bezos",
+  "fonte": "lettera agli azionisti di Amazon, 2016",
+  "livello": 2
+ },
+ {
+  "id": "bu-104",
+  "testo": "Continueremo a prendere le decisioni di investimento pensando alla guida del mercato nel lungo periodo, non alla redditività di breve periodo né alle reazioni di breve periodo di Wall Street.",
+  "autore": "Jeff Bezos",
+  "fonte": "lettera agli azionisti di Amazon, 1997",
+  "livello": 2
+ },
+ {
+  "id": "bu-105",
+  "testo": "Se tutto ciò che fai deve funzionare su un orizzonte di tre anni, competi con molte persone. Se sei disposto a investire su un orizzonte di sette anni, competi solo con una piccola parte di loro.",
+  "autore": "Jeff Bezos",
+  "fonte": "intervista a Wired, novembre 2011",
+  "livello": 2
+ },
+ {
+  "id": "bu-106",
+  "testo": "Il design non è solo come una cosa appare e come la si sente. Il design è come funziona.",
+  "autore": "Steve Jobs",
+  "fonte": "The New York Times Magazine, 30 novembre 2003",
+  "livello": 2
+ },
+ {
+  "id": "bu-107",
+  "testo": "I veri artisti consegnano.",
+  "autore": "Steve Jobs",
+  "fonte": "al gruppo del Macintosh, raccontato da Andy Hertzfeld, Revolution in the Valley (2004)",
+  "livello": 1
+ },
+ {
+  "id": "bu-108",
+  "testo": "Ogni cliente può avere un'automobile verniciata del colore che vuole, purché sia nero.",
+  "autore": "Henry Ford",
+  "fonte": "La mia vita e la mia opera (1922), cap. 4",
+  "livello": 1
+ },
+ {
+  "id": "bu-109",
+  "testo": "Supera le aspettative dei tuoi clienti.",
+  "autore": "Sam Walton",
+  "fonte": "Made in America (1992), le dieci regole per costruire un'impresa",
+  "livello": 1
+ },
+ {
+  "id": "bu-110",
+  "testo": "Controlla le spese meglio dei tuoi concorrenti.",
+  "autore": "Sam Walton",
+  "fonte": "Made in America (1992), le dieci regole per costruire un'impresa",
+  "livello": 1
+ },
+ {
+  "id": "bu-111",
+  "testo": "Accetta la realtà e affrontala.",
+  "autore": "Ray Dalio",
+  "fonte": "Principi (2017), principi di vita 1",
+  "livello": 1
+ },
+ {
+  "id": "bu-112",
+  "testo": "La verità, o più precisamente una comprensione accurata della realtà, è il fondamento essenziale di ogni buon risultato.",
+  "autore": "Ray Dalio",
+  "fonte": "Principi (2017), principi di vita 1.1",
+  "livello": 2
+ },
+ {
+  "id": "bu-113",
+  "testo": "La concorrenza è per i perdenti.",
+  "autore": "Peter Thiel",
+  "fonte": "«Competition Is for Losers», The Wall Street Journal, 12 settembre 2014",
+  "livello": 2
+ },
+ {
+  "id": "bu-114",
+  "testo": "Sei vivo o morto per inerzia? Cioè: con le spese e il ritmo di crescita di oggi, arriverai al profitto prima di finire i soldi?",
+  "autore": "Paul Graham",
+  "fonte": "saggio «Default Alive or Default Dead?» (2015)",
+  "livello": 3
+ },
+ {
+  "id": "bu-115",
+  "testo": "Una startup è un'azienda progettata per crescere in fretta.",
+  "autore": "Paul Graham",
+  "fonte": "saggio «Startup = Growth» (2012)",
+  "livello": 2
+ },
+ {
+  "id": "bu-116",
+  "testo": "L'attività fondamentale di una startup è trasformare le idee in prodotti, misurare come rispondono i clienti e poi imparare se cambiare rotta o perseverare.",
+  "autore": "Eric Ries",
+  "fonte": "The Lean Startup (2011)",
+  "livello": 2
+ },
+ {
+  "id": "bu-117",
+  "testo": "Il generale che vince fa molti calcoli nel tempio prima della battaglia; quello che perde ne fa pochi.",
+  "autore": "Sun Tzu",
+  "fonte": "L'arte della guerra I",
+  "livello": 3
+ },
+ {
+  "id": "bu-118",
+  "testo": "Andare drieto alla verità effettuale della cosa, più che alla immaginazione di essa.",
+  "autore": "Niccolò Machiavelli",
+  "fonte": "Il Principe XV",
+  "livello": 3
+ },
+ {
+  "id": "bu-119",
+  "testo": "La prima coniettura che si fa del cervello d'uno signore, è vedere li uomini che lui ha d'intorno.",
+  "autore": "Niccolò Machiavelli",
+  "fonte": "Il Principe XXII",
+  "livello": 2
+ },
+ {
+  "id": "bu-120",
+  "testo": "Io iudico questo, che sia meglio essere impetuoso che respettivo.",
+  "autore": "Niccolò Machiavelli",
+  "fonte": "Il Principe XXV",
+  "livello": 3
+ },
+ {
+  "id": "bu-121",
+  "testo": "La saggezza del mondo insegna che per la reputazione è meglio fallire in modo convenzionale che riuscire in modo non convenzionale.",
+  "autore": "John Maynard Keynes",
+  "fonte": "Teoria generale (1936), cap. 12",
+  "livello": 3
+ },
+ {
+  "id": "bu-122",
+  "testo": "Devi avere dei modelli nella testa, e devi disporre la tua esperienza, diretta e indiretta, su questo reticolo di modelli.",
+  "autore": "Charlie Munger",
+  "fonte": "«A Lesson on Elementary, Worldly Wisdom», University of Southern California, 1994",
+  "livello": 3
+ },
+ {
+  "id": "bu-123",
+  "testo": "Non criticare, non condannare, non lamentarti.",
+  "autore": "Dale Carnegie",
+  "fonte": "Come trattare gli altri e farseli amici (1936), parte I",
+  "livello": 1
+ },
+ {
+  "id": "bu-124",
+  "testo": "Interessati sinceramente agli altri.",
+  "autore": "Dale Carnegie",
+  "fonte": "Come trattare gli altri e farseli amici (1936), parte II",
+  "livello": 1
+ },
+ {
+  "id": "bu-125",
+  "testo": "Parla di ciò che interessa all'altro.",
+  "autore": "Dale Carnegie",
+  "fonte": "Come trattare gli altri e farseli amici (1936), parte II",
+  "livello": 1
+ },
+ {
+  "id": "bu-126",
+  "testo": "Non si può annoiare la gente fino a convincerla a comprare il tuo prodotto.",
+  "autore": "David Ogilvy",
+  "fonte": "Ogilvy on Advertising (1983)",
+  "livello": 1
+ },
+ {
+  "id": "bu-127",
+  "testo": "Migliorare costantemente e per sempre il sistema di produzione e di servizio.",
+  "autore": "W. Edwards Deming",
+  "fonte": "Out of the Crisis (1982), quinto dei 14 punti",
+  "livello": 2
+ },
+ {
+  "id": "bu-128",
+  "testo": "Il fondamento della giustizia è la fedeltà, cioè la costanza e la verità nelle parole date e nei patti.",
+  "autore": "Cicerone",
+  "fonte": "I doveri I, 23",
+  "livello": 2
+ },
+ {
+  "id": "bu-129",
+  "testo": "I leader di livello 5 uniscono una profonda umiltà personale a un'intensa volontà professionale.",
+  "autore": "Jim Collins",
+  "fonte": "Good to Great (2001), cap. 2",
+  "livello": 2
+ },
+ {
+  "id": "bu-130",
+  "testo": "Ciò che ti ha portato fin qui non ti porterà oltre.",
+  "autore": "Marshall Goldsmith",
+  "fonte": "What Got You Here Won't Get You There (2007), titolo e tesi del libro",
+  "livello": 1
+ },
+ {
+  "id": "bu-131",
+  "testo": "Cerca prima di capire, poi di farti capire.",
+  "autore": "Stephen Covey",
+  "fonte": "Le 7 regole per avere successo (1989), quinta abitudine",
+  "livello": 1
+ },
+ {
+  "id": "bu-132",
+  "testo": "Pensa vinci-vinci.",
+  "autore": "Stephen Covey",
+  "fonte": "Le 7 regole per avere successo (1989), quarta abitudine",
+  "livello": 1
+ },
+ {
+  "id": "bu-133",
+  "testo": "Se vuoi conoscere il valore del denaro, prova a chiederne in prestito.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "bu-134",
+  "testo": "Chi va a prestito va a dolore.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "bu-135",
+  "testo": "Fidarsi è bene, non fidarsi è meglio.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "bu-136",
+  "testo": "Chi più spende meno spende.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
  }
 ]

@@ -726,5 +726,320 @@
   "autore": "Louis Pasteur",
   "fonte": "lezione all'Università di Lilla, 7 dicembre 1854",
   "livello": 2
+ },
+ {
+  "id": "me-105",
+  "testo": "L'arte di vivere somiglia più alla lotta che alla danza: bisogna stare pronti e saldi contro i colpi che arrivano all'improvviso.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VII, 61",
+  "livello": 2
+ },
+ {
+  "id": "me-106",
+  "testo": "Se qualcuno riesce a convincermi e a mostrarmi che penso o agisco male, cambierò con gioia: cerco la verità, dalla quale nessuno è mai stato danneggiato.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VI, 21",
+  "livello": 2
+ },
+ {
+  "id": "me-107",
+  "testo": "La benevolenza è invincibile, se è sincera e non è una smorfia o una finzione.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri XI, 18",
+  "livello": 2
+ },
+ {
+  "id": "me-108",
+  "testo": "Non sprecare la parte di vita che ti resta in pensieri sugli altri, quando non lo fai per il bene comune.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri III, 4",
+  "livello": 2
+ },
+ {
+  "id": "me-109",
+  "testo": "Non essere trascurato nell'agire, confuso nel parlare, vago nel pensare.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VIII, 51",
+  "livello": 1
+ },
+ {
+  "id": "me-110",
+  "testo": "La perfezione del carattere sta nel vivere ogni giorno come se fosse l'ultimo, senza agitazione, senza torpore, senza finzione.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VII, 69",
+  "livello": 2
+ },
+ {
+  "id": "me-111",
+  "testo": "Stabilisci subito per te un carattere e un modello, e conservalo sia quando sei solo sia quando sei con gli altri.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 33, 1",
+  "livello": 2
+ },
+ {
+  "id": "me-112",
+  "testo": "Non chiamarti mai filosofo e non parlare molto dei principi davanti ai profani: fa' ciò che dai principi discende.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 46",
+  "livello": 2
+ },
+ {
+  "id": "me-113",
+  "testo": "Prima di' a te stesso chi vuoi essere; poi fa' ciò che devi fare.",
+  "autore": "Epitteto",
+  "fonte": "Diatribe III, 23, 1",
+  "livello": 1
+ },
+ {
+  "id": "me-114",
+  "testo": "Se non vuoi essere iracondo, non alimentare l'abitudine: conta i giorni in cui non ti sei adirato.",
+  "autore": "Epitteto",
+  "fonte": "Diatribe II, 18, 12-13",
+  "livello": 2
+ },
+ {
+  "id": "me-115",
+  "testo": "Mi accorgo, Lucilio, non soltanto di correggermi, ma di trasformarmi.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 6, 1",
+  "livello": 2
+ },
+ {
+  "id": "me-116",
+  "testo": "Mi chiedi che cosa tu debba evitare soprattutto? La folla.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 7, 1",
+  "livello": 2
+ },
+ {
+  "id": "me-117",
+  "testo": "Il più grande rimedio dell'ira è l'attesa.",
+  "autore": "Seneca",
+  "fonte": "L'ira II, 29, 1",
+  "livello": 1
+ },
+ {
+  "id": "me-118",
+  "testo": "Non è perché le cose sono difficili che non osiamo; è perché non osiamo che sono difficili.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 104, 26",
+  "livello": 1
+ },
+ {
+  "id": "me-119",
+  "testo": "Il primo segno di una mente ordinata è sapersi fermare e stare con se stessa.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 2, 1",
+  "livello": 2
+ },
+ {
+  "id": "me-120",
+  "testo": "C'è certamente una medicina dell'animo: la filosofia.",
+  "autore": "Cicerone",
+  "fonte": "Tuscolane III, 6",
+  "livello": 2
+ },
+ {
+  "id": "me-121",
+  "testo": "La meraviglia è il sentimento proprio del filosofo: la filosofia non ha altro principio che questo.",
+  "autore": "Platone",
+  "fonte": "Teeteto 155d",
+  "livello": 3
+ },
+ {
+  "id": "me-122",
+  "testo": "Adirarsi è facile, ed è alla portata di tutti; ma farlo con chi si deve, quanto si deve, quando si deve, per il motivo giusto e nel modo giusto, non è di tutti né è facile.",
+  "autore": "Aristotele",
+  "fonte": "Etica Nicomachea II, 9",
+  "livello": 2
+ },
+ {
+  "id": "me-123",
+  "testo": "Ho indagato me stesso.",
+  "autore": "Eraclito",
+  "fonte": "frammento 101",
+  "livello": 3
+ },
+ {
+  "id": "me-124",
+  "testo": "Non pensiamo quasi mai al presente. Il passato e il presente sono i nostri mezzi; solo il futuro è il nostro fine. Così non viviamo mai, ma speriamo di vivere.",
+  "autore": "Blaise Pascal",
+  "fonte": "Pensieri 172 (Brunschvicg)",
+  "livello": 3
+ },
+ {
+  "id": "me-125",
+  "testo": "Ogni uomo porta in sé la forma intera dell'umana condizione.",
+  "autore": "Michel de Montaigne",
+  "fonte": "Saggi III, 2",
+  "livello": 3
+ },
+ {
+  "id": "me-126",
+  "testo": "La cosa più grande del mondo è saper essere di se stessi.",
+  "autore": "Michel de Montaigne",
+  "fonte": "Saggi I, 39",
+  "livello": 2
+ },
+ {
+  "id": "me-127",
+  "testo": "L'uomo libero a nulla pensa meno che alla morte, e la sua saggezza è meditazione non della morte ma della vita.",
+  "autore": "Baruch Spinoza",
+  "fonte": "Etica IV, proposizione 67",
+  "livello": 3
+ },
+ {
+  "id": "me-128",
+  "testo": "Due cose riempiono l'animo di ammirazione e venerazione sempre nuove e crescenti, quanto più spesso e a lungo la riflessione vi si sofferma: il cielo stellato sopra di me e la legge morale in me.",
+  "autore": "Immanuel Kant",
+  "fonte": "Critica della ragion pratica (1788), conclusione",
+  "livello": 3
+ },
+ {
+  "id": "me-129",
+  "testo": "Chi non sa render conto di tremila anni resta nel buio, inesperto, e vive alla giornata.",
+  "autore": "Johann Wolfgang von Goethe",
+  "fonte": "Divano occidentale-orientale, Libro del malumore",
+  "livello": 3
+ },
+ {
+  "id": "me-130",
+  "testo": "E però leva su; vinci l'ambascia con l'animo che vince ogne battaglia, se col suo grave corpo non s'accascia.",
+  "autore": "Dante Alighieri",
+  "fonte": "Inferno XXIV, 52-54",
+  "livello": 2
+ },
+ {
+  "id": "me-131",
+  "testo": "Non c'è nulla di buono o di cattivo, è il pensiero che lo rende tale.",
+  "autore": "William Shakespeare",
+  "fonte": "Amleto II, 2",
+  "livello": 2
+ },
+ {
+  "id": "me-132",
+  "testo": "I nostri dubbi sono traditori: ci fanno perdere il bene che spesso potremmo ottenere, per paura di tentare.",
+  "autore": "William Shakespeare",
+  "fonte": "Misura per misura I, 4",
+  "livello": 1
+ },
+ {
+  "id": "me-133",
+  "testo": "La colpa, caro Bruto, non è nelle nostre stelle, ma in noi stessi.",
+  "autore": "William Shakespeare",
+  "fonte": "Giulio Cesare I, 2",
+  "livello": 2
+ },
+ {
+  "id": "me-134",
+  "testo": "Abbi fiducia in te stesso: ogni cuore vibra a quella corda di ferro.",
+  "autore": "Ralph Waldo Emerson",
+  "fonte": "Fiducia in se stessi (1841)",
+  "livello": 1
+ },
+ {
+  "id": "me-135",
+  "testo": "Imparare e, a tempo debito, esercitarsi in ciò che si è imparato: non è forse una gioia?",
+  "autore": "Confucio",
+  "fonte": "Dialoghi I, 1",
+  "livello": 1
+ },
+ {
+  "id": "me-136",
+  "testo": "Quando vedi un uomo di valore, pensa a come eguagliarlo; quando ne vedi uno senza valore, esamina te stesso.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi IV, 17",
+  "livello": 1
+ },
+ {
+  "id": "me-137",
+  "testo": "L'uomo nobile esige da se stesso; l'uomo meschino esige dagli altri.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi XV, 21",
+  "livello": 1
+ },
+ {
+  "id": "me-138",
+  "testo": "Chi sta in punta di piedi non sta saldo; chi allunga il passo non cammina a lungo.",
+  "autore": "Lao Tzu",
+  "fonte": "Tao Te Ching 24",
+  "livello": 2
+ },
+ {
+  "id": "me-139",
+  "testo": "Commettere ingiustizia è peggio che subirla.",
+  "autore": "Socrate",
+  "fonte": "Platone, Gorgia 469b-c",
+  "livello": 3
+ },
+ {
+  "id": "me-140",
+  "testo": "Non bisogna fingere di filosofare, ma filosofare davvero: non ci serve sembrare sani, ma esserlo veramente.",
+  "autore": "Epicuro",
+  "fonte": "Sentenze Vaticane 54",
+  "livello": 2
+ },
+ {
+  "id": "me-141",
+  "testo": "Cercare sempre di vincere me stesso piuttosto che la fortuna, e di cambiare i miei desideri piuttosto che l'ordine del mondo.",
+  "autore": "Cartesio",
+  "fonte": "Discorso sul metodo, parte III",
+  "livello": 2
+ },
+ {
+  "id": "me-142",
+  "testo": "Vendicandosi, un uomo si mette alla pari del suo nemico; passandoci sopra, gli è superiore.",
+  "autore": "Francis Bacon",
+  "fonte": "Saggi, «Della vendetta» (1625)",
+  "livello": 2
+ },
+ {
+  "id": "me-143",
+  "testo": "Se ho visto più lontano, è perché stavo sulle spalle di giganti.",
+  "autore": "Isaac Newton",
+  "fonte": "lettera a Robert Hooke, 5 febbraio 1676",
+  "livello": 2
+ },
+ {
+  "id": "me-144",
+  "testo": "Alla natura si comanda solo obbedendole.",
+  "autore": "Francis Bacon",
+  "fonte": "Novum Organum I, 3",
+  "livello": 3
+ },
+ {
+  "id": "me-145",
+  "testo": "Possiedi l'argomento, le parole verranno.",
+  "autore": "Catone il Censore",
+  "fonte": "Gaio Giulio Vittore, Ars rhetorica 1",
+  "livello": 1
+ },
+ {
+  "id": "me-146",
+  "testo": "Si può avanzare almeno fino a un certo punto, se non è dato andare oltre.",
+  "autore": "Orazio",
+  "fonte": "Epistole I, 1, 32",
+  "livello": 1
+ },
+ {
+  "id": "me-147",
+  "testo": "Non cedere ai mali, ma affrontali con più audacia.",
+  "autore": "Virgilio",
+  "fonte": "Eneide VI, 95",
+  "livello": 1
+ },
+ {
+  "id": "me-148",
+  "testo": "Resistete, e conservatevi per giorni migliori.",
+  "autore": "Virgilio",
+  "fonte": "Eneide I, 207",
+  "livello": 1
+ },
+ {
+  "id": "me-149",
+  "testo": "Non morirò del tutto.",
+  "autore": "Orazio",
+  "fonte": "Odi III, 30, 6",
+  "livello": 3
  }
 ]
