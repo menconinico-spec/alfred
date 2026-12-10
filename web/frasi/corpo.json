@@ -810,5 +810,208 @@
   "autore": "Henry David Thoreau",
   "fonte": "Walden (1854), cap. 11, «Leggi superiori»",
   "livello": 2
+ },
+ {
+  "id": "co-117",
+  "testo": "Il corpo va trattato con una certa durezza, perché non obbedisca male all'animo.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 8, 5",
+  "livello": 2
+ },
+ {
+  "id": "co-118",
+  "testo": "Il principio e il fondamento della temperanza è il dominio di sé nel mangiare e nel bere.",
+  "autore": "Musonio Rufo",
+  "fonte": "Diatribe XVIII, Sul cibo",
+  "livello": 2
+ },
+ {
+  "id": "co-119",
+  "testo": "Giovare, o almeno non nuocere.",
+  "autore": "Ippocrate",
+  "fonte": "Epidemie I, 11",
+  "livello": 1
+ },
+ {
+  "id": "co-120",
+  "testo": "Quando c'è fame, non bisogna affaticarsi.",
+  "autore": "Ippocrate",
+  "fonte": "Aforismi II, 16",
+  "livello": 1
+ },
+ {
+  "id": "co-121",
+  "testo": "Chi è abituato alle fatiche consuete le sopporta più facilmente, anche se debole o vecchio, di chi non vi è abituato, anche se forte e giovane.",
+  "autore": "Ippocrate",
+  "fonte": "Aforismi II, 49",
+  "livello": 1
+ },
+ {
+  "id": "co-122",
+  "testo": "Le cose a cui si è abituati da lungo tempo, anche se peggiori, di solito disturbano meno di quelle insolite: bisogna dunque abituarsi anche a ciò che è insolito.",
+  "autore": "Ippocrate",
+  "fonte": "Aforismi II, 50",
+  "livello": 2
+ },
+ {
+  "id": "co-123",
+  "testo": "Quando si prende più cibo di quanto la natura sopporti, ne nasce la malattia.",
+  "autore": "Ippocrate",
+  "fonte": "Aforismi II, 17",
+  "livello": 1
+ },
+ {
+  "id": "co-124",
+  "testo": "Negli atleti la forma portata all'estremo è pericolosa.",
+  "autore": "Ippocrate",
+  "fonte": "Aforismi I, 3",
+  "livello": 3
+ },
+ {
+  "id": "co-125",
+  "testo": "Chi vive sempre fra gli studi e le fatiche non si accorge di quando arriva la vecchiaia: così, a poco a poco e senza accorgersene, si invecchia.",
+  "autore": "Cicerone",
+  "fonte": "Cato maior de senectute 38",
+  "livello": 2
+ },
+ {
+  "id": "co-126",
+  "testo": "La vita non è vivere, ma star bene.",
+  "autore": "Marziale",
+  "fonte": "Epigrammi VI, 70, 15",
+  "livello": 1
+ },
+ {
+  "id": "co-127",
+  "testo": "Il riso fa buon sangue.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "co-128",
+  "testo": "Se vuoi star sano e salvo, togli via i pensieri gravi e considera cosa empia l'adirarti.",
+  "autore": "Scuola medica salernitana",
+  "fonte": "Regimen sanitatis salernitanum, versi d'apertura",
+  "livello": 1
+ },
+ {
+  "id": "co-129",
+  "testo": "Bevi poco vino, cena leggero; alzati e muoviti dopo il pasto; fuggi il sonno di mezzogiorno.",
+  "autore": "Scuola medica salernitana",
+  "fonte": "Regimen sanitatis salernitanum, versi d'apertura",
+  "livello": 1
+ },
+ {
+  "id": "co-130",
+  "testo": "L'ottimo medico è anche filosofo.",
+  "autore": "Galeno",
+  "fonte": "titolo del trattato «Che l'ottimo medico è anche filosofo»",
+  "livello": 2
+ },
+ {
+  "id": "co-131",
+  "testo": "Come alle Olimpiadi non vengono incoronati i più belli e i più forti, ma quelli che gareggiano, così nella vita ottengono il bene coloro che agiscono rettamente.",
+  "autore": "Aristotele",
+  "fonte": "Etica Nicomachea I, 8",
+  "livello": 2
+ },
+ {
+  "id": "co-132",
+  "testo": "Se a trent'anni la tua colonna vertebrale è rigida, sei vecchio; se a sessanta è del tutto flessibile, sei giovane.",
+  "autore": "Joseph Pilates",
+  "fonte": "Return to Life Through Contrology (1945)",
+  "livello": 1
+ },
+ {
+  "id": "co-133",
+  "testo": "Grande è la forza dell'abitudine: i cacciatori passano la notte nella neve, sui monti si lasciano bruciare dal sole.",
+  "autore": "Cicerone",
+  "fonte": "Tuscolane II, 40",
+  "livello": 1
+ },
+ {
+  "id": "co-134",
+  "testo": "Il sonno è necessario al ristoro; ma se lo prolunghi giorno e notte, sarà morte.",
+  "autore": "Seneca",
+  "fonte": "La tranquillità dell'animo 17, 5",
+  "livello": 1
+ },
+ {
+  "id": "co-135",
+  "testo": "Prevenire è meglio che curare.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "co-136",
+  "testo": "Se vuoi essere forte nel corpo, devi abituare il corpo a obbedire alla mente ed esercitarlo con fatica e sudore.",
+  "autore": "Prodico di Ceo",
+  "fonte": "Senofonte, Memorabili II, 1, 28 (Eracle al bivio)",
+  "livello": 2
+ },
+ {
+  "id": "co-137",
+  "testo": "Se qualcosa è sacro, il corpo umano è sacro.",
+  "autore": "Walt Whitman",
+  "fonte": "Foglie d'erba, «Io canto il corpo elettrico», 8",
+  "livello": 2
+ },
+ {
+  "id": "co-138",
+  "testo": "Non basta irrobustirgli l'anima: bisogna irrobustirgli anche i muscoli.",
+  "autore": "Michel de Montaigne",
+  "fonte": "Saggi I, 26",
+  "livello": 1
+ },
+ {
+  "id": "co-139",
+  "testo": "Non si educa un'anima, non si educa un corpo: si educa un uomo, e non bisogna farne due.",
+  "autore": "Michel de Montaigne",
+  "fonte": "Saggi I, 26",
+  "livello": 2
+ },
+ {
+  "id": "co-140",
+  "testo": "Una mente sana in un corpo sano è una descrizione breve ma piena di uno stato felice in questo mondo: chi ha l'una e l'altro ha poco altro da desiderare.",
+  "autore": "John Locke",
+  "fonte": "Pensieri sull'educazione (1693), § 1",
+  "livello": 1
+ },
+ {
+  "id": "co-141",
+  "testo": "È proprio dell'uomo saggio ristorarsi e rinfrancarsi con cibi e bevande moderati e piacevoli, con i profumi, con la bellezza delle piante verdi, con la musica, con i giochi che esercitano il corpo.",
+  "autore": "Baruch Spinoza",
+  "fonte": "Etica IV, proposizione 45, scolio",
+  "livello": 3
+ },
+ {
+  "id": "co-142",
+  "testo": "I migliori esercizi sono quelli che non solo esercitano il corpo, ma rallegrano anche l'animo.",
+  "autore": "Galeno",
+  "fonte": "L'esercizio con la piccola palla",
+  "livello": 2
+ },
+ {
+  "id": "co-143",
+  "testo": "Nulla è così contrario a ogni cristiano quanto l'ingordigia.",
+  "autore": "San Benedetto",
+  "fonte": "Regola 39, 8",
+  "livello": 2
+ },
+ {
+  "id": "co-144",
+  "testo": "Dare il massimo entro i propri limiti: questa è l'essenza della corsa, e una metafora della vita.",
+  "autore": "Haruki Murakami",
+  "fonte": "L'arte di correre (2007)",
+  "livello": 2
+ },
+ {
+  "id": "co-145",
+  "testo": "Se hai un corpo, sei un atleta.",
+  "autore": "Bill Bowerman",
+  "fonte": "massima del cofondatore di Nike, ripresa nella missione dell'azienda",
+  "livello": 1
  }
 ]

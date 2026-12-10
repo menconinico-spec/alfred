@@ -950,5 +950,341 @@
   "autore": "Proverbio italiano",
   "fonte": "tradizione popolare",
   "livello": 1
+ },
+ {
+  "id": "bu-137",
+  "testo": "L'efficienza è fare bene le cose; l'efficacia è fare le cose giuste.",
+  "autore": "Peter Drucker",
+  "fonte": "The Effective Executive (1967), cap. 1",
+  "livello": 2
+ },
+ {
+  "id": "bu-138",
+  "testo": "Se ti trovi su una barca che imbarca acqua di continuo, l'energia spesa per cambiare barca sarà probabilmente più produttiva di quella spesa per tappare le falle.",
+  "autore": "Warren Buffett",
+  "fonte": "lettera agli azionisti di Berkshire Hathaway, 1985",
+  "livello": 2
+ },
+ {
+  "id": "bu-139",
+  "testo": "Quando un management dalla reputazione brillante affronta un'attività dalla reputazione di cattivi fondamentali, è la reputazione dell'attività a restare intatta.",
+  "autore": "Warren Buffett",
+  "fonte": "lettera agli azionisti di Berkshire Hathaway, 1980",
+  "livello": 2
+ },
+ {
+  "id": "bu-140",
+  "testo": "Gli standard elevati si possono insegnare.",
+  "autore": "Jeff Bezos",
+  "fonte": "lettera agli azionisti di Amazon, 2017",
+  "livello": 2
+ },
+ {
+  "id": "bu-141",
+  "testo": "Un buon processo è al tuo servizio, perché tu possa servire i clienti. Ma se non stai attento, il processo diventa la cosa.",
+  "autore": "Jeff Bezos",
+  "fonte": "lettera agli azionisti di Amazon, 2016",
+  "livello": 2
+ },
+ {
+  "id": "bu-142",
+  "testo": "Impegnati nella tua attività: credici più di chiunque altro.",
+  "autore": "Sam Walton",
+  "fonte": "Made in America (1992), le dieci regole per costruire un'impresa, regola 1",
+  "livello": 1
+ },
+ {
+  "id": "bu-143",
+  "testo": "Apprezza tutto ciò che i tuoi collaboratori fanno per l'azienda.",
+  "autore": "Sam Walton",
+  "fonte": "Made in America (1992), le dieci regole per costruire un'impresa, regola 5",
+  "livello": 1
+ },
+ {
+  "id": "bu-144",
+  "testo": "Ascolta tutti nella tua azienda.",
+  "autore": "Sam Walton",
+  "fonte": "Made in America (1992), le dieci regole per costruire un'impresa, regola 7",
+  "livello": 1
+ },
+ {
+  "id": "bu-145",
+  "testo": "Nuota controcorrente: va' dall'altra parte e ignora la saggezza convenzionale.",
+  "autore": "Sam Walton",
+  "fonte": "Made in America (1992), le dieci regole per costruire un'impresa, regola 10",
+  "livello": 2
+ },
+ {
+  "id": "bu-146",
+  "testo": "Il fallimento è solo l'occasione di ricominciare in modo più intelligente.",
+  "autore": "Henry Ford",
+  "fonte": "La mia vita e la mia opera (1922)",
+  "livello": 1
+ },
+ {
+  "id": "bu-147",
+  "testo": "In media, il titolo viene letto da cinque volte più persone del testo.",
+  "autore": "David Ogilvy",
+  "fonte": "Confessioni di un pubblicitario (1963)",
+  "livello": 2
+ },
+ {
+  "id": "bu-148",
+  "testo": "Fai sentire l'altro importante, e fallo sinceramente.",
+  "autore": "Dale Carnegie",
+  "fonte": "Come trattare gli altri e farseli amici (1936), parte II",
+  "livello": 1
+ },
+ {
+  "id": "bu-149",
+  "testo": "Se hai torto, ammettilo subito e con decisione.",
+  "autore": "Dale Carnegie",
+  "fonte": "Come trattare gli altri e farseli amici (1936), parte III",
+  "livello": 1
+ },
+ {
+  "id": "bu-150",
+  "testo": "Lascia che sia l'altro a parlare di più.",
+  "autore": "Dale Carnegie",
+  "fonte": "Come trattare gli altri e farseli amici (1936), parte III",
+  "livello": 1
+ },
+ {
+  "id": "bu-151",
+  "testo": "Vincerà chi sa quando combattere e quando non combattere.",
+  "autore": "Sun Tzu",
+  "fonte": "L'arte della guerra III",
+  "livello": 2
+ },
+ {
+  "id": "bu-152",
+  "testo": "Evita ciò che è forte e colpisci ciò che è debole.",
+  "autore": "Sun Tzu",
+  "fonte": "L'arte della guerra VI",
+  "livello": 2
+ },
+ {
+  "id": "bu-153",
+  "testo": "Nessuna cosa fa tanto stimare uno principe, quanto fanno le grandi imprese.",
+  "autore": "Niccolò Machiavelli",
+  "fonte": "Il Principe XXI",
+  "livello": 2
+ },
+ {
+  "id": "bu-154",
+  "testo": "Non ci è altro modo a guardarsi dalle adulazioni, se non che li uomini intendino che dirti el vero non ti offenda.",
+  "autore": "Niccolò Machiavelli",
+  "fonte": "Il Principe XXIII",
+  "livello": 3
+ },
+ {
+  "id": "bu-155",
+  "testo": "È grande errore parlare delle cose del mondo indistintamente e assolutamente e, per dire così, per regola; perché quasi tutte hanno distinzione ed eccezione per la varietà delle circostanze.",
+  "autore": "Francesco Guicciardini",
+  "fonte": "Ricordi C 6",
+  "livello": 3
+ },
+ {
+  "id": "bu-156",
+  "testo": "Il più grande miglioramento delle capacità produttive del lavoro sembra essere stato l'effetto della divisione del lavoro.",
+  "autore": "Adam Smith",
+  "fonte": "La ricchezza delle nazioni I, 1",
+  "livello": 3
+ },
+ {
+  "id": "bu-157",
+  "testo": "Nel lungo periodo siamo tutti morti.",
+  "autore": "John Maynard Keynes",
+  "fonte": "La riforma monetaria (1923), cap. 3",
+  "livello": 2
+ },
+ {
+  "id": "bu-158",
+  "testo": "Il tempo è tuo amico; l'impulso è tuo nemico.",
+  "autore": "John Bogle",
+  "fonte": "Il piccolo libro dell'investimento di buon senso (2007)",
+  "livello": 1
+ },
+ {
+  "id": "bu-159",
+  "testo": "Sii radicalmente aperto di mente.",
+  "autore": "Ray Dalio",
+  "fonte": "Principi (2017), principi di vita 3",
+  "livello": 2
+ },
+ {
+  "id": "bu-160",
+  "testo": "Ogni impresa felice è diversa: ciascuna ottiene un monopolio risolvendo un problema unico. Ogni impresa fallita è uguale: non è riuscita a sfuggire alla concorrenza.",
+  "autore": "Peter Thiel",
+  "fonte": "Da zero a uno (2014), cap. 3",
+  "livello": 3
+ },
+ {
+  "id": "bu-161",
+  "testo": "Il modo per avere idee per una startup non è cercare di pensare a idee per una startup, ma cercare problemi, preferibilmente problemi che hai tu stesso.",
+  "autore": "Paul Graham",
+  "fonte": "saggio «How to Get Startup Ideas» (2012)",
+  "livello": 2
+ },
+ {
+  "id": "bu-162",
+  "testo": "Costruisci, misura, impara.",
+  "autore": "Eric Ries",
+  "fonte": "The Lean Startup (2011), il ciclo di feedback",
+  "livello": 1
+ },
+ {
+  "id": "bu-163",
+  "testo": "Una startup è un'istituzione umana pensata per creare un nuovo prodotto o servizio in condizioni di estrema incertezza.",
+  "autore": "Eric Ries",
+  "fonte": "The Lean Startup (2011)",
+  "livello": 2
+ },
+ {
+  "id": "bu-164",
+  "testo": "Un punto di svolta strategico è un momento nella vita di un'impresa in cui i suoi fondamentali stanno per cambiare.",
+  "autore": "Andy Grove",
+  "fonte": "Only the Paranoid Survive (1996)",
+  "livello": 3
+ },
+ {
+  "id": "bu-165",
+  "testo": "Non c'è un'unica azione decisiva, un programma grandioso, un'innovazione risolutiva: il processo somiglia piuttosto a spingere senza sosta un enorme e pesante volano, un giro dopo l'altro.",
+  "autore": "Jim Collins",
+  "fonte": "Good to Great (2001), cap. 8",
+  "livello": 2
+ },
+ {
+  "id": "bu-166",
+  "testo": "Rifiuta la tirannia della «o» e abbraccia il genio della «e».",
+  "autore": "Jim Collins",
+  "fonte": "Built to Last (1994), con Jerry Porras",
+  "livello": 3
+ },
+ {
+  "id": "bu-167",
+  "testo": "Il commercio, se è piccolo, va considerato meschino; se invece è grande e ricco, e porta da ogni parte molte merci distribuendole a molti senza inganno, non è da biasimare.",
+  "autore": "Cicerone",
+  "fonte": "I doveri I, 151",
+  "livello": 3
+ },
+ {
+  "id": "bu-168",
+  "testo": "È cattivo il consiglio che non si può cambiare.",
+  "autore": "Publilio Siro",
+  "fonte": "Sentenze",
+  "livello": 2
+ },
+ {
+  "id": "bu-169",
+  "testo": "La fortuna è di vetro: proprio quando risplende, si spezza.",
+  "autore": "Publilio Siro",
+  "fonte": "Sentenze",
+  "livello": 2
+ },
+ {
+  "id": "bu-170",
+  "testo": "Dà due volte al bisognoso chi dà in fretta.",
+  "autore": "Publilio Siro",
+  "fonte": "Sentenze",
+  "livello": 1
+ },
+ {
+  "id": "bu-171",
+  "testo": "C'è una marea negli affari degli uomini che, presa al flusso, conduce alla fortuna; trascurata, tutto il viaggio della loro vita si arena tra secche e miserie.",
+  "autore": "William Shakespeare",
+  "fonte": "Giulio Cesare IV, 3",
+  "livello": 2
+ },
+ {
+  "id": "bu-172",
+  "testo": "Chi ha un mestiere ha un patrimonio.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "bu-173",
+  "testo": "Se vuoi che un affare sia fatto, va' tu; se no, manda qualcuno.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "bu-174",
+  "testo": "Tre traslochi valgono un incendio.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "bu-175",
+  "testo": "Ricorda che il denaro è di natura prolifica e generatrice: il denaro può produrre denaro.",
+  "autore": "Benjamin Franklin",
+  "fonte": "Consigli a un giovane commerciante (1748)",
+  "livello": 2
+ },
+ {
+  "id": "bu-176",
+  "testo": "Le ricchezze, presso il saggio, sono al suo servizio; presso lo stolto, al comando.",
+  "autore": "Seneca",
+  "fonte": "La vita felice 26, 1",
+  "livello": 2
+ },
+ {
+  "id": "bu-177",
+  "testo": "Chi agisce solo per il proprio vantaggio si attira molto risentimento.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi IV, 12",
+  "livello": 2
+ },
+ {
+  "id": "bu-178",
+  "testo": "Senza la fiducia del popolo non si regge nulla.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi XII, 7",
+  "livello": 2
+ },
+ {
+  "id": "bu-179",
+  "testo": "L'uomo nobile prima agisce, e poi parla secondo ciò che ha fatto.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi II, 13",
+  "livello": 1
+ },
+ {
+  "id": "bu-180",
+  "testo": "Governare un grande stato è come cuocere un piccolo pesce.",
+  "autore": "Lao Tzu",
+  "fonte": "Tao Te Ching 60",
+  "livello": 3
+ },
+ {
+  "id": "bu-181",
+  "testo": "Tra il dire e il fare c'è di mezzo il mare.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "bu-182",
+  "testo": "Meglio un uovo oggi che una gallina domani.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "bu-183",
+  "testo": "Non vendere la pelle dell'orso prima di averlo ucciso.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "bu-184",
+  "testo": "Chi non fa non sbaglia.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
  }
 ]

@@ -1041,5 +1041,334 @@
   "autore": "Orazio",
   "fonte": "Odi III, 30, 6",
   "livello": 3
+ },
+ {
+  "id": "me-150",
+  "testo": "La mente libera dalle passioni è una rocca: l'uomo non ha nulla di più forte in cui rifugiarsi.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VIII, 48",
+  "livello": 2
+ },
+ {
+  "id": "me-151",
+  "testo": "Ti basta il giudizio presente, se è conforme al vero; l'azione presente, se è rivolta al bene comune; la disposizione presente, se accoglie di buon animo ciò che accade.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri IX, 6",
+  "livello": 3
+ },
+ {
+  "id": "me-152",
+  "testo": "Poiché puoi uscire dalla vita in questo istante, regola di conseguenza ogni azione e ogni pensiero.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri II, 11",
+  "livello": 2
+ },
+ {
+  "id": "me-153",
+  "testo": "Tutto ciò che accade, o sei fatto per sopportarlo o non lo sei. Se lo sei, non lamentarti: sopportalo come la natura ti ha reso capace.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri X, 3",
+  "livello": 2
+ },
+ {
+  "id": "me-154",
+  "testo": "Quando vuoi rallegrarti, pensa alle qualità di chi vive con te: l'energia dell'uno, la modestia dell'altro, la generosità di un terzo.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VI, 48",
+  "livello": 1
+ },
+ {
+  "id": "me-155",
+  "testo": "Corri sempre per la via breve; e la via breve è quella secondo natura.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri IV, 51",
+  "livello": 3
+ },
+ {
+  "id": "me-156",
+  "testo": "È proprio dell'uomo amare anche chi sbaglia.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VII, 22",
+  "livello": 3
+ },
+ {
+  "id": "me-157",
+  "testo": "L'universo è mutamento, la vita è opinione.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri IV, 3",
+  "livello": 3
+ },
+ {
+  "id": "me-158",
+  "testo": "Per ogni cosa che ti capita, ricordati di rivolgerti a te stesso e di chiederti quale capacità hai per affrontarla.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 10",
+  "livello": 2
+ },
+ {
+  "id": "me-159",
+  "testo": "Non dire mai di nessuna cosa: «l'ho perduta», ma: «l'ho restituita».",
+  "autore": "Epitteto",
+  "fonte": "Manuale 11",
+  "livello": 2
+ },
+ {
+  "id": "me-160",
+  "testo": "Sta' per lo più in silenzio, oppure di' solo il necessario, e con poche parole.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 33, 2",
+  "livello": 2
+ },
+ {
+  "id": "me-161",
+  "testo": "Libero è colui che vive come vuole, che non può essere costretto né impedito né forzato.",
+  "autore": "Epitteto",
+  "fonte": "Diatribe IV, 1, 1",
+  "livello": 2
+ },
+ {
+  "id": "me-162",
+  "testo": "Il principio della filosofia è la coscienza della propria debolezza e della propria incapacità nelle cose necessarie.",
+  "autore": "Epitteto",
+  "fonte": "Diatribe II, 11, 1",
+  "livello": 3
+ },
+ {
+  "id": "me-163",
+  "testo": "Prima di tutto fa' questo, Lucilio mio: impara a gioire.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 23, 3",
+  "livello": 1
+ },
+ {
+  "id": "me-164",
+  "testo": "Due cose vanno tagliate: il timore del futuro e il ricordo del male passato.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 78, 14",
+  "livello": 2
+ },
+ {
+  "id": "me-165",
+  "testo": "Senza un avversario la virtù intristisce.",
+  "autore": "Seneca",
+  "fonte": "La provvidenza 2, 4",
+  "livello": 2
+ },
+ {
+  "id": "me-166",
+  "testo": "Soffre più del necessario chi soffre prima del necessario.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 98, 8",
+  "livello": 1
+ },
+ {
+  "id": "me-167",
+  "testo": "Se vuoi essere amato, ama.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 9, 6 (citando Ecatone)",
+  "livello": 1
+ },
+ {
+  "id": "me-168",
+  "testo": "La storia è testimone dei tempi, luce della verità, vita della memoria, maestra della vita.",
+  "autore": "Cicerone",
+  "fonte": "De oratore II, 36",
+  "livello": 1
+ },
+ {
+  "id": "me-169",
+  "testo": "Sbagliare è di ogni uomo; perseverare nell'errore è solo dello stolto.",
+  "autore": "Cicerone",
+  "fonte": "Filippiche XII, 5",
+  "livello": 1
+ },
+ {
+  "id": "me-170",
+  "testo": "L'amico è un altro se stesso.",
+  "autore": "Aristotele",
+  "fonte": "Etica Nicomachea IX, 4",
+  "livello": 1
+ },
+ {
+  "id": "me-171",
+  "testo": "L'uomo è per natura un animale politico.",
+  "autore": "Aristotele",
+  "fonte": "Politica I, 2",
+  "livello": 2
+ },
+ {
+  "id": "me-172",
+  "testo": "Il sole è nuovo ogni giorno.",
+  "autore": "Eraclito",
+  "fonte": "frammento 6",
+  "livello": 2
+ },
+ {
+  "id": "me-173",
+  "testo": "La natura ama nascondersi.",
+  "autore": "Eraclito",
+  "fonte": "frammento 123",
+  "livello": 3
+ },
+ {
+  "id": "me-174",
+  "testo": "L'audacia è il principio dell'azione, ma la fortuna è padrona della fine.",
+  "autore": "Democrito",
+  "fonte": "frammento 269",
+  "livello": 2
+ },
+ {
+  "id": "me-175",
+  "testo": "Nessuno, da giovane, indugi a filosofare, né da vecchio se ne stanchi: per nessuno è troppo presto o troppo tardi per la salute dell'anima.",
+  "autore": "Epicuro",
+  "fonte": "Lettera a Meneceo 122",
+  "livello": 1
+ },
+ {
+  "id": "me-176",
+  "testo": "Non bisogna guastare ciò che si ha desiderando ciò che non si ha.",
+  "autore": "Epicuro",
+  "fonte": "Sentenze Vaticane 35",
+  "livello": 2
+ },
+ {
+  "id": "me-177",
+  "testo": "Nell'avversità della fortuna, il genere più infelice di sventura è essere stati felici.",
+  "autore": "Severino Boezio",
+  "fonte": "La consolazione della filosofia II, prosa 4",
+  "livello": 3
+ },
+ {
+  "id": "me-178",
+  "testo": "L'uomo non è né angelo né bestia, e disgrazia vuole che chi vuol fare l'angelo faccia la bestia.",
+  "autore": "Blaise Pascal",
+  "fonte": "Pensieri 358 (Brunschvicg)",
+  "livello": 3
+ },
+ {
+  "id": "me-179",
+  "testo": "L'uomo è fatto per pensare: è tutta la sua dignità e tutto il suo merito.",
+  "autore": "Blaise Pascal",
+  "fonte": "Pensieri 146 (Brunschvicg)",
+  "livello": 2
+ },
+ {
+  "id": "me-180",
+  "testo": "Che cosa so?",
+  "autore": "Michel de Montaigne",
+  "fonte": "Saggi II, 12 (il suo motto)",
+  "livello": 2
+ },
+ {
+  "id": "me-181",
+  "testo": "Un affetto che è una passione cessa di essere passione appena ce ne formiamo un'idea chiara e distinta.",
+  "autore": "Baruch Spinoza",
+  "fonte": "Etica V, proposizione 3",
+  "livello": 3
+ },
+ {
+  "id": "me-182",
+  "testo": "Penso, dunque sono.",
+  "autore": "Cartesio",
+  "fonte": "Discorso sul metodo, parte IV",
+  "livello": 2
+ },
+ {
+  "id": "me-183",
+  "testo": "Non basta sapere, bisogna anche applicare; non basta volere, bisogna anche fare.",
+  "autore": "Johann Wolfgang von Goethe",
+  "fonte": "Gli anni di pellegrinaggio di Wilhelm Meister, Massime",
+  "livello": 1
+ },
+ {
+  "id": "me-184",
+  "testo": "Libertà va cercando, ch'è sì cara, come sa chi per lei vita rifiuta.",
+  "autore": "Dante Alighieri",
+  "fonte": "Purgatorio I, 71-72",
+  "livello": 2
+ },
+ {
+  "id": "me-185",
+  "testo": "Così la coscienza ci rende tutti codardi.",
+  "autore": "William Shakespeare",
+  "fonte": "Amleto III, 1",
+  "livello": 3
+ },
+ {
+  "id": "me-186",
+  "testo": "Niente, alla fine, è sacro se non l'integrità della propria mente.",
+  "autore": "Ralph Waldo Emerson",
+  "fonte": "Fiducia in se stessi (1841)",
+  "livello": 2
+ },
+ {
+  "id": "me-187",
+  "testo": "La massa degli uomini vive vite di quieta disperazione.",
+  "autore": "Henry David Thoreau",
+  "fonte": "Walden (1854), cap. 1",
+  "livello": 3
+ },
+ {
+  "id": "me-188",
+  "testo": "A quindici anni mi applicai allo studio; a trenta stavo saldo; a quaranta non avevo più dubbi; a cinquanta conobbi il volere del Cielo.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi II, 4",
+  "livello": 2
+ },
+ {
+  "id": "me-189",
+  "testo": "Quando cammino con altri due, trovo sempre in loro un maestro: scelgo il loro lato buono per seguirlo e il loro lato cattivo per correggerlo in me.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi VII, 22",
+  "livello": 1
+ },
+ {
+  "id": "me-190",
+  "testo": "Ciò che non vuoi sia fatto a te, non farlo agli altri.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi XV, 24",
+  "livello": 1
+ },
+ {
+  "id": "me-191",
+  "testo": "Ogni giorno esamino me stesso su tre punti: nel fare qualcosa per altri, sono stato leale? Con gli amici, sono stato sincero? Ho messo in pratica ciò che mi è stato insegnato?",
+  "autore": "Zengzi",
+  "fonte": "Confucio, Dialoghi I, 4",
+  "livello": 2
+ },
+ {
+  "id": "me-192",
+  "testo": "Il bene supremo è come l'acqua: l'acqua giova a tutte le cose e non contende.",
+  "autore": "Lao Tzu",
+  "fonte": "Tao Te Ching 8",
+  "livello": 3
+ },
+ {
+  "id": "me-193",
+  "testo": "Chi sa accontentarsi non conosce umiliazione; chi sa fermarsi non corre pericolo.",
+  "autore": "Lao Tzu",
+  "fonte": "Tao Te Ching 44",
+  "livello": 2
+ },
+ {
+  "id": "me-194",
+  "testo": "Il primo principio è che non devi ingannare te stesso, e tu sei la persona più facile da ingannare.",
+  "autore": "Richard Feynman",
+  "fonte": "«Cargo Cult Science», discorso al Caltech, 1974",
+  "livello": 2
+ },
+ {
+  "id": "me-195",
+  "testo": "La sapienza è figliola della sperienza.",
+  "autore": "Leonardo da Vinci",
+  "fonte": "Codice Forster III",
+  "livello": 1
+ },
+ {
+  "id": "me-196",
+  "testo": "La pressione è un privilegio.",
+  "autore": "Billie Jean King",
+  "fonte": "Pressure Is a Privilege (2008), titolo e tesi del libro",
+  "livello": 1
  }
 ]

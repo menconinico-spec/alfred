@@ -866,5 +866,236 @@
   "autore": "Proverbio italiano",
   "fonte": "tradizione popolare",
   "livello": 1
+ },
+ {
+  "id": "pr-125",
+  "testo": "Tutto ciò che deve venire sta nell'incerto: vivi subito.",
+  "autore": "Seneca",
+  "fonte": "La brevità della vita 9, 1",
+  "livello": 1
+ },
+ {
+  "id": "pr-126",
+  "testo": "Dipenderai meno dal domani, se metterai le mani sull'oggi.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 1, 2",
+  "livello": 1
+ },
+ {
+  "id": "pr-127",
+  "testo": "Chi ogni giorno ha dato l'ultima mano alla propria vita non ha bisogno di tempo.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 101, 8",
+  "livello": 3
+ },
+ {
+  "id": "pr-128",
+  "testo": "Smetti di vagare: non avrai tempo di rileggere i tuoi appunti né le gesta degli antichi. Affrettati verso la meta, getta via le vane speranze e, se ti sta a cuore te stesso, soccorriti finché è possibile.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri III, 14",
+  "livello": 2
+ },
+ {
+  "id": "pr-129",
+  "testo": "Bada a ciò che hai davanti: un giudizio, un'azione o una parola.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VIII, 22",
+  "livello": 1
+ },
+ {
+  "id": "pr-130",
+  "testo": "Devi comporre la tua vita un'azione dopo l'altra.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VIII, 32",
+  "livello": 2
+ },
+ {
+  "id": "pr-131",
+  "testo": "Il principio sembra essere più della metà del tutto.",
+  "autore": "Aristotele",
+  "fonte": "Etica Nicomachea I, 7",
+  "livello": 1
+ },
+ {
+  "id": "pr-132",
+  "testo": "Piccoli colpi abbattono grandi querce.",
+  "autore": "Benjamin Franklin",
+  "fonte": "Poor Richard's Almanack, 1750",
+  "livello": 1
+ },
+ {
+  "id": "pr-133",
+  "testo": "Ben fatto è meglio che ben detto.",
+  "autore": "Benjamin Franklin",
+  "fonte": "Poor Richard's Almanack, 1737",
+  "livello": 1
+ },
+ {
+  "id": "pr-134",
+  "testo": "In casa di chi lavora la fame si affaccia, ma non osa entrare.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "pr-135",
+  "testo": "Cogli la prima occasione possibile per agire su ogni proposito che prendi.",
+  "autore": "William James",
+  "fonte": "Principi di psicologia (1890), cap. IV, L'abitudine",
+  "livello": 1
+ },
+ {
+  "id": "pr-136",
+  "testo": "Quando prendi una nuova abitudine, parti con un'iniziativa il più forte e decisa possibile.",
+  "autore": "William James",
+  "fonte": "Principi di psicologia (1890), cap. IV, L'abitudine",
+  "livello": 2
+ },
+ {
+  "id": "pr-137",
+  "testo": "Registrare il tempo, gestire il tempo, consolidare il tempo: è il processo in tre fasi alla base dell'efficacia.",
+  "autore": "Peter Drucker",
+  "fonte": "The Effective Executive (1967), cap. 2",
+  "livello": 2
+ },
+ {
+  "id": "pr-138",
+  "testo": "Abbraccia la noia.",
+  "autore": "Cal Newport",
+  "fonte": "Deep Work (2016), regola 2",
+  "livello": 2
+ },
+ {
+  "id": "pr-139",
+  "testo": "Abbina le abitudini: «Dopo [abitudine attuale], farò [nuova abitudine]».",
+  "autore": "James Clear",
+  "fonte": "Atomic Habits (2018), cap. 5",
+  "livello": 1
+ },
+ {
+  "id": "pr-140",
+  "testo": "Sii proattivo.",
+  "autore": "Stephen Covey",
+  "fonte": "Le 7 regole per avere successo (1989), prima abitudine",
+  "livello": 1
+ },
+ {
+  "id": "pr-141",
+  "testo": "Affila la sega.",
+  "autore": "Stephen Covey",
+  "fonte": "Le 7 regole per avere successo (1989), settima abitudine",
+  "livello": 1
+ },
+ {
+  "id": "pr-142",
+  "testo": "La ricerca disciplinata del meno.",
+  "autore": "Greg McKeown",
+  "fonte": "Essenzialismo (2014), sottotitolo e tesi del libro",
+  "livello": 2
+ },
+ {
+  "id": "pr-143",
+  "testo": "Il prossimo pomodoro andrà meglio.",
+  "autore": "Francesco Cirillo",
+  "fonte": "La Tecnica del Pomodoro",
+  "livello": 1
+ },
+ {
+  "id": "pr-144",
+  "testo": "Avevo preso l'abitudine di scrivere con l'orologio davanti, esigendo da me duecentocinquanta parole ogni quarto d'ora.",
+  "autore": "Anthony Trollope",
+  "fonte": "Autobiografia (1883)",
+  "livello": 2
+ },
+ {
+  "id": "pr-145",
+  "testo": "«Ratto, ratto, che 'l tempo non si perda per poco amor», gridavan li altri appresso, «che studio di ben far grazia rinverde».",
+  "autore": "Dante Alighieri",
+  "fonte": "Purgatorio XVIII, 103-105",
+  "livello": 2
+ },
+ {
+  "id": "pr-146",
+  "testo": "La vita fugge, et non s'arresta una hora.",
+  "autore": "Francesco Petrarca",
+  "fonte": "Canzoniere 272",
+  "livello": 2
+ },
+ {
+  "id": "pr-147",
+  "testo": "Scorre via di nascosto e ci inganna l'età che vola.",
+  "autore": "Ovidio",
+  "fonte": "Metamorfosi X, 519",
+  "livello": 2
+ },
+ {
+  "id": "pr-148",
+  "testo": "Conosci il vero valore del tempo: afferralo, coglilo e godi ogni suo momento. Niente ozio, niente pigrizia, niente rinvii.",
+  "autore": "Lord Chesterfield",
+  "fonte": "Lettere al figlio, 26 dicembre 1749",
+  "livello": 1
+ },
+ {
+  "id": "pr-149",
+  "testo": "Abbi cura dei minuti: le ore avranno cura di sé.",
+  "autore": "Lord Chesterfield",
+  "fonte": "Lettere al figlio, 6 novembre 1747",
+  "livello": 1
+ },
+ {
+  "id": "pr-150",
+  "testo": "Il genio è un per cento ispirazione e novantanove per cento traspirazione.",
+  "autore": "Thomas Edison",
+  "fonte": "intervista a Harper's Monthly, settembre 1932",
+  "livello": 1
+ },
+ {
+  "id": "pr-151",
+  "testo": "Quando lavori con l'orario del creatore, le riunioni sono un disastro: una sola riunione può rovinare un intero pomeriggio.",
+  "autore": "Paul Graham",
+  "fonte": "saggio «Maker's Schedule, Manager's Schedule» (2009)",
+  "livello": 2
+ },
+ {
+  "id": "pr-152",
+  "testo": "Ciò che temiamo di più fare è di solito ciò che abbiamo più bisogno di fare.",
+  "autore": "Tim Ferriss",
+  "fonte": "The 4-Hour Workweek (2007)",
+  "livello": 1
+ },
+ {
+  "id": "pr-153",
+  "testo": "Batti il ferro finché è caldo.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "pr-154",
+  "testo": "L'ozio è il padre dei vizi.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "pr-155",
+  "testo": "Volere è potere.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "pr-156",
+  "testo": "Le parole volano, gli scritti restano.",
+  "autore": "Proverbio latino",
+  "fonte": "tradizione medievale («Verba volant, scripta manent»)",
+  "livello": 1
+ },
+ {
+  "id": "pr-157",
+  "testo": "Meglio tardi che mai.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
  }
 ]

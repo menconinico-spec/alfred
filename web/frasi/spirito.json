@@ -1559,5 +1559,663 @@
   "autore": "Sant'Ignazio di Antiochia",
   "fonte": "Lettera ai Romani 4, 1",
   "livello": 3
+ },
+ {
+  "id": "sp-224",
+  "testo": "Beati quelli che sono nel pianto, perché saranno consolati.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 5, 4",
+  "livello": 2
+ },
+ {
+  "id": "sp-225",
+  "testo": "Beati i miti, perché avranno in eredità la terra.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 5, 5",
+  "livello": 2
+ },
+ {
+  "id": "sp-226",
+  "testo": "Beati quelli che hanno fame e sete della giustizia, perché saranno saziati.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 5, 6",
+  "livello": 1
+ },
+ {
+  "id": "sp-227",
+  "testo": "Beati i misericordiosi, perché troveranno misericordia.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 5, 7",
+  "livello": 1
+ },
+ {
+  "id": "sp-228",
+  "testo": "Guardate gli uccelli del cielo: non séminano e non mietono, né raccolgono nei granai; eppure il Padre vostro celeste li nutre. Non valete forse più di loro?",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 6, 26",
+  "livello": 1
+ },
+ {
+  "id": "sp-229",
+  "testo": "Osservate come crescono i gigli del campo: non faticano e non filano. Eppure io vi dico che neanche Salomone, con tutta la sua gloria, vestiva come uno di loro.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 6, 28-29",
+  "livello": 2
+ },
+ {
+  "id": "sp-230",
+  "testo": "Perché guardi la pagliuzza che è nell'occhio del tuo fratello, e non ti accorgi della trave che è nel tuo occhio?",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 7, 3",
+  "livello": 1
+ },
+ {
+  "id": "sp-231",
+  "testo": "Siate prudenti come i serpenti e semplici come le colombe.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 10, 16",
+  "livello": 2
+ },
+ {
+  "id": "sp-232",
+  "testo": "Il regno dei cieli è simile a un granello di senape: è il più piccolo di tutti i semi ma, una volta cresciuto, è più grande delle altre piante dell'orto e diventa un albero.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 13, 31-32",
+  "livello": 2
+ },
+ {
+  "id": "sp-233",
+  "testo": "«Signore, se il mio fratello commette colpe contro di me, quante volte dovrò perdonargli? Fino a sette volte?» E Gesù gli rispose: «Non ti dico fino a sette volte, ma fino a settanta volte sette».",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 18, 21-22",
+  "livello": 2
+ },
+ {
+  "id": "sp-234",
+  "testo": "Amerai il Signore tuo Dio con tutto il tuo cuore, con tutta la tua anima e con tutta la tua mente. Il secondo poi è simile a quello: amerai il tuo prossimo come te stesso.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 22, 37-39",
+  "livello": 1
+ },
+ {
+  "id": "sp-235",
+  "testo": "Bene, servo buono e fedele, sei stato fedele nel poco, ti darò potere su molto; prendi parte alla gioia del tuo padrone.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 25, 21",
+  "livello": 1
+ },
+ {
+  "id": "sp-236",
+  "testo": "Non di solo pane vivrà l'uomo, ma di ogni parola che esce dalla bocca di Dio.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 4, 4",
+  "livello": 1
+ },
+ {
+  "id": "sp-237",
+  "testo": "Non temere, soltanto abbi fede!",
+  "autore": "Vangelo di Marco",
+  "fonte": "Mc 5, 36",
+  "livello": 1
+ },
+ {
+  "id": "sp-238",
+  "testo": "Non giudicate e non sarete giudicati; non condannate e non sarete condannati; perdonate e sarete perdonati.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 6, 37",
+  "livello": 1
+ },
+ {
+  "id": "sp-239",
+  "testo": "Fate attenzione e tenetevi lontani da ogni cupidigia perché, anche se uno è nell'abbondanza, la sua vita non dipende da ciò che egli possiede.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 12, 15",
+  "livello": 2
+ },
+ {
+  "id": "sp-240",
+  "testo": "Quando era ancora lontano, suo padre lo vide, ebbe compassione, gli corse incontro, gli si gettò al collo e lo baciò.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 15, 20",
+  "livello": 2
+ },
+ {
+  "id": "sp-241",
+  "testo": "Quando avrete fatto tutto quello che vi è stato ordinato, dite: «Siamo servi inutili. Abbiamo fatto quanto dovevamo fare».",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 17, 10",
+  "livello": 3
+ },
+ {
+  "id": "sp-242",
+  "testo": "Il regno di Dio è in mezzo a voi!",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 17, 21",
+  "livello": 2
+ },
+ {
+  "id": "sp-243",
+  "testo": "Bisogna pregare sempre, senza stancarsi mai.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 18, 1",
+  "livello": 1
+ },
+ {
+  "id": "sp-244",
+  "testo": "Padre, se vuoi, allontana da me questo calice! Tuttavia non sia fatta la mia, ma la tua volontà.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 22, 42",
+  "livello": 3
+ },
+ {
+  "id": "sp-245",
+  "testo": "Non ardeva forse in noi il nostro cuore mentre egli conversava con noi lungo la via?",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 24, 32",
+  "livello": 2
+ },
+ {
+  "id": "sp-246",
+  "testo": "E il Verbo si fece carne e venne ad abitare in mezzo a noi.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 1, 14",
+  "livello": 3
+ },
+ {
+  "id": "sp-247",
+  "testo": "Io sono la luce del mondo; chi segue me non camminerà nelle tenebre, ma avrà la luce della vita.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 8, 12",
+  "livello": 1
+ },
+ {
+  "id": "sp-248",
+  "testo": "Io sono il buon pastore. Il buon pastore dà la propria vita per le pecore.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 10, 11",
+  "livello": 1
+ },
+ {
+  "id": "sp-249",
+  "testo": "Come il Padre ha amato me, anche io ho amato voi. Rimanete nel mio amore.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 15, 9",
+  "livello": 2
+ },
+ {
+  "id": "sp-250",
+  "testo": "Vi ho detto queste cose perché la mia gioia sia in voi e la vostra gioia sia piena.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 15, 11",
+  "livello": 1
+ },
+ {
+  "id": "sp-251",
+  "testo": "Signore, da chi andremo? Tu hai parole di vita eterna.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 6, 68",
+  "livello": 2
+ },
+ {
+  "id": "sp-252",
+  "testo": "Signore, tu conosci tutto; tu sai che ti voglio bene.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 21, 17",
+  "livello": 3
+ },
+ {
+  "id": "sp-253",
+  "testo": "Bisogna obbedire a Dio invece che agli uomini.",
+  "autore": "Atti degli Apostoli",
+  "fonte": "At 5, 29",
+  "livello": 2
+ },
+ {
+  "id": "sp-254",
+  "testo": "In lui infatti viviamo, ci muoviamo ed esistiamo.",
+  "autore": "Atti degli Apostoli",
+  "fonte": "At 17, 28",
+  "livello": 3
+ },
+ {
+  "id": "sp-255",
+  "testo": "Ritengo infatti che le sofferenze del tempo presente non siano paragonabili alla gloria futura che sarà rivelata in noi.",
+  "autore": "Lettera ai Romani",
+  "fonte": "Rm 8, 18",
+  "livello": 3
+ },
+ {
+  "id": "sp-256",
+  "testo": "Amatevi gli uni gli altri con affetto fraterno, gareggiate nello stimarvi a vicenda.",
+  "autore": "Lettera ai Romani",
+  "fonte": "Rm 12, 10",
+  "livello": 1
+ },
+ {
+  "id": "sp-257",
+  "testo": "Rallegratevi con quelli che sono nella gioia; piangete con quelli che sono nel pianto.",
+  "autore": "Lettera ai Romani",
+  "fonte": "Rm 12, 15",
+  "livello": 1
+ },
+ {
+  "id": "sp-258",
+  "testo": "Io ho piantato, Apollo ha irrigato, ma era Dio che faceva crescere.",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 3, 6",
+  "livello": 2
+ },
+ {
+  "id": "sp-259",
+  "testo": "Ora vediamo in modo confuso, come in uno specchio; allora invece vedremo faccia a faccia.",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 13, 12",
+  "livello": 3
+ },
+ {
+  "id": "sp-260",
+  "testo": "Dov'è, o morte, la tua vittoria? Dov'è, o morte, il tuo pungiglione?",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 15, 55",
+  "livello": 3
+ },
+ {
+  "id": "sp-261",
+  "testo": "Rimanete saldi e irremovibili, progredendo sempre più nell'opera del Signore, sapendo che la vostra fatica non è vana nel Signore.",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 15, 58",
+  "livello": 1
+ },
+ {
+  "id": "sp-262",
+  "testo": "In tutto siamo tribolati, ma non schiacciati; siamo sconvolti, ma non disperati; perseguitati, ma non abbandonati; colpiti, ma non uccisi.",
+  "autore": "Seconda lettera ai Corinzi",
+  "fonte": "2 Cor 4, 8-9",
+  "livello": 2
+ },
+ {
+  "id": "sp-263",
+  "testo": "Noi non fissiamo lo sguardo sulle cose visibili, ma su quelle invisibili, perché le cose visibili sono di un momento, quelle invisibili invece sono eterne.",
+  "autore": "Seconda lettera ai Corinzi",
+  "fonte": "2 Cor 4, 18",
+  "livello": 3
+ },
+ {
+  "id": "sp-264",
+  "testo": "Mediante l'amore siate a servizio gli uni degli altri.",
+  "autore": "Lettera ai Galati",
+  "fonte": "Gal 5, 13",
+  "livello": 1
+ },
+ {
+  "id": "sp-265",
+  "testo": "Siate benevoli gli uni verso gli altri, misericordiosi, perdonandovi a vicenda come Dio ha perdonato a voi in Cristo.",
+  "autore": "Lettera agli Efesini",
+  "fonte": "Ef 4, 32",
+  "livello": 1
+ },
+ {
+  "id": "sp-266",
+  "testo": "Fate molta attenzione al vostro modo di vivere, comportandovi non da stolti ma da saggi, facendo buon uso del tempo.",
+  "autore": "Lettera agli Efesini",
+  "fonte": "Ef 5, 15-16",
+  "livello": 1
+ },
+ {
+  "id": "sp-267",
+  "testo": "Non fate nulla per rivalità o vanagloria, ma ciascuno di voi, con tutta umiltà, consideri gli altri superiori a se stesso.",
+  "autore": "Lettera ai Filippesi",
+  "fonte": "Fil 2, 3",
+  "livello": 2
+ },
+ {
+  "id": "sp-268",
+  "testo": "Al di sopra di tutto vi sia la carità, che le unisce in modo perfetto.",
+  "autore": "Lettera ai Colossesi",
+  "fonte": "Col 3, 14",
+  "livello": 2
+ },
+ {
+  "id": "sp-269",
+  "testo": "Vagliate ogni cosa e tenete ciò che è buono.",
+  "autore": "Prima lettera ai Tessalonicesi",
+  "fonte": "1 Ts 5, 21",
+  "livello": 2
+ },
+ {
+  "id": "sp-270",
+  "testo": "Nessuno disprezzi la tua giovane età, ma sii di esempio ai fedeli nel parlare, nel comportamento, nella carità, nella fede, nella purezza.",
+  "autore": "Prima lettera a Timoteo",
+  "fonte": "1 Tm 4, 12",
+  "livello": 1
+ },
+ {
+  "id": "sp-271",
+  "testo": "Manteniamo senza vacillare la professione della nostra speranza, perché è degno di fede colui che ha promesso.",
+  "autore": "Lettera agli Ebrei",
+  "fonte": "Eb 10, 23",
+  "livello": 2
+ },
+ {
+  "id": "sp-272",
+  "testo": "Avvicinatevi a Dio ed egli si avvicinerà a voi.",
+  "autore": "Lettera di Giacomo",
+  "fonte": "Gc 4, 8",
+  "livello": 1
+ },
+ {
+  "id": "sp-273",
+  "testo": "Molto potente è la preghiera fervorosa del giusto.",
+  "autore": "Lettera di Giacomo",
+  "fonte": "Gc 5, 16",
+  "livello": 1
+ },
+ {
+  "id": "sp-274",
+  "testo": "Ciascuno, secondo il dono ricevuto, lo metta a servizio degli altri, come buoni amministratori della multiforme grazia di Dio.",
+  "autore": "Prima lettera di Pietro",
+  "fonte": "1 Pt 4, 10",
+  "livello": 1
+ },
+ {
+  "id": "sp-275",
+  "testo": "Figlioli, non amiamo a parole né con la lingua, ma con i fatti e nella verità.",
+  "autore": "Prima lettera di Giovanni",
+  "fonte": "1 Gv 3, 18",
+  "livello": 1
+ },
+ {
+  "id": "sp-276",
+  "testo": "Ecco, io faccio nuove tutte le cose.",
+  "autore": "Apocalisse",
+  "fonte": "Ap 21, 5",
+  "livello": 2
+ },
+ {
+  "id": "sp-277",
+  "testo": "I cieli narrano la gloria di Dio, l'opera delle sue mani annuncia il firmamento.",
+  "autore": "Salmi",
+  "fonte": "Sal 19, 2",
+  "livello": 2
+ },
+ {
+  "id": "sp-278",
+  "testo": "Anche se vado per una valle oscura, non temo alcun male, perché tu sei con me.",
+  "autore": "Salmi",
+  "fonte": "Sal 23, 4",
+  "livello": 1
+ },
+ {
+  "id": "sp-279",
+  "testo": "Alla sera ospite è il pianto e al mattino la gioia.",
+  "autore": "Salmi",
+  "fonte": "Sal 30, 6",
+  "livello": 2
+ },
+ {
+  "id": "sp-280",
+  "testo": "Getta sul Signore il tuo affanno ed egli ti sosterrà.",
+  "autore": "Salmi",
+  "fonte": "Sal 55, 23",
+  "livello": 1
+ },
+ {
+  "id": "sp-281",
+  "testo": "Chi abita al riparo dell'Altissimo passerà la notte all'ombra dell'Onnipotente. Io dico al Signore: «Mio rifugio e mia fortezza, mio Dio in cui confido».",
+  "autore": "Salmi",
+  "fonte": "Sal 91, 1-2",
+  "livello": 1
+ },
+ {
+  "id": "sp-282",
+  "testo": "Io resto quieto e sereno: come un bimbo svezzato in braccio a sua madre, come un bimbo svezzato è in me l'anima mia.",
+  "autore": "Salmi",
+  "fonte": "Sal 131, 2",
+  "livello": 3
+ },
+ {
+  "id": "sp-283",
+  "testo": "Scrutami, o Dio, e conosci il mio cuore, provami e conosci i miei pensieri.",
+  "autore": "Salmi",
+  "fonte": "Sal 139, 23",
+  "livello": 3
+ },
+ {
+  "id": "sp-284",
+  "testo": "Risana i cuori affranti e fascia le loro ferite.",
+  "autore": "Salmi",
+  "fonte": "Sal 147, 3",
+  "livello": 1
+ },
+ {
+  "id": "sp-285",
+  "testo": "Va' con i saggi e saggio diventerai; chi frequenta gli stolti ne subirà danno.",
+  "autore": "Libro dei Proverbi",
+  "fonte": "Pr 13, 20",
+  "livello": 1
+ },
+ {
+  "id": "sp-286",
+  "testo": "Un cuore lieto fa bene al corpo, uno spirito abbattuto inaridisce le ossa.",
+  "autore": "Libro dei Proverbi",
+  "fonte": "Pr 17, 22",
+  "livello": 1
+ },
+ {
+  "id": "sp-287",
+  "testo": "Egli ha fatto bella ogni cosa a suo tempo; inoltre ha posto nel loro cuore la durata dei tempi.",
+  "autore": "Qoèlet",
+  "fonte": "Qo 3, 11",
+  "livello": 3
+ },
+ {
+  "id": "sp-288",
+  "testo": "Meglio la fine di una cosa che il suo principio; meglio la pazienza che la superbia.",
+  "autore": "Qoèlet",
+  "fonte": "Qo 7, 8",
+  "livello": 2
+ },
+ {
+  "id": "sp-289",
+  "testo": "Chi bada al vento non semina mai, e chi osserva le nuvole non miete.",
+  "autore": "Qoèlet",
+  "fonte": "Qo 11, 4",
+  "livello": 2
+ },
+ {
+  "id": "sp-290",
+  "testo": "Udii la voce del Signore che diceva: «Chi manderò e chi andrà per noi?». E io risposi: «Eccomi, manda me!».",
+  "autore": "Libro di Isaia",
+  "fonte": "Is 6, 8",
+  "livello": 2
+ },
+ {
+  "id": "sp-291",
+  "testo": "Non temere, perché io ti ho riscattato, ti ho chiamato per nome: tu mi appartieni.",
+  "autore": "Libro di Isaia",
+  "fonte": "Is 43, 1",
+  "livello": 1
+ },
+ {
+  "id": "sp-292",
+  "testo": "Vi darò un cuore nuovo, metterò dentro di voi uno spirito nuovo, toglierò da voi il cuore di pietra e vi darò un cuore di carne.",
+  "autore": "Libro di Ezechiele",
+  "fonte": "Ez 36, 26",
+  "livello": 2
+ },
+ {
+  "id": "sp-293",
+  "testo": "Voglio l'amore e non il sacrificio, la conoscenza di Dio più degli olocausti.",
+  "autore": "Libro di Osea",
+  "fonte": "Os 6, 6",
+  "livello": 3
+ },
+ {
+  "id": "sp-294",
+  "testo": "Il Signore, tuo Dio, in mezzo a te è un salvatore potente. Gioirà per te, ti rinnoverà con il suo amore.",
+  "autore": "Libro di Sofonia",
+  "fonte": "Sof 3, 17",
+  "livello": 1
+ },
+ {
+  "id": "sp-295",
+  "testo": "Ti benedica il Signore e ti custodisca. Il Signore faccia risplendere per te il suo volto e ti faccia grazia. Il Signore rivolga a te il suo volto e ti conceda pace.",
+  "autore": "Libro dei Numeri",
+  "fonte": "Nm 6, 24-26",
+  "livello": 1
+ },
+ {
+  "id": "sp-296",
+  "testo": "Parla, perché il tuo servo ti ascolta.",
+  "autore": "Primo libro di Samuele",
+  "fonte": "1 Sam 3, 10",
+  "livello": 2
+ },
+ {
+  "id": "sp-297",
+  "testo": "Un amico fedele è rifugio sicuro: chi lo trova, trova un tesoro.",
+  "autore": "Libro del Siracide",
+  "fonte": "Sir 6, 14",
+  "livello": 1
+ },
+ {
+  "id": "sp-298",
+  "testo": "Accetta quanto ti capita e sii paziente nelle vicende dolorose, perché l'oro si prova con il fuoco e gli uomini ben accetti nel crogiuolo del dolore.",
+  "autore": "Libro del Siracide",
+  "fonte": "Sir 2, 4-5",
+  "livello": 2
+ },
+ {
+  "id": "sp-299",
+  "testo": "Due amori hanno fatto due città: l'amore di sé fino al disprezzo di Dio ha fatto la città terrena; l'amore di Dio fino al disprezzo di sé ha fatto la città celeste.",
+  "autore": "Sant'Agostino",
+  "fonte": "La città di Dio XIV, 28",
+  "livello": 3
+ },
+ {
+  "id": "sp-300",
+  "testo": "Non uscire fuori, rientra in te stesso: nell'uomo interiore abita la verità.",
+  "autore": "Sant'Agostino",
+  "fonte": "La vera religione 39, 72",
+  "livello": 3
+ },
+ {
+  "id": "sp-301",
+  "testo": "Che cosa amo, quando amo il mio Dio?",
+  "autore": "Sant'Agostino",
+  "fonte": "Confessioni X, 6, 8",
+  "livello": 3
+ },
+ {
+  "id": "sp-302",
+  "testo": "Laudato si', mi' Signore, per sora nostra morte corporale, da la quale nullu homo vivente pò skappare.",
+  "autore": "San Francesco d'Assisi",
+  "fonte": "Cantico delle creature",
+  "livello": 3
+ },
+ {
+  "id": "sp-303",
+  "testo": "Dobbiamo dunque istituire una scuola del servizio del Signore.",
+  "autore": "San Benedetto",
+  "fonte": "Regola, Prologo 45",
+  "livello": 2
+ },
+ {
+  "id": "sp-304",
+  "testo": "Spezzare subito contro Cristo i cattivi pensieri che si affacciano al cuore.",
+  "autore": "San Benedetto",
+  "fonte": "Regola 4, 50",
+  "livello": 3
+ },
+ {
+  "id": "sp-305",
+  "testo": "L'importante non sta nel pensare molto, ma nell'amare molto.",
+  "autore": "Santa Teresa d'Avila",
+  "fonte": "Castello interiore IV, 1, 7",
+  "livello": 2
+ },
+ {
+  "id": "sp-306",
+  "testo": "Dove non c'è amore, metti amore, e ne trarrai amore.",
+  "autore": "San Giovanni della Croce",
+  "fonte": "lettera a Maria dell'Incarnazione, 6 luglio 1591",
+  "livello": 2
+ },
+ {
+  "id": "sp-307",
+  "testo": "Amare è dare tutto e dare se stessi.",
+  "autore": "Santa Teresa di Lisieux",
+  "fonte": "poesia «Perché ti amo, o Maria» (1897)",
+  "livello": 2
+ },
+ {
+  "id": "sp-308",
+  "testo": "L'amore si deve porre più nelle opere che nelle parole.",
+  "autore": "Sant'Ignazio di Loyola",
+  "fonte": "Esercizi spirituali 230",
+  "livello": 2
+ },
+ {
+  "id": "sp-309",
+  "testo": "Ama di essere sconosciuto e stimato un nulla.",
+  "autore": "Tommaso da Kempis",
+  "fonte": "Imitazione di Cristo I, 2",
+  "livello": 3
+ },
+ {
+  "id": "sp-310",
+  "testo": "Ogni volta che sono stato tra gli uomini, ne sono tornato meno uomo.",
+  "autore": "Tommaso da Kempis",
+  "fonte": "Imitazione di Cristo I, 20 (riprendendo Seneca)",
+  "livello": 3
+ },
+ {
+  "id": "sp-311",
+  "testo": "Consolati: non mi cercheresti se non mi avessi già trovato.",
+  "autore": "Blaise Pascal",
+  "fonte": "Pensieri 553 (Brunschvicg), «Il mistero di Gesù»",
+  "livello": 3
+ },
+ {
+  "id": "sp-312",
+  "testo": "Credo nel cristianesimo come credo che il sole sia sorto: non solo perché lo vedo, ma perché grazie a esso vedo tutto il resto.",
+  "autore": "C. S. Lewis",
+  "fonte": "«La teologia è poesia?» (1944)",
+  "livello": 3
+ },
+ {
+  "id": "sp-313",
+  "testo": "L'uomo non può vivere senza amore. Egli rimane per se stesso un essere incomprensibile, la sua vita è priva di senso, se non gli viene rivelato l'amore.",
+  "autore": "San Giovanni Paolo II",
+  "fonte": "Redemptor hominis (1979) 10",
+  "livello": 2
+ },
+ {
+  "id": "sp-314",
+  "testo": "Il mondo vi offre comodità. Ma voi non siete fatti per la comodità: siete fatti per la grandezza.",
+  "autore": "Benedetto XVI",
+  "fonte": "udienza ai pellegrini tedeschi, 25 aprile 2005",
+  "livello": 1
+ },
+ {
+  "id": "sp-315",
+  "testo": "Dio non si stanca mai di perdonare, siamo noi che ci stanchiamo di chiedere la sua misericordia.",
+  "autore": "Papa Francesco",
+  "fonte": "Evangelii gaudium (2013) 3",
+  "livello": 1
+ },
+ {
+  "id": "sp-316",
+  "testo": "Vergine Madre, figlia del tuo figlio, umile e alta più che creatura.",
+  "autore": "Dante Alighieri",
+  "fonte": "Paradiso XXXIII, 1-2",
+  "livello": 3
+ },
+ {
+  "id": "sp-317",
+  "testo": "Dio perdona tante cose, per un'opera di misericordia!",
+  "autore": "Alessandro Manzoni",
+  "fonte": "I promessi sposi, cap. XXI (Lucia all'Innominato)",
+  "livello": 2
  }
 ]
