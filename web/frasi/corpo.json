@@ -1013,5 +1013,222 @@
   "autore": "Bill Bowerman",
   "fonte": "massima del cofondatore di Nike, ripresa nella missione dell'azienda",
   "livello": 1
+ },
+ {
+  "id": "co-146",
+  "testo": "Sotto il peso di un corpo eccessivo l'animo resta schiacciato e diventa meno agile.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 15, 3",
+  "livello": 2
+ },
+ {
+  "id": "co-147",
+  "testo": "È un'occupazione sciocca, Lucilio mio, e poco adatta a un uomo colto, passare il tempo a gonfiare i muscoli, allargare il collo e irrobustire i fianchi.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 15, 2",
+  "livello": 3
+ },
+ {
+  "id": "co-148",
+  "testo": "Il pane è cattivo? Aspetta: diventerà buono. La fame te lo renderà tenero e fine.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 123, 2",
+  "livello": 2
+ },
+ {
+  "id": "co-149",
+  "testo": "Se per qualcuno dieci mine di cibo sono troppe e due sono poche, l'allenatore non ne prescriverà sei: per Milone sarebbero poche, per chi comincia ad allenarsi troppe. Il giusto mezzo va cercato rispetto a noi.",
+  "autore": "Aristotele",
+  "fonte": "Etica Nicomachea II, 6",
+  "livello": 2
+ },
+ {
+  "id": "co-150",
+  "testo": "Il temperante desidera ciò che si deve, come si deve e quando si deve.",
+  "autore": "Aristotele",
+  "fonte": "Etica Nicomachea III, 12",
+  "livello": 2
+ },
+ {
+  "id": "co-151",
+  "testo": "Non le bevute e le feste continue, né i pesci e le altre delizie di una tavola sontuosa rendono dolce la vita, ma il sobrio ragionamento.",
+  "autore": "Epicuro",
+  "fonte": "Lettera a Meneceo 132",
+  "livello": 2
+ },
+ {
+  "id": "co-152",
+  "testo": "Non è insaziabile il ventre, come dicono i più, ma la falsa opinione che il ventre abbia bisogno di riempirsi senza limite.",
+  "autore": "Epicuro",
+  "fonte": "Sentenze Vaticane 59",
+  "livello": 3
+ },
+ {
+  "id": "co-153",
+  "testo": "Vedendo un bambino che beveva dal cavo delle mani, gettò via la sua ciotola dicendo: «Un bambino mi ha battuto in semplicità».",
+  "autore": "Diogene di Sinope",
+  "fonte": "Diogene Laerzio, Vite dei filosofi VI, 37",
+  "livello": 2
+ },
+ {
+  "id": "co-154",
+  "testo": "Consigliava di guardarsi dai cibi che spingono a mangiare senza fame e dalle bevande che spingono a bere senza sete.",
+  "autore": "Socrate",
+  "fonte": "Senofonte, Memorabili I, 3, 6",
+  "livello": 1
+ },
+ {
+  "id": "co-155",
+  "testo": "Credo che non aver bisogno di nulla sia cosa divina, e che aver bisogno del meno possibile sia la cosa più vicina al divino.",
+  "autore": "Socrate",
+  "fonte": "Senofonte, Memorabili I, 6, 10",
+  "livello": 3
+ },
+ {
+  "id": "co-156",
+  "testo": "Il corpo è utile in tutto ciò che gli uomini fanno, e in tutti questi usi conta moltissimo averlo nella condizione migliore.",
+  "autore": "Socrate",
+  "fonte": "Senofonte, Memorabili III, 12, 5",
+  "livello": 1
+ },
+ {
+  "id": "co-157",
+  "testo": "Lo scopo del cibo è nutrire e rafforzare il corpo, non procurare piacere.",
+  "autore": "Musonio Rufo",
+  "fonte": "Diatribe XVIII A, Sul cibo",
+  "livello": 2
+ },
+ {
+  "id": "co-158",
+  "testo": "Gli esercizi di disciplina non vanno fatti con cose contro natura o stravaganti: altrimenti noi che ci diciamo filosofi non saremmo diversi dai saltimbanchi.",
+  "autore": "Epitteto",
+  "fonte": "Diatribe III, 12, 1-2",
+  "livello": 3
+ },
+ {
+  "id": "co-159",
+  "testo": "Da Diogneto ho imparato a desiderare il giaciglio di assi, la coperta di pelle e tutto ciò che appartiene alla disciplina greca.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri I, 6",
+  "livello": 3
+ },
+ {
+  "id": "co-160",
+  "testo": "Anche il corpo dev'essere composto, e non scomporsi né nel movimento né nella quiete.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VII, 60",
+  "livello": 2
+ },
+ {
+  "id": "co-161",
+  "testo": "Ora non rimpiango le forze di un giovane, come da giovane non desideravo quelle di un toro o di un elefante: conviene usare ciò che si ha, e fare tutto secondo le proprie forze.",
+  "autore": "Cicerone",
+  "fonte": "Cato maior de senectute 27",
+  "livello": 2
+ },
+ {
+  "id": "co-162",
+  "testo": "Concedi riposo: il campo che ha riposato restituisce bene ciò che gli è stato affidato.",
+  "autore": "Ovidio",
+  "fonte": "Ars amatoria II, 351",
+  "livello": 1
+ },
+ {
+  "id": "co-163",
+  "testo": "Nessuno teme di fare ciò che è sicuro di aver imparato bene.",
+  "autore": "Vegezio",
+  "fonte": "L'arte della guerra (Epitoma rei militaris) I, 1",
+  "livello": 1
+ },
+ {
+  "id": "co-164",
+  "testo": "Il corpo deve avere vigore per obbedire all'anima: un buon servitore dev'essere robusto. Un corpo debole indebolisce l'anima.",
+  "autore": "Jean-Jacques Rousseau",
+  "fonte": "Emilio, libro I",
+  "livello": 1
+ },
+ {
+  "id": "co-165",
+  "testo": "La prima ricchezza è la salute.",
+  "autore": "Ralph Waldo Emerson",
+  "fonte": "La condotta della vita (1860), «Il potere»",
+  "livello": 1
+ },
+ {
+  "id": "co-166",
+  "testo": "Essere un buon animale è il primo requisito per riuscire nella vita.",
+  "autore": "Herbert Spencer",
+  "fonte": "L'educazione intellettuale, morale e fisica (1861), cap. IV, «L'educazione fisica»",
+  "livello": 1
+ },
+ {
+  "id": "co-167",
+  "testo": "Le malattie nate dalla sazietà si curano con lo svuotamento, quelle nate dalla privazione con il nutrimento; e in generale i mali si curano con i loro contrari.",
+  "autore": "Ippocrate",
+  "fonte": "Aforismi II, 22",
+  "livello": 2
+ },
+ {
+  "id": "co-168",
+  "testo": "Non inseguire il gusto del cibo raffinato.",
+  "autore": "Miyamoto Musashi",
+  "fonte": "Dokkōdō, «La via da percorrere da soli» (1645)",
+  "livello": 2
+ },
+ {
+  "id": "co-169",
+  "testo": "Per me correre è insieme un esercizio e una metafora: correndo giorno dopo giorno, gara dopo gara, alzo l'asticella un poco alla volta, e superando ogni livello elevo me stesso.",
+  "autore": "Haruki Murakami",
+  "fonte": "L'arte di correre (2007)",
+  "livello": 2
+ },
+ {
+  "id": "co-170",
+  "testo": "Semplicemente corro. Corro nel vuoto. O forse dovrei dirlo al contrario: corro per ottenere il vuoto.",
+  "autore": "Haruki Murakami",
+  "fonte": "L'arte di correre (2007)",
+  "livello": 3
+ },
+ {
+  "id": "co-171",
+  "testo": "Sono le ultime tre o quattro ripetizioni a far crescere il muscolo. È quella zona di dolore a separare un campione da chi campione non è.",
+  "autore": "Arnold Schwarzenegger",
+  "fonte": "documentario Pumping Iron (1977)",
+  "livello": 1
+ },
+ {
+  "id": "co-172",
+  "testo": "L'esercizio è di gran lunga il «farmaco» più potente per la longevità.",
+  "autore": "Peter Attia",
+  "fonte": "Outlive (2023), cap. 11",
+  "livello": 1
+ },
+ {
+  "id": "co-173",
+  "testo": "Bacco, tabacco e Venere riducono l'uomo in cenere.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "co-174",
+  "testo": "Chi vuol vivere sano e lesto mangi poco e ceni presto.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "co-175",
+  "testo": "Il medico pietoso fa la piaga purulenta.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 2
+ },
+ {
+  "id": "co-176",
+  "testo": "La prima regola dell'assistenza ai malati, quella senza la quale tutto il resto non serve, è mantenere l'aria che il malato respira pura come l'aria esterna, senza fargli prendere freddo.",
+  "autore": "Florence Nightingale",
+  "fonte": "Cenni sull'assistenza agli ammalati (Notes on Nursing, 1859), cap. 1",
+  "livello": 2
  }
 ]

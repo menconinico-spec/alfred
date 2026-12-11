@@ -1097,5 +1097,201 @@
   "autore": "Proverbio italiano",
   "fonte": "tradizione popolare",
   "livello": 1
+ },
+ {
+  "id": "pr-158",
+  "testo": "Ogni giornata va ordinata come se chiudesse la fila e portasse a compimento la vita.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 12, 8",
+  "livello": 2
+ },
+ {
+  "id": "pr-159",
+  "testo": "Nessuno ti restituirà gli anni, nessuno ti renderà di nuovo a te stesso.",
+  "autore": "Seneca",
+  "fonte": "La brevità della vita 8, 5",
+  "livello": 2
+ },
+ {
+  "id": "pr-160",
+  "testo": "La vita si divide in tre tempi: quello che è stato, quello che è, quello che sarà. Di questi, quello che viviamo è breve, quello che vivremo è incerto, quello che abbiamo vissuto è certo.",
+  "autore": "Seneca",
+  "fonte": "La brevità della vita 10, 2",
+  "livello": 2
+ },
+ {
+  "id": "pr-161",
+  "testo": "È tardi per risparmiare quando si è arrivati al fondo.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 1, 5",
+  "livello": 2
+ },
+ {
+  "id": "pr-162",
+  "testo": "Non si irrobustisce la pianta che viene trapiantata spesso: nulla è tanto utile da giovare solo di passaggio.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 2, 3",
+  "livello": 2
+ },
+ {
+  "id": "pr-163",
+  "testo": "Nessuna azione sia fatta a caso, né diversamente da come vuole la regola dell'arte.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri IV, 2",
+  "livello": 2
+ },
+ {
+  "id": "pr-164",
+  "testo": "Bisogna affrettarsi, non solo perché ogni giorno ci avviciniamo alla morte, ma anche perché la capacità di comprendere le cose e di seguirle viene meno prima.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri III, 1",
+  "livello": 3
+ },
+ {
+  "id": "pr-165",
+  "testo": "La pigrizia rende difficile ogni cosa, l'operosità le rende tutte facili.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "pr-166",
+  "testo": "Chi si alza tardi deve trottare tutto il giorno, e a sera avrà appena raggiunto i suoi affari.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "pr-167",
+  "testo": "Guida i tuoi affari, non lasciare che siano loro a guidare te.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "pr-168",
+  "testo": "Le grandi opere si compiono non con la forza, ma con la perseveranza.",
+  "autore": "Samuel Johnson",
+  "fonte": "Rasselas (1759), cap. 13",
+  "livello": 1
+ },
+ {
+  "id": "pr-169",
+  "testo": "Se non lo stessimo già facendo, cominceremmo a farlo adesso?",
+  "autore": "Peter Drucker",
+  "fonte": "The Effective Executive (1967), cap. 5",
+  "livello": 2
+ },
+ {
+  "id": "pr-170",
+  "testo": "Pianifica ogni minuto della tua giornata.",
+  "autore": "Cal Newport",
+  "fonte": "Deep Work (2016), regola 4",
+  "livello": 1
+ },
+ {
+  "id": "pr-171",
+  "testo": "Il successo è il prodotto delle abitudini quotidiane, non di trasformazioni che avvengono una volta nella vita.",
+  "autore": "James Clear",
+  "fonte": "Atomic Habits (2018), cap. 1",
+  "livello": 1
+ },
+ {
+  "id": "pr-172",
+  "testo": "I professionisti rispettano il programma; i dilettanti lasciano che la vita si metta di mezzo.",
+  "autore": "James Clear",
+  "fonte": "Atomic Habits (2018), cap. 19",
+  "livello": 1
+ },
+ {
+  "id": "pr-173",
+  "testo": "L'ispirazione è per i dilettanti: noialtri ci presentiamo e ci mettiamo al lavoro.",
+  "autore": "Chuck Close",
+  "fonte": "intervista in Joe Fig, Inside the Painter's Studio (2009)",
+  "livello": 1
+ },
+ {
+  "id": "pr-174",
+  "testo": "Il difficile non è scrivere: il difficile è sedersi a scrivere. E ciò che ci impedisce di sederci è la Resistenza.",
+  "autore": "Steven Pressfield",
+  "fonte": "The War of Art (2002)",
+  "livello": 1
+ },
+ {
+  "id": "pr-175",
+  "testo": "Quanto più un'azione è importante per la crescita della nostra anima, tanto più Resistenza proveremo nel compierla.",
+  "autore": "Steven Pressfield",
+  "fonte": "The War of Art (2002)",
+  "livello": 2
+ },
+ {
+  "id": "pr-176",
+  "testo": "La vita umana media è assurdamente, terribilmente, offensivamente breve: se vivi fino a ottant'anni, avrai avuto circa quattromila settimane.",
+  "autore": "Oliver Burkeman",
+  "fonte": "Quattromila settimane (2021), introduzione",
+  "livello": 2
+ },
+ {
+  "id": "pr-177",
+  "testo": "Non c'è saggezza più grande che saper scegliere bene il momento in cui cominciare le cose.",
+  "autore": "Francis Bacon",
+  "fonte": "Saggi, «Degli indugi» (1625)",
+  "livello": 2
+ },
+ {
+  "id": "pr-178",
+  "testo": "Pensa che questo dì mai non raggiorna!",
+  "autore": "Dante Alighieri",
+  "fonte": "Purgatorio XII, 84",
+  "livello": 2
+ },
+ {
+  "id": "pr-179",
+  "testo": "Andiam, ché la via lunga ne sospigne.",
+  "autore": "Dante Alighieri",
+  "fonte": "Inferno IV, 22",
+  "livello": 1
+ },
+ {
+  "id": "pr-180",
+  "testo": "Tutto ciò che dobbiamo decidere è che cosa fare con il tempo che ci viene dato.",
+  "autore": "J. R. R. Tolkien",
+  "fonte": "Il Signore degli Anelli, La Compagnia dell'Anello, libro I, cap. 2 (Gandalf)",
+  "livello": 1
+ },
+ {
+  "id": "pr-181",
+  "testo": "Comincia dal principio, va' avanti fino alla fine, poi fermati.",
+  "autore": "Lewis Carroll",
+  "fonte": "Alice nel Paese delle Meraviglie (1865), cap. 12 (il Re)",
+  "livello": 1
+ },
+ {
+  "id": "pr-182",
+  "testo": "Di parole se ne sono scambiate abbastanza: fatemi vedere finalmente i fatti.",
+  "autore": "Johann Wolfgang von Goethe",
+  "fonte": "Faust, Prologo sul teatro, vv. 214-215",
+  "livello": 1
+ },
+ {
+  "id": "pr-183",
+  "testo": "Mentre parliamo, il tempo invidioso sarà già fuggito.",
+  "autore": "Orazio",
+  "fonte": "Odi I, 11, 7-8",
+  "livello": 1
+ },
+ {
+  "id": "pr-184",
+  "testo": "Chi non si preoccupa di ciò che è lontano avrà presto affanni vicini.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi XV, 12",
+  "livello": 2
+ },
+ {
+  "id": "pr-185",
+  "testo": "Chi troppo abbraccia nulla stringe.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
  }
 ]

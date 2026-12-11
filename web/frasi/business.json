@@ -1286,5 +1286,264 @@
   "autore": "Proverbio italiano",
   "fonte": "tradizione popolare",
   "livello": 1
+ },
+ {
+  "id": "bu-185",
+  "testo": "Lo scopo del marketing è rendere superflua la vendita.",
+  "autore": "Peter Drucker",
+  "fonte": "Management: Tasks, Responsibilities, Practices (1973)",
+  "livello": 2
+ },
+ {
+  "id": "bu-186",
+  "testo": "Il dirigente efficace rende produttivi i punti di forza.",
+  "autore": "Peter Drucker",
+  "fonte": "The Effective Executive (1967), cap. 4",
+  "livello": 1
+ },
+ {
+  "id": "bu-187",
+  "testo": "Per chi ha soltanto un martello, ogni problema somiglia molto a un chiodo.",
+  "autore": "Charlie Munger",
+  "fonte": "«A Lesson on Elementary, Worldly Wisdom», University of Southern California, 1994",
+  "livello": 2
+ },
+ {
+  "id": "bu-188",
+  "testo": "Una cosa che amo dei clienti è che sono divinamente insoddisfatti.",
+  "autore": "Jeff Bezos",
+  "fonte": "lettera agli azionisti di Amazon, 2017",
+  "livello": 1
+ },
+ {
+  "id": "bu-189",
+  "testo": "Un'inerzia al limite della pigrizia resta la pietra angolare del nostro stile di investimento.",
+  "autore": "Warren Buffett",
+  "fonte": "lettera agli azionisti di Berkshire Hathaway, 1990",
+  "livello": 2
+ },
+ {
+  "id": "bu-190",
+  "testo": "Meglio essere pirati che arruolarsi in marina.",
+  "autore": "Steve Jobs",
+  "fonte": "motto del gruppo Macintosh, raccontato da Andy Hertzfeld, Revolution in the Valley (2004)",
+  "livello": 1
+ },
+ {
+  "id": "bu-191",
+  "testo": "Finché sei verde, cresci; appena sei maturo, cominci a marcire.",
+  "autore": "Ray Kroc",
+  "fonte": "Grinding It Out (1977)",
+  "livello": 1
+ },
+ {
+  "id": "bu-192",
+  "testo": "Debbe nondimanco el principe farsi temere in modo che, se non acquista lo amore, che fugga l'odio.",
+  "autore": "Niccolò Machiavelli",
+  "fonte": "Il Principe XVII",
+  "livello": 2
+ },
+ {
+  "id": "bu-193",
+  "testo": "La cagione della trista e della buona fortuna degli uomini è riscontrare il modo del procedere suo con i tempi.",
+  "autore": "Niccolò Machiavelli",
+  "fonte": "Discorsi sopra la prima deca di Tito Livio III, 9",
+  "livello": 2
+ },
+ {
+  "id": "bu-194",
+  "testo": "È fallacissimo el giudicare per gli esempli, perché, se non sono simili in tutto e per tutto, non servono.",
+  "autore": "Francesco Guicciardini",
+  "fonte": "Ricordi C 117",
+  "livello": 2
+ },
+ {
+  "id": "bu-195",
+  "testo": "Non c'è mai stato un paese che abbia tratto vantaggio da una guerra prolungata.",
+  "autore": "Sun Tzu",
+  "fonte": "L'arte della guerra II",
+  "livello": 2
+ },
+ {
+  "id": "bu-196",
+  "testo": "A un esercito circondato lascia una via d'uscita; non incalzare un nemico disperato.",
+  "autore": "Sun Tzu",
+  "fonte": "L'arte della guerra VII",
+  "livello": 3
+ },
+ {
+  "id": "bu-197",
+  "testo": "Chi desidera la pace, prepari la guerra.",
+  "autore": "Vegezio",
+  "fonte": "L'arte della guerra (Epitoma rei militaris) III, prologo",
+  "livello": 2
+ },
+ {
+  "id": "bu-198",
+  "testo": "Persone dello stesso mestiere si incontrano di rado, anche per svago, senza che la conversazione finisca in una congiura contro il pubblico o in qualche accordo per alzare i prezzi.",
+  "autore": "Adam Smith",
+  "fonte": "La ricchezza delle nazioni I, 10",
+  "livello": 2
+ },
+ {
+  "id": "bu-199",
+  "testo": "Dietro ogni azione c'è un'azienda: scopri che cosa fa.",
+  "autore": "Peter Lynch",
+  "fonte": "One Up on Wall Street (1989)",
+  "livello": 1
+ },
+ {
+  "id": "bu-200",
+  "testo": "Chi vive di sfera di cristallo è destinato a mangiare vetro frantumato.",
+  "autore": "Ray Dalio",
+  "fonte": "Principi (2017)",
+  "livello": 2
+ },
+ {
+  "id": "bu-201",
+  "testo": "Le startup raramente muoiono a metà di una battuta sulla tastiera. Quindi continua a scrivere!",
+  "autore": "Paul Graham",
+  "fonte": "saggio «How Not to Die» (2007)",
+  "livello": 1
+ },
+ {
+  "id": "bu-202",
+  "testo": "Vivi nel futuro, poi costruisci ciò che manca.",
+  "autore": "Paul Graham",
+  "fonte": "saggio «How to Get Startup Ideas» (2012)",
+  "livello": 2
+ },
+ {
+  "id": "bu-203",
+  "testo": "Non scrivete mai una pubblicità che non vorreste far leggere alla vostra famiglia.",
+  "autore": "David Ogilvy",
+  "fonte": "Confessioni di un pubblicitario (1963)",
+  "livello": 1
+ },
+ {
+  "id": "bu-204",
+  "testo": "L'operosità paga i debiti, la disperazione li accresce.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 1
+ },
+ {
+  "id": "bu-205",
+  "testo": "Gli stolti offrono i banchetti, e i saggi li mangiano.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 2
+ },
+ {
+  "id": "bu-206",
+  "testo": "Sete e rasi, scarlatti e velluti spengono il fuoco della cucina.",
+  "autore": "Benjamin Franklin",
+  "fonte": "La via della ricchezza (1758)",
+  "livello": 2
+ },
+ {
+  "id": "bu-207",
+  "testo": "Nulla è utile se non è anche onesto.",
+  "autore": "Cicerone",
+  "fonte": "I doveri, libro III",
+  "livello": 2
+ },
+ {
+  "id": "bu-208",
+  "testo": "Questa è la legge del beneficio fra due persone: chi l'ha fatto deve dimenticarlo subito, chi l'ha ricevuto non deve dimenticarlo mai.",
+  "autore": "Seneca",
+  "fonte": "I benefici, libro II",
+  "livello": 2
+ },
+ {
+  "id": "bu-209",
+  "testo": "La fortuna è come il mercato, dove spesso, se sai aspettare un poco, il prezzo scende.",
+  "autore": "Francis Bacon",
+  "fonte": "Saggi, «Degli indugi» (1625)",
+  "livello": 2
+ },
+ {
+  "id": "bu-210",
+  "testo": "Non si può prevedere. Ci si può preparare.",
+  "autore": "Howard Marks",
+  "fonte": "lettera ai clienti di Oaktree «You Can't Predict. You Can Prepare.», 2001",
+  "livello": 1
+ },
+ {
+  "id": "bu-211",
+  "testo": "Il vento spegne una candela e alimenta il fuoco.",
+  "autore": "Nassim Nicholas Taleb",
+  "fonte": "Antifragile (2012), prologo",
+  "livello": 2
+ },
+ {
+  "id": "bu-212",
+  "testo": "Non dirmi che cosa pensi: dimmi che cosa hai nel tuo portafoglio.",
+  "autore": "Nassim Nicholas Taleb",
+  "fonte": "Rischiare grosso (Skin in the Game, 2018)",
+  "livello": 2
+ },
+ {
+  "id": "bu-213",
+  "testo": "È più facile rispettare i propri principi il cento per cento delle volte che il novantotto per cento.",
+  "autore": "Clayton Christensen",
+  "fonte": "«How Will You Measure Your Life?», Harvard Business Review, luglio 2010",
+  "livello": 2
+ },
+ {
+  "id": "bu-214",
+  "testo": "Le persone non comprano ciò che fai: comprano il motivo per cui lo fai.",
+  "autore": "Simon Sinek",
+  "fonte": "Partire dal perché (Start with Why, 2009)",
+  "livello": 1
+ },
+ {
+  "id": "bu-215",
+  "testo": "In un mercato affollato, adeguarsi significa fallire.",
+  "autore": "Seth Godin",
+  "fonte": "La mucca viola (Purple Cow, 2003)",
+  "livello": 2
+ },
+ {
+  "id": "bu-216",
+  "testo": "L'essenza della strategia è scegliere che cosa non fare.",
+  "autore": "Michael Porter",
+  "fonte": "«What Is Strategy?», Harvard Business Review, 1996",
+  "livello": 2
+ },
+ {
+  "id": "bu-217",
+  "testo": "La gente non vuole comprare un trapano da un quarto di pollice: vuole un buco da un quarto di pollice.",
+  "autore": "Theodore Levitt",
+  "fonte": "The Marketing Imagination (1983), citando Leo McGinneva",
+  "livello": 1
+ },
+ {
+  "id": "bu-218",
+  "testo": "Per vivere del proprio lavoro un creatore non ha bisogno di milioni di clienti: gli bastano mille veri fan.",
+  "autore": "Kevin Kelly",
+  "fonte": "saggio «1,000 True Fans» (2008)",
+  "livello": 1
+ },
+ {
+  "id": "bu-219",
+  "testo": "La grandezza non dipende dalle circostanze: è in gran parte una questione di scelta consapevole e di disciplina.",
+  "autore": "Jim Collins",
+  "fonte": "Good to Great (2001), cap. 9",
+  "livello": 2
+ },
+ {
+  "id": "bu-220",
+  "testo": "L'occhio del padrone ingrassa il cavallo.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
+ },
+ {
+  "id": "bu-221",
+  "testo": "Chi si loda s'imbroda.",
+  "autore": "Proverbio italiano",
+  "fonte": "tradizione popolare",
+  "livello": 1
  }
 ]

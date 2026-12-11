@@ -2217,5 +2217,698 @@
   "autore": "Alessandro Manzoni",
   "fonte": "I promessi sposi, cap. XXI (Lucia all'Innominato)",
   "livello": 2
+ },
+ {
+  "id": "sp-318",
+  "testo": "Voi siete il sale della terra; ma se il sale perde il sapore, con che cosa lo si renderà salato?",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 5, 13",
+  "livello": 1
+ },
+ {
+  "id": "sp-319",
+  "testo": "Mentre tu fai l'elemosina, non sappia la tua sinistra ciò che fa la tua destra.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 6, 3",
+  "livello": 1
+ },
+ {
+  "id": "sp-320",
+  "testo": "Dai loro frutti li riconoscerete.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 7, 16",
+  "livello": 1
+ },
+ {
+  "id": "sp-321",
+  "testo": "La messe è abbondante, ma sono pochi gli operai!",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 9, 37",
+  "livello": 1
+ },
+ {
+  "id": "sp-322",
+  "testo": "Gratuitamente avete ricevuto, gratuitamente date.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 10, 8",
+  "livello": 1
+ },
+ {
+  "id": "sp-323",
+  "testo": "Perfino i capelli del vostro capo sono tutti contati. Non abbiate dunque paura.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 10, 30-31",
+  "livello": 1
+ },
+ {
+  "id": "sp-324",
+  "testo": "Se avrete fede pari a un granello di senape, direte a questo monte: «Spostati da qui a là», ed esso si sposterà, e nulla vi sarà impossibile.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 17, 20",
+  "livello": 1
+ },
+ {
+  "id": "sp-325",
+  "testo": "Vegliate dunque, perché non sapete né il giorno né l'ora.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 25, 13",
+  "livello": 2
+ },
+ {
+  "id": "sp-326",
+  "testo": "Voi, dunque, siate perfetti come è perfetto il Padre vostro celeste.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 5, 48",
+  "livello": 3
+ },
+ {
+  "id": "sp-327",
+  "testo": "Tutto è possibile per chi crede.",
+  "autore": "Vangelo di Marco",
+  "fonte": "Mc 9, 23",
+  "livello": 1
+ },
+ {
+  "id": "sp-328",
+  "testo": "Maria, da parte sua, custodiva tutte queste cose, meditandole nel suo cuore.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 2, 19",
+  "livello": 2
+ },
+ {
+  "id": "sp-329",
+  "testo": "Il Figlio dell'uomo è venuto a cercare e a salvare ciò che era perduto.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 19, 10",
+  "livello": 1
+ },
+ {
+  "id": "sp-330",
+  "testo": "Con la vostra perseveranza salverete la vostra vita.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 21, 19",
+  "livello": 1
+ },
+ {
+  "id": "sp-331",
+  "testo": "Vi sarà più gioia in cielo per un solo peccatore che si converte, che per novantanove giusti i quali non hanno bisogno di conversione.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 15, 7",
+  "livello": 1
+ },
+ {
+  "id": "sp-332",
+  "testo": "Lui deve crescere; io, invece, diminuire.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 3, 30",
+  "livello": 3
+ },
+ {
+  "id": "sp-333",
+  "testo": "Chi di voi è senza peccato, getti per primo la pietra.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 8, 7",
+  "livello": 1
+ },
+ {
+  "id": "sp-334",
+  "testo": "Qualsiasi cosa vi dica, fatela.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 2, 5",
+  "livello": 1
+ },
+ {
+  "id": "sp-335",
+  "testo": "Vi ho dato un esempio, perché anche voi facciate come io ho fatto a voi.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 13, 15",
+  "livello": 1
+ },
+ {
+  "id": "sp-336",
+  "testo": "Noi non possiamo tacere quello che abbiamo visto e ascoltato.",
+  "autore": "Atti degli Apostoli",
+  "fonte": "At 4, 20",
+  "livello": 2
+ },
+ {
+  "id": "sp-337",
+  "testo": "Lo Spirito viene in aiuto alla nostra debolezza: non sappiamo infatti come pregare in modo conveniente, ma lo Spirito stesso intercede con gemiti inesprimibili.",
+  "autore": "Lettera ai Romani",
+  "fonte": "Rm 8, 26",
+  "livello": 2
+ },
+ {
+  "id": "sp-338",
+  "testo": "Il Dio della speranza vi riempia di ogni gioia e pace nella fede, perché abbondiate nella speranza.",
+  "autore": "Lettera ai Romani",
+  "fonte": "Rm 15, 13",
+  "livello": 1
+ },
+ {
+  "id": "sp-339",
+  "testo": "Quelle cose che occhio non vide, né orecchio udì, né mai entrarono in cuore di uomo, Dio le ha preparate per coloro che lo amano.",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 2, 9",
+  "livello": 3
+ },
+ {
+  "id": "sp-340",
+  "testo": "Dio è degno di fede e non permetterà che siate tentati oltre le vostre forze, ma insieme con la tentazione vi darà anche il modo di uscirne.",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 10, 13",
+  "livello": 1
+ },
+ {
+  "id": "sp-341",
+  "testo": "Per grazia di Dio sono quello che sono, e la sua grazia in me non è stata vana.",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 15, 10",
+  "livello": 2
+ },
+ {
+  "id": "sp-342",
+  "testo": "Dove c'è lo Spirito del Signore, c'è libertà.",
+  "autore": "Seconda lettera ai Corinzi",
+  "fonte": "2 Cor 3, 17",
+  "livello": 2
+ },
+ {
+  "id": "sp-343",
+  "testo": "Cristo ci ha liberati per la libertà! State dunque saldi.",
+  "autore": "Lettera ai Galati",
+  "fonte": "Gal 5, 1",
+  "livello": 2
+ },
+ {
+  "id": "sp-344",
+  "testo": "Comportatevi con ogni umiltà, dolcezza e magnanimità, sopportandovi a vicenda nell'amore, avendo a cuore di conservare l'unità dello spirito per mezzo del vincolo della pace.",
+  "autore": "Lettera agli Efesini",
+  "fonte": "Ef 4, 2-3",
+  "livello": 2
+ },
+ {
+  "id": "sp-345",
+  "testo": "Abbiate in voi gli stessi sentimenti di Cristo Gesù.",
+  "autore": "Lettera ai Filippesi",
+  "fonte": "Fil 2, 5",
+  "livello": 2
+ },
+ {
+  "id": "sp-346",
+  "testo": "Fate tutto senza mormorare e senza esitare.",
+  "autore": "Lettera ai Filippesi",
+  "fonte": "Fil 2, 14",
+  "livello": 1
+ },
+ {
+  "id": "sp-347",
+  "testo": "Il mio Dio colmerà ogni vostro bisogno secondo la sua ricchezza, con magnificenza, in Cristo Gesù.",
+  "autore": "Lettera ai Filippesi",
+  "fonte": "Fil 4, 19",
+  "livello": 1
+ },
+ {
+  "id": "sp-348",
+  "testo": "Perseverate nella preghiera e vegliate in essa, rendendo grazie.",
+  "autore": "Lettera ai Colossesi",
+  "fonte": "Col 4, 2",
+  "livello": 1
+ },
+ {
+  "id": "sp-349",
+  "testo": "La parola di Dio è viva, efficace e più tagliente di ogni spada a doppio taglio.",
+  "autore": "Lettera agli Ebrei",
+  "fonte": "Eb 4, 12",
+  "livello": 2
+ },
+ {
+  "id": "sp-350",
+  "testo": "Rinfrancate le mani inerti e le ginocchia fiacche.",
+  "autore": "Lettera agli Ebrei",
+  "fonte": "Eb 12, 12",
+  "livello": 1
+ },
+ {
+  "id": "sp-351",
+  "testo": "Ogni buon regalo e ogni dono perfetto vengono dall'alto e discendono dal Padre, creatore della luce.",
+  "autore": "Lettera di Giacomo",
+  "fonte": "Gc 1, 17",
+  "livello": 1
+ },
+ {
+  "id": "sp-352",
+  "testo": "Dio resiste ai superbi, agli umili invece dà la sua grazia.",
+  "autore": "Lettera di Giacomo",
+  "fonte": "Gc 4, 6",
+  "livello": 2
+ },
+ {
+  "id": "sp-353",
+  "testo": "Soprattutto conservate tra voi una carità fervente, perché la carità copre una moltitudine di peccati.",
+  "autore": "Prima lettera di Pietro",
+  "fonte": "1 Pt 4, 8",
+  "livello": 2
+ },
+ {
+  "id": "sp-354",
+  "testo": "Siate sobri, vegliate. Il vostro nemico, il diavolo, come leone ruggente va in giro cercando chi divorare.",
+  "autore": "Prima lettera di Pietro",
+  "fonte": "1 Pt 5, 8",
+  "livello": 2
+ },
+ {
+  "id": "sp-355",
+  "testo": "Noi amiamo perché egli ci ha amati per primo.",
+  "autore": "Prima lettera di Giovanni",
+  "fonte": "1 Gv 4, 19",
+  "livello": 1
+ },
+ {
+  "id": "sp-356",
+  "testo": "Sii fedele fino alla morte e ti darò la corona della vita.",
+  "autore": "Apocalisse",
+  "fonte": "Ap 2, 10",
+  "livello": 2
+ },
+ {
+  "id": "sp-357",
+  "testo": "In pace mi corico e subito mi addormento: tu solo, Signore, mi fai riposare sicuro.",
+  "autore": "Salmi",
+  "fonte": "Sal 4, 9",
+  "livello": 1
+ },
+ {
+  "id": "sp-358",
+  "testo": "Mi indicherai il sentiero della vita, gioia piena alla tua presenza, dolcezza senza fine alla tua destra.",
+  "autore": "Salmi",
+  "fonte": "Sal 16, 11",
+  "livello": 2
+ },
+ {
+  "id": "sp-359",
+  "testo": "Fammi conoscere, Signore, le tue vie, insegnami i tuoi sentieri.",
+  "autore": "Salmi",
+  "fonte": "Sal 25, 4",
+  "livello": 1
+ },
+ {
+  "id": "sp-360",
+  "testo": "È meglio un giorno nei tuoi atri che mille nella mia casa.",
+  "autore": "Salmi",
+  "fonte": "Sal 84, 11",
+  "livello": 2
+ },
+ {
+  "id": "sp-361",
+  "testo": "Se ascoltaste oggi la sua voce! Non indurite il cuore.",
+  "autore": "Salmi",
+  "fonte": "Sal 95, 7-8",
+  "livello": 2
+ },
+ {
+  "id": "sp-362",
+  "testo": "Servite il Signore nella gioia, presentatevi a lui con esultanza.",
+  "autore": "Salmi",
+  "fonte": "Sal 100, 2",
+  "livello": 1
+ },
+ {
+  "id": "sp-363",
+  "testo": "Il Signore è vicino a chiunque lo invoca, a quanti lo invocano con sincerità.",
+  "autore": "Salmi",
+  "fonte": "Sal 145, 18",
+  "livello": 1
+ },
+ {
+  "id": "sp-364",
+  "testo": "La mano pigra fa impoverire, la mano operosa arricchisce.",
+  "autore": "Libro dei Proverbi",
+  "fonte": "Pr 10, 4",
+  "livello": 1
+ },
+ {
+  "id": "sp-365",
+  "testo": "In ogni fatica c'è un guadagno, ma le sole chiacchiere portano alla miseria.",
+  "autore": "Libro dei Proverbi",
+  "fonte": "Pr 14, 23",
+  "livello": 1
+ },
+ {
+  "id": "sp-366",
+  "testo": "I progetti di chi è diligente si risolvono in profitto, ma chi ha troppa fretta va verso l'indigenza.",
+  "autore": "Libro dei Proverbi",
+  "fonte": "Pr 21, 5",
+  "livello": 1
+ },
+ {
+  "id": "sp-367",
+  "testo": "Meglio una manciata con tranquillità che due manciate con fatica e un correre dietro al vento.",
+  "autore": "Qoèlet",
+  "fonte": "Qo 4, 6",
+  "livello": 2
+ },
+ {
+  "id": "sp-368",
+  "testo": "Tu ami tutte le cose che esistono e non provi disgusto per nessuna delle cose che hai creato.",
+  "autore": "Libro della Sapienza",
+  "fonte": "Sap 11, 24",
+  "livello": 3
+ },
+ {
+  "id": "sp-369",
+  "testo": "Secca l'erba, appassisce il fiore, ma la parola del nostro Dio dura per sempre.",
+  "autore": "Libro di Isaia",
+  "fonte": "Is 40, 8",
+  "livello": 2
+ },
+ {
+  "id": "sp-370",
+  "testo": "Prima di formarti nel grembo materno, ti ho conosciuto; prima che tu uscissi alla luce, ti ho consacrato.",
+  "autore": "Libro di Geremia",
+  "fonte": "Ger 1, 5",
+  "livello": 2
+ },
+ {
+  "id": "sp-371",
+  "testo": "Benedetto l'uomo che confida nel Signore: è come un albero piantato lungo un corso d'acqua; non teme quando viene il caldo, e nell'anno della siccità non si dà pena.",
+  "autore": "Libro di Geremia",
+  "fonte": "Ger 17, 7-8",
+  "livello": 2
+ },
+ {
+  "id": "sp-372",
+  "testo": "Ti ho amato di amore eterno, per questo continuo a esserti fedele.",
+  "autore": "Libro di Geremia",
+  "fonte": "Ger 31, 3",
+  "livello": 1
+ },
+ {
+  "id": "sp-373",
+  "testo": "Certo, il Signore è in questo luogo e io non lo sapevo.",
+  "autore": "Libro della Genesi",
+  "fonte": "Gen 28, 16",
+  "livello": 2
+ },
+ {
+  "id": "sp-374",
+  "testo": "Io sono colui che sono.",
+  "autore": "Libro dell'Esodo",
+  "fonte": "Es 3, 14",
+  "livello": 3
+ },
+ {
+  "id": "sp-375",
+  "testo": "Non vi rattristate, perché la gioia del Signore è la vostra forza.",
+  "autore": "Libro di Neemia",
+  "fonte": "Ne 8, 10",
+  "livello": 1
+ },
+ {
+  "id": "sp-376",
+  "testo": "Forte come la morte è l'amore. Le grandi acque non possono spegnere l'amore né i fiumi travolgerlo.",
+  "autore": "Cantico dei Cantici",
+  "fonte": "Ct 8, 6-7",
+  "livello": 3
+ },
+ {
+  "id": "sp-377",
+  "testo": "Se lo comprendi, non è Dio.",
+  "autore": "Sant'Agostino",
+  "fonte": "Discorsi 117, 5",
+  "livello": 3
+ },
+ {
+  "id": "sp-378",
+  "testo": "Comprendi per credere, credi per comprendere.",
+  "autore": "Sant'Agostino",
+  "fonte": "Discorsi 43, 9",
+  "livello": 3
+ },
+ {
+  "id": "sp-379",
+  "testo": "Da' ciò che comandi, e comanda ciò che vuoi.",
+  "autore": "Sant'Agostino",
+  "fonte": "Confessioni X, 29, 40",
+  "livello": 3
+ },
+ {
+  "id": "sp-380",
+  "testo": "Non voler essere detto santo prima di esserlo, ma esserlo prima, per essere detto tale più veramente.",
+  "autore": "San Benedetto",
+  "fonte": "Regola 4, 62",
+  "livello": 2
+ },
+ {
+  "id": "sp-381",
+  "testo": "Consideri tutti gli oggetti e tutti i beni del monastero come vasi sacri dell'altare.",
+  "autore": "San Benedetto",
+  "fonte": "Regola 31, 10",
+  "livello": 3
+ },
+ {
+  "id": "sp-382",
+  "testo": "Tutti gli ospiti che arrivano siano accolti come Cristo.",
+  "autore": "San Benedetto",
+  "fonte": "Regola 53, 1",
+  "livello": 1
+ },
+ {
+  "id": "sp-383",
+  "testo": "Progredendo nella vita e nella fede, si corre per la via dei comandamenti di Dio con il cuore dilatato dall'indicibile dolcezza dell'amore.",
+  "autore": "San Benedetto",
+  "fonte": "Regola, Prologo 49",
+  "livello": 3
+ },
+ {
+  "id": "sp-384",
+  "testo": "Se noi sosterremo tutte queste cose pazientemente e con allegrezza, pensando alle pene di Cristo benedetto, le quali dobbiamo sostenere per suo amore: o frate Leone, scrivi che qui è perfetta letizia.",
+  "autore": "San Francesco d'Assisi",
+  "fonte": "Fioretti di san Francesco, cap. 8",
+  "livello": 3
+ },
+ {
+  "id": "sp-385",
+  "testo": "Il Signore mi rivelò che dicessimo questo saluto: «Il Signore ti dia pace!»",
+  "autore": "San Francesco d'Assisi",
+  "fonte": "Testamento 23",
+  "livello": 1
+ },
+ {
+  "id": "sp-386",
+  "testo": "Tutto ciò che ho scritto mi sembra paglia in confronto a ciò che ho visto.",
+  "autore": "San Tommaso d'Aquino",
+  "fonte": "parole a fra Reginaldo da Piperno, dicembre 1273 (atti del processo di canonizzazione)",
+  "livello": 3
+ },
+ {
+  "id": "sp-387",
+  "testo": "Come è meglio illuminare che soltanto risplendere, così è meglio trasmettere agli altri ciò che si è contemplato che soltanto contemplare.",
+  "autore": "San Tommaso d'Aquino",
+  "fonte": "Somma teologica II-II, q. 188, a. 6",
+  "livello": 3
+ },
+ {
+  "id": "sp-388",
+  "testo": "Se sei saggio, mostrati conca e non canale: il canale riversa subito ciò che riceve, la conca aspetta di essere piena e poi comunica senza perdita ciò che trabocca.",
+  "autore": "San Bernardo di Chiaravalle",
+  "fonte": "Sermoni sul Cantico dei Cantici 18, 3",
+  "livello": 3
+ },
+ {
+  "id": "sp-389",
+  "testo": "Non vi chiedo ora di pensare a lui, né di fare lunghe considerazioni: vi chiedo soltanto di guardarlo.",
+  "autore": "Santa Teresa d'Avila",
+  "fonte": "Cammino di perfezione 26, 3",
+  "livello": 3
+ },
+ {
+  "id": "sp-390",
+  "testo": "A questo serve l'orazione, figlie mie: a far nascere sempre opere, opere.",
+  "autore": "Santa Teresa d'Avila",
+  "fonte": "Castello interiore VII, 4, 6",
+  "livello": 3
+ },
+ {
+  "id": "sp-391",
+  "testo": "Per giungere a gustare tutto, non volere avere gusto in nulla. Per giungere a possedere tutto, non volere possedere nulla.",
+  "autore": "San Giovanni della Croce",
+  "fonte": "Salita del Monte Carmelo I, 13, 11",
+  "livello": 3
+ },
+ {
+  "id": "sp-392",
+  "testo": "Prendi, Signore, e ricevi tutta la mia libertà, la mia memoria, il mio intelletto e tutta la mia volontà, tutto ciò che ho e possiedo.",
+  "autore": "Sant'Ignazio di Loyola",
+  "fonte": "Esercizi spirituali 234",
+  "livello": 2
+ },
+ {
+  "id": "sp-393",
+  "testo": "La devozione dev'essere praticata in modo diverso dal gentiluomo, dall'artigiano, dal servitore, dal principe, dalla vedova, dalla fanciulla e dalla sposa.",
+  "autore": "San Francesco di Sales",
+  "fonte": "Filotea (Introduzione alla vita devota) I, 3",
+  "livello": 2
+ },
+ {
+  "id": "sp-394",
+  "testo": "L'ascensore che deve innalzarmi fino al cielo sono le tue braccia, o Gesù! Per questo non ho bisogno di crescere: anzi, bisogna che resti piccola.",
+  "autore": "Santa Teresa di Lisieux",
+  "fonte": "Storia di un'anima, Manoscritto C, 3r",
+  "livello": 2
+ },
+ {
+  "id": "sp-395",
+  "testo": "Tornando a casa, troverete i bambini: date una carezza ai vostri bambini e dite: «Questa è la carezza del Papa».",
+  "autore": "San Giovanni XXIII",
+  "fonte": "discorso alla fiaccolata per l'apertura del Concilio, 11 ottobre 1962",
+  "livello": 1
+ },
+ {
+  "id": "sp-396",
+  "testo": "L'uomo contemporaneo ascolta più volentieri i testimoni che i maestri, o se ascolta i maestri lo fa perché sono dei testimoni.",
+  "autore": "San Paolo VI",
+  "fonte": "Evangelii nuntiandi (1975) 41",
+  "livello": 2
+ },
+ {
+  "id": "sp-397",
+  "testo": "Il profitto è un regolatore della vita dell'azienda, ma non è l'unico: a esso va aggiunta la considerazione di altri fattori umani e morali che, a lungo periodo, sono almeno egualmente essenziali per la vita dell'impresa.",
+  "autore": "San Giovanni Paolo II",
+  "fonte": "Centesimus annus (1991) 35",
+  "livello": 2
+ },
+ {
+  "id": "sp-398",
+  "testo": "La misura dell'umanità si determina essenzialmente nel rapporto con la sofferenza e con il sofferente.",
+  "autore": "Benedetto XVI",
+  "fonte": "Spe salvi (2007) 38",
+  "livello": 3
+ },
+ {
+  "id": "sp-399",
+  "testo": "Nei rapporti mercantili il principio di gratuità e la logica del dono, come espressione della fraternità, possono e devono trovare posto entro la normale attività economica.",
+  "autore": "Benedetto XVI",
+  "fonte": "Caritas in veritate (2009) 36",
+  "livello": 2
+ },
+ {
+  "id": "sp-400",
+  "testo": "Preferisco una Chiesa accidentata, ferita e sporca per essere uscita per le strade, piuttosto che una Chiesa malata per la chiusura e la comodità di aggrapparsi alle proprie sicurezze.",
+  "autore": "Papa Francesco",
+  "fonte": "Evangelii gaudium (2013) 49",
+  "livello": 2
+ },
+ {
+  "id": "sp-401",
+  "testo": "La spiritualità cristiana propone una crescita nella sobrietà e una capacità di godere con poco: è la convinzione che «meno è di più».",
+  "autore": "Papa Francesco",
+  "fonte": "Laudato si' (2015) 222",
+  "livello": 2
+ },
+ {
+  "id": "sp-402",
+  "testo": "Il pazzo non è l'uomo che ha perso la ragione: è l'uomo che ha perso tutto tranne la ragione.",
+  "autore": "Gilbert Keith Chesterton",
+  "fonte": "Ortodossia (1908), cap. 2",
+  "livello": 3
+ },
+ {
+  "id": "sp-403",
+  "testo": "La gioia è il gigantesco segreto del cristiano.",
+  "autore": "Gilbert Keith Chesterton",
+  "fonte": "Ortodossia (1908), cap. 9",
+  "livello": 2
+ },
+ {
+  "id": "sp-404",
+  "testo": "Siamo creature tiepide, che si trastullano con il bere, il sesso e l'ambizione mentre ci viene offerta una gioia infinita, come un bambino ignorante che vuole continuare a fare torte di fango in una baraccopoli perché non riesce a immaginare che cosa significhi l'offerta di una vacanza al mare.",
+  "autore": "C. S. Lewis",
+  "fonte": "Il peso della gloria (1941)",
+  "livello": 3
+ },
+ {
+  "id": "sp-405",
+  "testo": "Non esistono persone qualunque. Non hai mai parlato con un semplice mortale.",
+  "autore": "C. S. Lewis",
+  "fonte": "Il peso della gloria (1941)",
+  "livello": 2
+ },
+ {
+  "id": "sp-406",
+  "testo": "Se vincete, guadagnate tutto; se perdete, non perdete nulla. Scommettete dunque che egli esiste, senza esitare.",
+  "autore": "Blaise Pascal",
+  "fonte": "Pensieri 233 (Brunschvicg)",
+  "livello": 3
+ },
+ {
+  "id": "sp-407",
+  "testo": "La gloria di colui che tutto move per l'universo penetra, e risplende in una parte più e meno altrove.",
+  "autore": "Dante Alighieri",
+  "fonte": "Paradiso I, 1-3",
+  "livello": 3
+ },
+ {
+  "id": "sp-408",
+  "testo": "La grazia a buon mercato è la nemica mortale della nostra Chiesa.",
+  "autore": "Dietrich Bonhoeffer",
+  "fonte": "Sequela (1937), cap. 1",
+  "livello": 3
+ },
+ {
+  "id": "sp-409",
+  "testo": "Non può avere Dio per padre chi non ha la Chiesa per madre.",
+  "autore": "San Cipriano di Cartagine",
+  "fonte": "L'unità della Chiesa cattolica 6",
+  "livello": 3
+ },
+ {
+  "id": "sp-410",
+  "testo": "Diventiamo più numerosi ogni volta che siamo falciati da voi: il sangue dei cristiani è un seme.",
+  "autore": "Tertulliano",
+  "fonte": "Apologetico 50, 13",
+  "livello": 2
+ },
+ {
+  "id": "sp-411",
+  "testo": "Nulla è più dolce dell'amore, nulla più forte, nulla più alto, nulla più vasto, nulla più lieto, nulla più pieno né migliore in cielo e in terra.",
+  "autore": "Tommaso da Kempis",
+  "fonte": "Imitazione di Cristo III, 5",
+  "livello": 3
+ },
+ {
+  "id": "sp-412",
+  "testo": "Se porti volentieri la croce, sarà lei a portare te.",
+  "autore": "Tommaso da Kempis",
+  "fonte": "Imitazione di Cristo II, 12",
+  "livello": 3
+ },
+ {
+  "id": "sp-413",
+  "testo": "Basta che siate giovani perché io vi ami assai.",
+  "autore": "San Giovanni Bosco",
+  "fonte": "Il giovane provveduto (1847), introduzione",
+  "livello": 1
+ },
+ {
+  "id": "sp-414",
+  "testo": "Noi qui facciamo consistere la santità nello stare molto allegri.",
+  "autore": "San Domenico Savio",
+  "fonte": "Giovanni Bosco, Vita del giovanetto Savio Domenico (1859)",
+  "livello": 1
+ },
+ {
+  "id": "sp-415",
+  "testo": "Guidami tu, luce gentile. Non chiedo di vedere la scena lontana: un passo solo mi basta.",
+  "autore": "San John Henry Newman",
+  "fonte": "«Lead, Kindly Light» (1833)",
+  "livello": 2
+ },
+ {
+  "id": "sp-416",
+  "testo": "Quaggiù vivere è cambiare, ed essere perfetti è aver cambiato spesso.",
+  "autore": "San John Henry Newman",
+  "fonte": "Saggio sullo sviluppo della dottrina cristiana (1845), cap. 1",
+  "livello": 2
  }
 ]

@@ -1370,5 +1370,383 @@
   "autore": "Billie Jean King",
   "fonte": "Pressure Is a Privilege (2008), titolo e tesi del libro",
   "livello": 1
+ },
+ {
+  "id": "me-197",
+  "testo": "Non rimpiangere ciò che hai fatto.",
+  "autore": "Miyamoto Musashi",
+  "fonte": "Dokkōdō, «La via da percorrere da soli» (1645)",
+  "livello": 1
+ },
+ {
+  "id": "me-198",
+  "testo": "Pensa con leggerezza a te stesso e con profondità al mondo.",
+  "autore": "Miyamoto Musashi",
+  "fonte": "Dokkōdō, «La via da percorrere da soli» (1645)",
+  "livello": 2
+ },
+ {
+  "id": "me-199",
+  "testo": "Nella strategia il tuo stato d'animo non deve essere diverso da quello di ogni giorno.",
+  "autore": "Miyamoto Musashi",
+  "fonte": "Il libro dei cinque anelli, Libro dell'Acqua",
+  "livello": 3
+ },
+ {
+  "id": "me-200",
+  "testo": "Assorbi ciò che è utile, scarta ciò che è inutile, aggiungi ciò che è propriamente tuo.",
+  "autore": "Bruce Lee",
+  "fonte": "Il Tao del Jeet Kune Do (1975)",
+  "livello": 1
+ },
+ {
+  "id": "me-201",
+  "testo": "Smetterai di temere, se avrai smesso di sperare.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 5, 7 (citando Ecatone)",
+  "livello": 2
+ },
+ {
+  "id": "me-202",
+  "testo": "Riconoscere la propria colpa è l'inizio della guarigione.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 28, 9 (citando Epicuro)",
+  "livello": 2
+ },
+ {
+  "id": "me-203",
+  "testo": "Nessun bene è piacevole da possedere senza un compagno.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 6, 4",
+  "livello": 1
+ },
+ {
+  "id": "me-204",
+  "testo": "Dopo aver stretto un'amicizia bisogna fidarsi; prima, bisogna giudicare.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 3, 2",
+  "livello": 1
+ },
+ {
+  "id": "me-205",
+  "testo": "«Sono schiavi.» No: sono uomini.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 47, 1",
+  "livello": 2
+ },
+ {
+  "id": "me-206",
+  "testo": "Mostrami chi non è schiavo: uno lo è della lussuria, un altro dell'avidità, un altro dell'ambizione, e tutti della speranza e della paura.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 47, 17",
+  "livello": 2
+ },
+ {
+  "id": "me-207",
+  "testo": "L'uomo è cosa sacra per l'uomo.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 95, 33",
+  "livello": 2
+ },
+ {
+  "id": "me-208",
+  "testo": "Se vuoi rendere ricco Pitocle, non devi aggiungergli denaro, ma togliergli desideri.",
+  "autore": "Epicuro",
+  "fonte": "Seneca, Lettere a Lucilio 21, 7",
+  "livello": 2
+ },
+ {
+  "id": "me-209",
+  "testo": "Gli uomini sono nati gli uni per gli altri: dunque istruiscili, oppure sopportali.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VIII, 59",
+  "livello": 1
+ },
+ {
+  "id": "me-210",
+  "testo": "È ridicolo non fuggire la propria malvagità, cosa possibile, e voler fuggire quella degli altri, cosa impossibile.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VII, 71",
+  "livello": 2
+ },
+ {
+  "id": "me-211",
+  "testo": "Non disgustarti, non scoraggiarti, non perderti d'animo se non riesci sempre ad agire secondo i retti principi: quando sei respinto, torna di nuovo all'opera.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri V, 9",
+  "livello": 1
+ },
+ {
+  "id": "me-212",
+  "testo": "Se una cosa è difficile per te, non pensare che sia impossibile per l'uomo; ma se è possibile e propria dell'uomo, pensa che sia alla tua portata.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VI, 19",
+  "livello": 1
+ },
+ {
+  "id": "me-213",
+  "testo": "Non sperare nella Repubblica di Platone: accontentati di fare anche un piccolo passo avanti, e non considerare piccolo questo risultato.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri IX, 29",
+  "livello": 2
+ },
+ {
+  "id": "me-214",
+  "testo": "Se non è conveniente, non farlo; se non è vero, non dirlo.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri XII, 17",
+  "livello": 1
+ },
+ {
+  "id": "me-215",
+  "testo": "Come la vite che ha prodotto il grappolo non chiede altro, così l'uomo che ha fatto del bene non lo grida ai quattro venti, ma passa a un'altra opera, come la vite a dare di nuovo uva nella sua stagione.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri V, 6",
+  "livello": 2
+ },
+ {
+  "id": "me-216",
+  "testo": "Ricorda che sei attore in un dramma, quale lo vuole l'autore. A te spetta recitare bene la parte che ti è stata data; sceglierla spetta a un altro.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 17",
+  "livello": 3
+ },
+ {
+  "id": "me-217",
+  "testo": "Segni di chi progredisce: non biasima nessuno, non loda nessuno, non si lamenta di nessuno, non accusa nessuno.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 48",
+  "livello": 2
+ },
+ {
+  "id": "me-218",
+  "testo": "Ogni cosa ha due manici: uno per cui si può portare, l'altro per cui non si può.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 43",
+  "livello": 2
+ },
+ {
+  "id": "me-219",
+  "testo": "Non bisogna dare retta a chi consiglia di avere, da uomini, pensieri umani e, da mortali, pensieri mortali: per quanto è possibile bisogna farsi immortali e fare di tutto per vivere secondo la parte più alta che è in noi.",
+  "autore": "Aristotele",
+  "fonte": "Etica Nicomachea X, 7",
+  "livello": 3
+ },
+ {
+  "id": "me-220",
+  "testo": "Senza amici nessuno sceglierebbe di vivere, anche se possedesse tutti gli altri beni.",
+  "autore": "Aristotele",
+  "fonte": "Etica Nicomachea VIII, 1",
+  "livello": 1
+ },
+ {
+  "id": "me-221",
+  "testo": "Le radici dell'educazione sono amare, ma i frutti sono dolci.",
+  "autore": "Aristotele",
+  "fonte": "Diogene Laerzio, Vite dei filosofi V, 18",
+  "livello": 1
+ },
+ {
+  "id": "me-222",
+  "testo": "Non il vivere va tenuto nel massimo conto, ma il vivere bene.",
+  "autore": "Socrate",
+  "fonte": "Platone, Critone 48b",
+  "livello": 2
+ },
+ {
+  "id": "me-223",
+  "testo": "Non ti vergogni di preoccuparti delle ricchezze, per averne quante più puoi, e della fama e degli onori, mentre della saggezza, della verità e dell'anima, perché diventi la migliore possibile, non ti curi e non ti dai pensiero?",
+  "autore": "Socrate",
+  "fonte": "Platone, Apologia di Socrate 29d-e",
+  "livello": 3
+ },
+ {
+  "id": "me-224",
+  "testo": "Se non speri l'insperato, non lo troverai: è introvabile e inaccessibile.",
+  "autore": "Eraclito",
+  "fonte": "frammento 18",
+  "livello": 2
+ },
+ {
+  "id": "me-225",
+  "testo": "Per quanto tu cammini, percorrendo ogni strada, non troverai i confini dell'anima: così profonda è la sua ragione.",
+  "autore": "Eraclito",
+  "fonte": "frammento 45",
+  "livello": 3
+ },
+ {
+  "id": "me-226",
+  "testo": "Gli uomini si sono fabbricati l'idolo della fortuna come scusa per la propria mancanza di senno.",
+  "autore": "Democrito",
+  "fonte": "frammento 119",
+  "livello": 2
+ },
+ {
+  "id": "me-227",
+  "testo": "La grandezza dell'uomo è grande in quanto egli si riconosce miserabile. Un albero non si riconosce miserabile.",
+  "autore": "Blaise Pascal",
+  "fonte": "Pensieri 397 (Brunschvicg)",
+  "livello": 3
+ },
+ {
+  "id": "me-228",
+  "testo": "È una perfezione assoluta, e quasi divina, saper godere lealmente del proprio essere.",
+  "autore": "Michel de Montaigne",
+  "fonte": "Saggi III, 13",
+  "livello": 3
+ },
+ {
+  "id": "me-229",
+  "testo": "Siamo tutti fatti di pezzi, e di una trama così informe e diversa che ogni pezzo, ogni momento, fa il suo gioco: c'è tanta differenza fra noi e noi stessi quanta fra noi e gli altri.",
+  "autore": "Michel de Montaigne",
+  "fonte": "Saggi II, 1",
+  "livello": 3
+ },
+ {
+  "id": "me-230",
+  "testo": "Ciascuno chiama barbarie ciò che non è nelle sue usanze.",
+  "autore": "Michel de Montaigne",
+  "fonte": "Saggi I, 31",
+  "livello": 2
+ },
+ {
+  "id": "me-231",
+  "testo": "Abbiamo tutti abbastanza forza per sopportare i mali degli altri.",
+  "autore": "François de La Rochefoucauld",
+  "fonte": "Massime 19",
+  "livello": 2
+ },
+ {
+  "id": "me-232",
+  "testo": "Se non avessimo difetti, non proveremmo tanto piacere a notarli negli altri.",
+  "autore": "François de La Rochefoucauld",
+  "fonte": "Massime 31",
+  "livello": 1
+ },
+ {
+  "id": "me-233",
+  "testo": "La filosofia trionfa facilmente dei mali passati e di quelli futuri; ma i mali presenti trionfano su di lei.",
+  "autore": "François de La Rochefoucauld",
+  "fonte": "Massime 22",
+  "livello": 2
+ },
+ {
+  "id": "me-234",
+  "testo": "Nulla impedisce tanto di essere naturali quanto il desiderio di sembrarlo.",
+  "autore": "François de La Rochefoucauld",
+  "fonte": "Massime 431",
+  "livello": 2
+ },
+ {
+  "id": "me-235",
+  "testo": "Non c'è nulla di più terribile dell'ignoranza attiva.",
+  "autore": "Johann Wolfgang von Goethe",
+  "fonte": "Massime e riflessioni",
+  "livello": 2
+ },
+ {
+  "id": "me-236",
+  "testo": "In principio era l'azione.",
+  "autore": "Johann Wolfgang von Goethe",
+  "fonte": "Faust I, v. 1237",
+  "livello": 2
+ },
+ {
+  "id": "me-237",
+  "testo": "Da un legno così storto come quello di cui è fatto l'uomo non si può costruire nulla di perfettamente diritto.",
+  "autore": "Immanuel Kant",
+  "fonte": "Idea per una storia universale dal punto di vista cosmopolitico (1784), tesi sesta",
+  "livello": 3
+ },
+ {
+  "id": "me-238",
+  "testo": "Ogni cosa, per quanto è in sé, si sforza di perseverare nel suo essere.",
+  "autore": "Baruch Spinoza",
+  "fonte": "Etica III, proposizione 6",
+  "livello": 3
+ },
+ {
+  "id": "me-239",
+  "testo": "La virtù è come i profumi preziosi, che danno il loro odore migliore quando sono bruciati o schiacciati.",
+  "autore": "Francis Bacon",
+  "fonte": "Saggi, «Delle avversità» (1625)",
+  "livello": 2
+ },
+ {
+  "id": "me-240",
+  "testo": "Siamo fatti della stessa sostanza dei sogni, e la nostra breve vita è circondata da un sonno.",
+  "autore": "William Shakespeare",
+  "fonte": "La tempesta IV, 1",
+  "livello": 3
+ },
+ {
+  "id": "me-241",
+  "testo": "Ciò che è passato è prologo.",
+  "autore": "William Shakespeare",
+  "fonte": "La tempesta II, 1",
+  "livello": 1
+ },
+ {
+  "id": "me-242",
+  "testo": "Tutto è pronto, se lo sono le nostre menti.",
+  "autore": "William Shakespeare",
+  "fonte": "Enrico V IV, 3",
+  "livello": 1
+ },
+ {
+  "id": "me-243",
+  "testo": "Ciò di cui l'uomo ha davvero bisogno non è uno stato senza tensioni, ma lo sforzo e la lotta per uno scopo che sia degno di lui.",
+  "autore": "Viktor Frankl",
+  "fonte": "Uno psicologo nei lager (1946), parte sulla logoterapia",
+  "livello": 2
+ },
+ {
+  "id": "me-244",
+  "testo": "Chi ripassa l'antico e ne ricava il nuovo può fare da maestro.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi II, 11",
+  "livello": 1
+ },
+ {
+  "id": "me-245",
+  "testo": "Sbagliare e non correggersi: questo sì che è sbagliare.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi XV, 30",
+  "livello": 1
+ },
+ {
+  "id": "me-246",
+  "testo": "Ciò che è duro e rigido è compagno della morte; ciò che è tenero e flessibile è compagno della vita.",
+  "autore": "Lao Tzu",
+  "fonte": "Tao Te Ching 76",
+  "livello": 2
+ },
+ {
+  "id": "me-247",
+  "testo": "Le parole sincere non sono belle; le parole belle non sono sincere.",
+  "autore": "Lao Tzu",
+  "fonte": "Tao Te Ching 81",
+  "livello": 2
+ },
+ {
+  "id": "me-248",
+  "testo": "L'amico sicuro si riconosce nella sorte incerta.",
+  "autore": "Cicerone",
+  "fonte": "Laelius de amicitia 64 (citando Ennio)",
+  "livello": 1
+ },
+ {
+  "id": "me-249",
+  "testo": "C'è una misura nelle cose; ci sono insomma dei confini precisi, al di là e al di qua dei quali non può esserci il giusto.",
+  "autore": "Orazio",
+  "fonte": "Satire I, 1, 106-107",
+  "livello": 2
+ },
+ {
+  "id": "me-250",
+  "testo": "Che cos'è dunque il tempo? Se nessuno me lo chiede, lo so; se voglio spiegarlo a chi me lo chiede, non lo so.",
+  "autore": "Sant'Agostino",
+  "fonte": "Confessioni XI, 14, 17",
+  "livello": 3
  }
 ]
