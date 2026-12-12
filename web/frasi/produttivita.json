@@ -1293,5 +1293,152 @@
   "autore": "Proverbio italiano",
   "fonte": "tradizione popolare",
   "livello": 1
+ },
+ {
+  "id": "pr-186",
+  "testo": "Per sgozzare un uomo i briganti si alzano di notte: e tu, per salvare te stesso, non ti svegli?",
+  "autore": "Orazio",
+  "fonte": "Epistole I, 2, 32-33",
+  "livello": 2
+ },
+ {
+  "id": "pr-187",
+  "testo": "Fai meno cose. Lavora a un ritmo naturale. Ossessionati per la qualità.",
+  "autore": "Cal Newport",
+  "fonte": "Slow Productivity (2024), i tre principi",
+  "livello": 2
+ },
+ {
+  "id": "pr-188",
+  "testo": "Una ricchezza di informazioni crea una povertà di attenzione.",
+  "autore": "Herbert A. Simon",
+  "fonte": "«Designing Organizations for an Information-Rich World» (1971)",
+  "livello": 2
+ },
+ {
+  "id": "pr-189",
+  "testo": "L'ottimizzazione prematura è la radice di tutti i mali.",
+  "autore": "Donald Knuth",
+  "fonte": "«Structured Programming with go to Statements» (1974)",
+  "livello": 2
+ },
+ {
+  "id": "pr-190",
+  "testo": "Aggiungere persone a un progetto software in ritardo lo fa ritardare ancora di più.",
+  "autore": "Frederick Brooks",
+  "fonte": "Il mitico mese-uomo (1975), cap. 2",
+  "livello": 2
+ },
+ {
+  "id": "pr-191",
+  "testo": "Il meglio è nemico del bene.",
+  "autore": "Voltaire",
+  "fonte": "La Bégueule (1772), primi versi",
+  "livello": 1
+ },
+ {
+  "id": "pr-192",
+  "testo": "Pochi elementi vitali, molti trascurabili.",
+  "autore": "Joseph M. Juran",
+  "fonte": "Quality Control Handbook (1951)",
+  "livello": 2
+ },
+ {
+  "id": "pr-193",
+  "testo": "Non avere fretta e non badare ai piccoli vantaggi. Chi ha fretta non arriva; chi bada ai piccoli vantaggi non porta a termine le grandi imprese.",
+  "autore": "Confucio",
+  "fonte": "Dialoghi XIII, 17",
+  "livello": 2
+ },
+ {
+  "id": "pr-194",
+  "testo": "Non fare nulla che non serva.",
+  "autore": "Miyamoto Musashi",
+  "fonte": "Il libro dei cinque anelli, Libro della Terra (le nove regole)",
+  "livello": 1
+ },
+ {
+  "id": "pr-195",
+  "testo": "Ciò che lo sciocco fa alla fine, il saggio lo fa al principio.",
+  "autore": "Baltasar Gracián",
+  "fonte": "Oracolo manuale e arte di prudenza (1647)",
+  "livello": 2
+ },
+ {
+  "id": "pr-196",
+  "testo": "Il buono, se breve, è due volte buono.",
+  "autore": "Baltasar Gracián",
+  "fonte": "Oracolo manuale e arte di prudenza (1647), 105",
+  "livello": 1
+ },
+ {
+  "id": "pr-197",
+  "testo": "Non facendo nulla, gli uomini imparano a fare il male.",
+  "autore": "Columella (citando Catone)",
+  "fonte": "L'agricoltura XI, 1, 26",
+  "livello": 2
+ },
+ {
+  "id": "pr-198",
+  "testo": "Si dice che si debba leggere molto, non molte cose.",
+  "autore": "Plinio il Giovane",
+  "fonte": "Lettere VII, 9, 15",
+  "livello": 2
+ },
+ {
+  "id": "pr-199",
+  "testo": "La creatività è un'abitudine, e la migliore creatività è il risultato di buone abitudini di lavoro.",
+  "autore": "Twyla Tharp",
+  "fonte": "The Creative Habit (2003), cap. 1",
+  "livello": 1
+ },
+ {
+  "id": "pr-200",
+  "testo": "Se vuoi fare lo scrittore, devi fare due cose prima di tutte le altre: leggere molto e scrivere molto.",
+  "autore": "Stephen King",
+  "fonte": "On Writing (2000)",
+  "livello": 1
+ },
+ {
+  "id": "pr-201",
+  "testo": "Le persone cambiano meglio sentendosi bene, non sentendosi male.",
+  "autore": "BJ Fogg",
+  "fonte": "Tiny Habits (2019)",
+  "livello": 1
+ },
+ {
+  "id": "pr-202",
+  "testo": "Quando una misura diventa un obiettivo, smette di essere una buona misura.",
+  "autore": "Marilyn Strathern",
+  "fonte": "«Improving ratings: audit in the British University system», European Review, 1997",
+  "livello": 2
+ },
+ {
+  "id": "pr-203",
+  "testo": "Non esistono vie regie per la geometria.",
+  "autore": "Euclide",
+  "fonte": "Proclo, Commento al primo libro degli Elementi di Euclide (risposta al re Tolomeo)",
+  "livello": 2
+ },
+ {
+  "id": "pr-204",
+  "testo": "Se l'unico strumento che hai è un martello, è forte la tentazione di trattare ogni cosa come un chiodo.",
+  "autore": "Abraham Maslow",
+  "fonte": "The Psychology of Science (1966)",
+  "livello": 2
+ },
+ {
+  "id": "pr-205",
+  "testo": "Un sistema complesso che funziona è invariabilmente nato da un sistema semplice che funzionava.",
+  "autore": "John Gall",
+  "fonte": "Systemantics (1975)",
+  "livello": 3
+ },
+ {
+  "id": "pr-206",
+  "testo": "Il primo 90% del codice richiede il primo 90% del tempo di sviluppo; il restante 10% richiede l'altro 90%.",
+  "autore": "Tom Cargill",
+  "fonte": "citato da Jon Bentley, «Programming Pearls», Communications of the ACM, settembre 1985",
+  "livello": 3
  }
 ]

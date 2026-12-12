@@ -2910,5 +2910,614 @@
   "autore": "San John Henry Newman",
   "fonte": "Saggio sullo sviluppo della dottrina cristiana (1845), cap. 1",
   "livello": 2
+ },
+ {
+  "id": "sp-417",
+  "testo": "Il mio giogo infatti è dolce e il mio peso leggero.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 11, 30",
+  "livello": 1
+ },
+ {
+  "id": "sp-418",
+  "testo": "Il cielo e la terra passeranno, ma le mie parole non passeranno.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 24, 35",
+  "livello": 1
+ },
+ {
+  "id": "sp-419",
+  "testo": "Non accumulate per voi tesori sulla terra, dove tarma e ruggine consumano e dove ladri scassinano e rubano; accumulate invece per voi tesori in cielo.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 6, 19-20",
+  "livello": 2
+ },
+ {
+  "id": "sp-420",
+  "testo": "Non sono i sani che hanno bisogno del medico, ma i malati.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 9, 12",
+  "livello": 1
+ },
+ {
+  "id": "sp-421",
+  "testo": "La bocca infatti esprime ciò che dal cuore sovrabbonda.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 12, 34",
+  "livello": 2
+ },
+ {
+  "id": "sp-422",
+  "testo": "Ma voi, chi dite che io sia?",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 16, 15",
+  "livello": 2
+ },
+ {
+  "id": "sp-423",
+  "testo": "In verità io vi dico: se non vi convertirete e non diventerete come i bambini, non entrerete nel regno dei cieli.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 18, 3",
+  "livello": 2
+ },
+ {
+  "id": "sp-424",
+  "testo": "Rendete dunque a Cesare quello che è di Cesare e a Dio quello che è di Dio.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 22, 21",
+  "livello": 1
+ },
+ {
+  "id": "sp-425",
+  "testo": "E se uno ti costringerà ad accompagnarlo per un miglio, tu con lui fanne due.",
+  "autore": "Vangelo di Matteo",
+  "fonte": "Mt 5, 41",
+  "livello": 1
+ },
+ {
+  "id": "sp-426",
+  "testo": "Il sabato è stato fatto per l'uomo e non l'uomo per il sabato!",
+  "autore": "Vangelo di Marco",
+  "fonte": "Mc 2, 27",
+  "livello": 2
+ },
+ {
+  "id": "sp-427",
+  "testo": "Si destò, minacciò il vento e disse al mare: «Taci, calmati!». Il vento cessò e ci fu grande bonaccia.",
+  "autore": "Vangelo di Marco",
+  "fonte": "Mc 4, 39",
+  "livello": 1
+ },
+ {
+  "id": "sp-428",
+  "testo": "L'anima mia magnifica il Signore e il mio spirito esulta in Dio, mio salvatore.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 1, 46-47",
+  "livello": 1
+ },
+ {
+  "id": "sp-429",
+  "testo": "Gloria a Dio nel più alto dei cieli e sulla terra pace agli uomini, che egli ama.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 2, 14",
+  "livello": 1
+ },
+ {
+  "id": "sp-430",
+  "testo": "Siate misericordiosi, come il Padre vostro è misericordioso.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 6, 36",
+  "livello": 1
+ },
+ {
+  "id": "sp-431",
+  "testo": "Va' e anche tu fa' così.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 10, 37",
+  "livello": 1
+ },
+ {
+  "id": "sp-432",
+  "testo": "Beati piuttosto coloro che ascoltano la parola di Dio e la osservano!",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 11, 28",
+  "livello": 1
+ },
+ {
+  "id": "sp-433",
+  "testo": "Stolto, questa notte stessa ti sarà richiesta la tua vita. E quello che hai preparato, di chi sarà?",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 12, 20",
+  "livello": 2
+ },
+ {
+  "id": "sp-434",
+  "testo": "Chiunque si esalta sarà umiliato, e chi si umilia sarà esaltato.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 14, 11",
+  "livello": 1
+ },
+ {
+  "id": "sp-435",
+  "testo": "Padre, perdona loro perché non sanno quello che fanno.",
+  "autore": "Vangelo di Luca",
+  "fonte": "Lc 23, 34",
+  "livello": 2
+ },
+ {
+  "id": "sp-436",
+  "testo": "Chi berrà dell'acqua che io gli darò, non avrà più sete in eterno.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 4, 14",
+  "livello": 2
+ },
+ {
+  "id": "sp-437",
+  "testo": "Io sono il pane della vita; chi viene a me non avrà fame e chi crede in me non avrà sete, mai!",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 6, 35",
+  "livello": 1
+ },
+ {
+  "id": "sp-438",
+  "testo": "Non sia turbato il vostro cuore. Abbiate fede in Dio e abbiate fede anche in me.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 14, 1",
+  "livello": 1
+ },
+ {
+  "id": "sp-439",
+  "testo": "Non vi chiamo più servi, perché il servo non sa quello che fa il suo padrone; ma vi ho chiamato amici.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 15, 15",
+  "livello": 2
+ },
+ {
+  "id": "sp-440",
+  "testo": "In principio era il Verbo, e il Verbo era presso Dio e il Verbo era Dio.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 1, 1",
+  "livello": 3
+ },
+ {
+  "id": "sp-441",
+  "testo": "Perché tutti siano una sola cosa; come tu, Padre, sei in me e io in te, siano anch'essi in noi.",
+  "autore": "Vangelo di Giovanni",
+  "fonte": "Gv 17, 21",
+  "livello": 3
+ },
+ {
+  "id": "sp-442",
+  "testo": "Riceverete la forza dallo Spirito Santo che scenderà su di voi, e di me sarete testimoni.",
+  "autore": "Atti degli Apostoli",
+  "fonte": "At 1, 8",
+  "livello": 1
+ },
+ {
+  "id": "sp-443",
+  "testo": "Non possiedo né argento né oro, ma quello che ho te lo do: nel nome di Gesù Cristo, il Nazareno, àlzati e cammina!",
+  "autore": "Atti degli Apostoli",
+  "fonte": "At 3, 6",
+  "livello": 2
+ },
+ {
+  "id": "sp-444",
+  "testo": "Io infatti non mi vergogno del Vangelo, perché è potenza di Dio per la salvezza di chiunque crede.",
+  "autore": "Lettera ai Romani",
+  "fonte": "Rm 1, 16",
+  "livello": 1
+ },
+ {
+  "id": "sp-445",
+  "testo": "Io infatti non compio il bene che voglio, ma il male che non voglio.",
+  "autore": "Lettera ai Romani",
+  "fonte": "Rm 7, 19",
+  "livello": 3
+ },
+ {
+  "id": "sp-446",
+  "testo": "Dunque, la fede viene dall'ascolto e l'ascolto riguarda la parola di Cristo.",
+  "autore": "Lettera ai Romani",
+  "fonte": "Rm 10, 17",
+  "livello": 3
+ },
+ {
+  "id": "sp-447",
+  "testo": "Se noi viviamo, viviamo per il Signore; se noi moriamo, moriamo per il Signore. Sia che viviamo, sia che moriamo, siamo del Signore.",
+  "autore": "Lettera ai Romani",
+  "fonte": "Rm 14, 8",
+  "livello": 3
+ },
+ {
+  "id": "sp-448",
+  "testo": "Ora voi siete corpo di Cristo e, ognuno secondo la propria parte, sue membra.",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 12, 27",
+  "livello": 2
+ },
+ {
+  "id": "sp-449",
+  "testo": "La conoscenza riempie di orgoglio, mentre l'amore edifica.",
+  "autore": "Prima lettera ai Corinzi",
+  "fonte": "1 Cor 8, 1",
+  "livello": 1
+ },
+ {
+  "id": "sp-450",
+  "testo": "Non c'è Giudeo né Greco; non c'è schiavo né libero; non c'è maschio e femmina, perché tutti voi siete uno in Cristo Gesù.",
+  "autore": "Lettera ai Galati",
+  "fonte": "Gal 3, 28",
+  "livello": 3
+ },
+ {
+  "id": "sp-451",
+  "testo": "A colui che in tutto ha potere di fare molto più di quanto possiamo domandare o pensare, secondo la potenza che opera in noi, a lui la gloria.",
+  "autore": "Lettera agli Efesini",
+  "fonte": "Ef 3, 20-21",
+  "livello": 2
+ },
+ {
+  "id": "sp-452",
+  "testo": "Ritengo che tutto sia una perdita a motivo della sublimità della conoscenza di Cristo Gesù, mio Signore.",
+  "autore": "Lettera ai Filippesi",
+  "fonte": "Fil 3, 8",
+  "livello": 3
+ },
+ {
+  "id": "sp-453",
+  "testo": "E la pace di Dio, che supera ogni intelligenza, custodirà i vostri cuori e le vostre menti in Cristo Gesù.",
+  "autore": "Lettera ai Filippesi",
+  "fonte": "Fil 4, 7",
+  "livello": 2
+ },
+ {
+  "id": "sp-454",
+  "testo": "E la pace di Cristo regni nei vostri cuori, perché ad essa siete stati chiamati in un solo corpo. E rendete grazie!",
+  "autore": "Lettera ai Colossesi",
+  "fonte": "Col 3, 15",
+  "livello": 1
+ },
+ {
+  "id": "sp-455",
+  "testo": "Come un buon soldato di Gesù Cristo, soffri insieme con me.",
+  "autore": "Seconda lettera a Timoteo",
+  "fonte": "2 Tm 2, 3",
+  "livello": 2
+ },
+ {
+  "id": "sp-456",
+  "testo": "Non dimenticate l'ospitalità; alcuni, praticandola, senza saperlo hanno accolto degli angeli.",
+  "autore": "Lettera agli Ebrei",
+  "fonte": "Eb 13, 2",
+  "livello": 2
+ },
+ {
+  "id": "sp-457",
+  "testo": "La vostra condotta sia senza avarizia; accontentatevi di quello che avete, perché Dio stesso ha detto: «Non ti lascerò e non ti abbandonerò».",
+  "autore": "Lettera agli Ebrei",
+  "fonte": "Eb 13, 5",
+  "livello": 1
+ },
+ {
+  "id": "sp-458",
+  "testo": "Beato l'uomo che resiste alla tentazione perché, dopo averla superata, riceverà la corona della vita.",
+  "autore": "Lettera di Giacomo",
+  "fonte": "Gc 1, 12",
+  "livello": 1
+ },
+ {
+  "id": "sp-459",
+  "testo": "Così anche la lingua: è un piccolo membro eppure può vantarsi di grandi cose. Ecco: un piccolo fuoco può incendiare una grande foresta!",
+  "autore": "Lettera di Giacomo",
+  "fonte": "Gc 3, 5",
+  "livello": 2
+ },
+ {
+  "id": "sp-460",
+  "testo": "Chi dunque sa fare il bene e non lo fa, commette peccato.",
+  "autore": "Lettera di Giacomo",
+  "fonte": "Gc 4, 17",
+  "livello": 1
+ },
+ {
+  "id": "sp-461",
+  "testo": "Se confessiamo i nostri peccati, egli è fedele e giusto tanto da perdonarci i peccati e purificarci da ogni iniquità.",
+  "autore": "Prima lettera di Giovanni",
+  "fonte": "1 Gv 1, 9",
+  "livello": 2
+ },
+ {
+  "id": "sp-462",
+  "testo": "Se uno dice: «Io amo Dio» e odia suo fratello, è un bugiardo. Chi infatti non ama il proprio fratello che vede, non può amare Dio che non vede.",
+  "autore": "Prima lettera di Giovanni",
+  "fonte": "1 Gv 4, 20",
+  "livello": 2
+ },
+ {
+  "id": "sp-463",
+  "testo": "Io sono l'Alfa e l'Omèga, il Primo e l'Ultimo, il Principio e la Fine.",
+  "autore": "Apocalisse",
+  "fonte": "Ap 22, 13",
+  "livello": 3
+ },
+ {
+  "id": "sp-464",
+  "testo": "Quando vedo i tuoi cieli, opera delle tue dita, la luna e le stelle che tu hai fissato, che cosa è mai l'uomo perché di lui ti ricordi, il figlio dell'uomo, perché te ne curi?",
+  "autore": "Salmi",
+  "fonte": "Sal 8, 4-5",
+  "livello": 3
+ },
+ {
+  "id": "sp-465",
+  "testo": "Signore, mia roccia, mia fortezza, mio liberatore, mio Dio, mia rupe, in cui mi rifugio.",
+  "autore": "Salmi",
+  "fonte": "Sal 18, 3",
+  "livello": 1
+ },
+ {
+  "id": "sp-466",
+  "testo": "Ti istruirò e ti insegnerò la via da seguire; con gli occhi su di te, ti darò consiglio.",
+  "autore": "Salmi",
+  "fonte": "Sal 32, 8",
+  "livello": 1
+ },
+ {
+  "id": "sp-467",
+  "testo": "Il Signore è vicino a chi ha il cuore spezzato, egli salva gli spiriti affranti.",
+  "autore": "Salmi",
+  "fonte": "Sal 34, 19",
+  "livello": 1
+ },
+ {
+  "id": "sp-468",
+  "testo": "Ho sperato, ho sperato nel Signore, ed egli su di me si è chinato, ha dato ascolto al mio grido.",
+  "autore": "Salmi",
+  "fonte": "Sal 40, 2",
+  "livello": 1
+ },
+ {
+  "id": "sp-469",
+  "testo": "Pietà di me, o Dio, nel tuo amore; nella tua grande misericordia cancella la mia iniquità.",
+  "autore": "Salmi",
+  "fonte": "Sal 51, 3",
+  "livello": 2
+ },
+ {
+  "id": "sp-470",
+  "testo": "O Dio, tu sei il mio Dio, dall'aurora io ti cerco, ha sete di te l'anima mia.",
+  "autore": "Salmi",
+  "fonte": "Sal 63, 2",
+  "livello": 2
+ },
+ {
+  "id": "sp-471",
+  "testo": "Vengono meno la mia carne e il mio cuore; ma Dio è roccia del mio cuore, mia parte per sempre.",
+  "autore": "Salmi",
+  "fonte": "Sal 73, 26",
+  "livello": 3
+ },
+ {
+  "id": "sp-472",
+  "testo": "Mostrami, Signore, la tua via, perché nella tua verità io cammini; tieni unito il mio cuore, perché tema il tuo nome.",
+  "autore": "Salmi",
+  "fonte": "Sal 86, 11",
+  "livello": 2
+ },
+ {
+  "id": "sp-473",
+  "testo": "Mille anni, ai tuoi occhi, sono come il giorno di ieri che è passato, come un turno di veglia nella notte.",
+  "autore": "Salmi",
+  "fonte": "Sal 90, 4",
+  "livello": 3
+ },
+ {
+  "id": "sp-474",
+  "testo": "Che cosa renderò al Signore per tutti i benefici che mi ha fatto?",
+  "autore": "Salmi",
+  "fonte": "Sal 116, 12",
+  "livello": 1
+ },
+ {
+  "id": "sp-475",
+  "testo": "Rendete grazie al Signore perché è buono, perché il suo amore è per sempre.",
+  "autore": "Salmi",
+  "fonte": "Sal 136, 1",
+  "livello": 1
+ },
+ {
+  "id": "sp-476",
+  "testo": "Insegnami a fare la tua volontà, perché sei tu il mio Dio. Il tuo spirito buono mi guidi in una terra piana.",
+  "autore": "Salmi",
+  "fonte": "Sal 143, 10",
+  "livello": 1
+ },
+ {
+  "id": "sp-477",
+  "testo": "Viene la superbia, verrà anche il disonore, ma la sapienza sta con gli umili.",
+  "autore": "Proverbi",
+  "fonte": "Pr 11, 2",
+  "livello": 1
+ },
+ {
+  "id": "sp-478",
+  "testo": "La via dello stolto è diritta ai suoi occhi, chi ascolta il consiglio è saggio.",
+  "autore": "Proverbi",
+  "fonte": "Pr 12, 15",
+  "livello": 2
+ },
+ {
+  "id": "sp-479",
+  "testo": "Falliscono i progetti dove manca il consiglio, riescono quando vi è una moltitudine di consiglieri.",
+  "autore": "Proverbi",
+  "fonte": "Pr 15, 22",
+  "livello": 2
+ },
+ {
+  "id": "sp-480",
+  "testo": "Ricòrdati del tuo creatore nei giorni della tua giovinezza, prima che vengano i giorni tristi.",
+  "autore": "Qoèlet",
+  "fonte": "Qo 12, 1",
+  "livello": 1
+ },
+ {
+  "id": "sp-481",
+  "testo": "Chi ama il denaro non è mai sazio di denaro e chi ama la ricchezza non ha mai entrate sufficienti.",
+  "autore": "Qoèlet",
+  "fonte": "Qo 5, 9",
+  "livello": 2
+ },
+ {
+  "id": "sp-482",
+  "testo": "Il popolo che camminava nelle tenebre ha visto una grande luce; su coloro che abitavano in terra tenebrosa una luce rifulse.",
+  "autore": "Isaia",
+  "fonte": "Is 9, 1",
+  "livello": 1
+ },
+ {
+  "id": "sp-483",
+  "testo": "Egli è stato trafitto per le nostre colpe, schiacciato per le nostre iniquità. Il castigo che ci dà salvezza si è abbattuto su di lui; per le sue piaghe noi siamo stati guariti.",
+  "autore": "Isaia",
+  "fonte": "Is 53, 5",
+  "livello": 3
+ },
+ {
+  "id": "sp-484",
+  "testo": "Egli dà forza allo stanco e moltiplica il vigore allo spossato.",
+  "autore": "Isaia",
+  "fonte": "Is 40, 29",
+  "livello": 1
+ },
+ {
+  "id": "sp-485",
+  "testo": "Ecco, come l'argilla è nelle mani del vasaio, così voi siete nelle mie mani.",
+  "autore": "Geremia",
+  "fonte": "Ger 18, 6",
+  "livello": 2
+ },
+ {
+  "id": "sp-486",
+  "testo": "Dio vide quanto aveva fatto, ed ecco, era cosa molto buona.",
+  "autore": "Genesi",
+  "fonte": "Gen 1, 31",
+  "livello": 1
+ },
+ {
+  "id": "sp-487",
+  "testo": "E Dio creò l'uomo a sua immagine; a immagine di Dio lo creò: maschio e femmina li creò.",
+  "autore": "Genesi",
+  "fonte": "Gen 1, 27",
+  "livello": 2
+ },
+ {
+  "id": "sp-488",
+  "testo": "Anche se il fico non germoglierà e nessun prodotto daranno le viti, se cesserà il raccolto dell'olivo e i campi non daranno più cibo, io gioirò nel Signore, esulterò in Dio, mio salvatore.",
+  "autore": "Abacuc",
+  "fonte": "Ab 3, 17-18",
+  "livello": 3
+ },
+ {
+  "id": "sp-489",
+  "testo": "Io so che il mio redentore è vivo e che, ultimo, si ergerà sulla polvere!",
+  "autore": "Giobbe",
+  "fonte": "Gb 19, 25",
+  "livello": 1
+ },
+ {
+  "id": "sp-490",
+  "testo": "Quanto più sei grande, tanto più fatti umile, e troverai grazia davanti al Signore.",
+  "autore": "Siracide",
+  "fonte": "Sir 3, 18",
+  "livello": 1
+ },
+ {
+  "id": "sp-491",
+  "testo": "Le anime dei giusti, invece, sono nelle mani di Dio, nessun tormento li toccherà.",
+  "autore": "Sapienza",
+  "fonte": "Sap 3, 1",
+  "livello": 2
+ },
+ {
+  "id": "sp-492",
+  "testo": "È meglio tacere ed essere, che parlare e non essere. È bello insegnare, se chi parla fa.",
+  "autore": "Sant'Ignazio di Antiochia",
+  "fonte": "Lettera agli Efesini 15, 1",
+  "livello": 2
+ },
+ {
+  "id": "sp-493",
+  "testo": "Egli infatti si è fatto uomo perché noi diventassimo Dio.",
+  "autore": "Sant'Atanasio",
+  "fonte": "L'incarnazione del Verbo 54, 3",
+  "livello": 3
+ },
+ {
+  "id": "sp-494",
+  "testo": "Riconosci, cristiano, la tua dignità e, reso partecipe della natura divina, non voler tornare all'antica bassezza con una condotta indegna.",
+  "autore": "San Leone Magno",
+  "fonte": "Discorsi 21, 3 (primo discorso sul Natale)",
+  "livello": 2
+ },
+ {
+  "id": "sp-495",
+  "testo": "Ciò che non è stato assunto non è stato guarito; ciò che è unito a Dio, questo è salvato.",
+  "autore": "San Gregorio Nazianzeno",
+  "fonte": "Lettera 101, a Cledonio",
+  "livello": 3
+ },
+ {
+  "id": "sp-496",
+  "testo": "Per voi sono vescovo, con voi sono cristiano. Quello è il nome di un compito ricevuto, questo della grazia.",
+  "autore": "Sant'Agostino",
+  "fonte": "Discorsi 340, 1",
+  "livello": 2
+ },
+ {
+  "id": "sp-497",
+  "testo": "La pace di tutte le cose è la tranquillità dell'ordine.",
+  "autore": "Sant'Agostino",
+  "fonte": "La città di Dio XIX, 13",
+  "livello": 3
+ },
+ {
+  "id": "sp-498",
+  "testo": "Tanto progredirai quanto più ti farai violenza.",
+  "autore": "Tommaso da Kempis",
+  "fonte": "Imitazione di Cristo I, 25",
+  "livello": 2
+ },
+ {
+  "id": "sp-499",
+  "testo": "Il vizio essenziale, il male supremo, è la superbia.",
+  "autore": "C. S. Lewis",
+  "fonte": "Il cristianesimo così com'è, libro III, cap. 8",
+  "livello": 2
+ },
+ {
+  "id": "sp-500",
+  "testo": "Nessuno sa quanto è cattivo finché non ha cercato con tutte le forze di essere buono.",
+  "autore": "C. S. Lewis",
+  "fonte": "Il cristianesimo così com'è, libro III, cap. 11",
+  "livello": 2
+ },
+ {
+  "id": "sp-501",
+  "testo": "È ora di riproporre a tutti con convinzione questa «misura alta» della vita cristiana ordinaria.",
+  "autore": "San Giovanni Paolo II",
+  "fonte": "Novo millennio ineunte (2001) 31",
+  "livello": 2
+ },
+ {
+  "id": "sp-502",
+  "testo": "In realtà solamente nel mistero del Verbo incarnato trova vera luce il mistero dell'uomo.",
+  "autore": "Concilio Vaticano II",
+  "fonte": "Gaudium et spes (1965) 22",
+  "livello": 3
+ },
+ {
+  "id": "sp-503",
+  "testo": "Partecipando al sacrificio eucaristico, fonte e apice di tutta la vita cristiana, offrono a Dio la vittima divina e se stessi con essa.",
+  "autore": "Concilio Vaticano II",
+  "fonte": "Lumen gentium (1964) 11",
+  "livello": 3
  }
 ]

@@ -1748,5 +1748,285 @@
   "autore": "Sant'Agostino",
   "fonte": "Confessioni XI, 14, 17",
   "livello": 3
+ },
+ {
+  "id": "me-251",
+  "testo": "Quando giochi un punto, deve essere la cosa più importante del mondo. Ma quando è alle tue spalle, è alle tue spalle.",
+  "autore": "Roger Federer",
+  "fonte": "discorso al Dartmouth College, 9 giugno 2024",
+  "livello": 1
+ },
+ {
+  "id": "me-252",
+  "testo": "Come una commedia, così è la vita: non conta quanto a lungo duri, ma quanto bene sia recitata.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 77, 20",
+  "livello": 2
+ },
+ {
+  "id": "me-253",
+  "testo": "«Medita la morte»: chi dice così ti esorta a meditare la libertà. Chi ha imparato a morire ha disimparato a servire.",
+  "autore": "Seneca",
+  "fonte": "Lettere a Lucilio 26, 10",
+  "livello": 3
+ },
+ {
+  "id": "me-254",
+  "testo": "Voler guarire è già una parte della guarigione.",
+  "autore": "Seneca",
+  "fonte": "Fedra, v. 249",
+  "livello": 1
+ },
+ {
+  "id": "me-255",
+  "testo": "Anche se tu dovessi vivere tremila anni, o trentamila, ricorda che nessuno perde altra vita se non quella che vive, né vive altra vita se non quella che perde.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri II, 14",
+  "livello": 3
+ },
+ {
+  "id": "me-256",
+  "testo": "Mentre fai il tuo dovere, non importi se hai freddo o caldo, se hai sonno o hai dormito abbastanza, se ti biasimano o ti lodano.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VI, 2",
+  "livello": 2
+ },
+ {
+  "id": "me-257",
+  "testo": "Osserva il corso degli astri come se girassi insieme a loro, e pensa di continuo al mutare degli elementi l'uno nell'altro: questi pensieri lavano via la sporcizia della vita terrena.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VII, 47",
+  "livello": 3
+ },
+ {
+  "id": "me-258",
+  "testo": "Il cetriolo è amaro? Gettalo. Ci sono rovi sulla strada? Scansali. Basta così, senza aggiungere: «Perché esistono cose simili al mondo?».",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VIII, 50",
+  "livello": 1
+ },
+ {
+  "id": "me-259",
+  "testo": "La malattia è un impedimento del corpo, non della volontà, se non è la volontà stessa a volerlo.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 9",
+  "livello": 2
+ },
+ {
+  "id": "me-260",
+  "testo": "Se ti piace una pentola, di': «Mi piace una pentola». Così, se si rompe, non ti turberai.",
+  "autore": "Epitteto",
+  "fonte": "Manuale 3",
+  "livello": 2
+ },
+ {
+  "id": "me-261",
+  "testo": "Coloro che filosofano rettamente si esercitano a morire, e a loro, più che a chiunque altro, la morte fa meno paura.",
+  "autore": "Platone",
+  "fonte": "Fedone 67e",
+  "livello": 3
+ },
+ {
+  "id": "me-262",
+  "testo": "Per l'uomo buono non c'è alcun male, né in vita né in morte.",
+  "autore": "Socrate",
+  "fonte": "Platone, Apologia di Socrate 41d",
+  "livello": 3
+ },
+ {
+  "id": "me-263",
+  "testo": "Il conflitto è padre di tutte le cose, di tutte re.",
+  "autore": "Eraclito",
+  "fonte": "frammento 53",
+  "livello": 3
+ },
+ {
+  "id": "me-264",
+  "testo": "Il molto sapere non insegna ad avere intelligenza.",
+  "autore": "Eraclito",
+  "fonte": "frammento 40",
+  "livello": 2
+ },
+ {
+  "id": "me-265",
+  "testo": "La morte non è nulla per noi: quando ci siamo noi la morte non c'è, e quando c'è la morte noi non ci siamo più.",
+  "autore": "Epicuro",
+  "fonte": "Lettera a Meneceo 125",
+  "livello": 2
+ },
+ {
+  "id": "me-266",
+  "testo": "Il silenzio eterno di questi spazi infiniti mi sgomenta.",
+  "autore": "Blaise Pascal",
+  "fonte": "Pensieri 206 (Brunschvicg)",
+  "livello": 3
+ },
+ {
+  "id": "me-267",
+  "testo": "Se mi si chiede perché lo amavo, sento che non si può esprimere se non rispondendo: perché era lui, perché ero io.",
+  "autore": "Michel de Montaigne",
+  "fonte": "Saggi I, 28 (sull'amicizia con La Boétie)",
+  "livello": 2
+ },
+ {
+  "id": "me-268",
+  "testo": "Tutti si lamentano della propria memoria, e nessuno si lamenta del proprio giudizio.",
+  "autore": "François de La Rochefoucauld",
+  "fonte": "Massime 89",
+  "livello": 2
+ },
+ {
+  "id": "me-269",
+  "testo": "L'ipocrisia è un omaggio che il vizio rende alla virtù.",
+  "autore": "François de La Rochefoucauld",
+  "fonte": "Massime 218",
+  "livello": 2
+ },
+ {
+  "id": "me-270",
+  "testo": "Né il sole né la morte si possono guardare fissamente.",
+  "autore": "François de La Rochefoucauld",
+  "fonte": "Massime 26",
+  "livello": 3
+ },
+ {
+  "id": "me-271",
+  "testo": "Dare stile al proprio carattere: un'arte grande e rara!",
+  "autore": "Friedrich Nietzsche",
+  "fonte": "La gaia scienza 290",
+  "livello": 3
+ },
+ {
+  "id": "me-272",
+  "testo": "Tu proverai sì come sa di sale lo pane altrui, e come è duro calle lo scendere e 'l salir per l'altrui scale.",
+  "autore": "Dante Alighieri",
+  "fonte": "Paradiso XVII, 58-60",
+  "livello": 3
+ },
+ {
+  "id": "me-273",
+  "testo": "Essere pronti è tutto.",
+  "autore": "William Shakespeare",
+  "fonte": "Amleto V, 2",
+  "livello": 1
+ },
+ {
+  "id": "me-274",
+  "testo": "Tutto il mondo è un palcoscenico, e uomini e donne non sono che attori: hanno le loro uscite e le loro entrate, e nella sua vita ciascuno recita molte parti.",
+  "autore": "William Shakespeare",
+  "fonte": "Come vi piace II, 7",
+  "livello": 2
+ },
+ {
+  "id": "me-275",
+  "testo": "Cambiano il cielo, non l'animo, quelli che corrono di là dal mare.",
+  "autore": "Orazio",
+  "fonte": "Epistole I, 11, 27",
+  "livello": 2
+ },
+ {
+  "id": "me-276",
+  "testo": "Chi sceglie l'aurea via di mezzo evita, sicuro, lo squallore di un tetto cadente ed evita, sobrio, una reggia che susciti invidia.",
+  "autore": "Orazio",
+  "fonte": "Odi II, 10, 5-8",
+  "livello": 2
+ },
+ {
+  "id": "me-277",
+  "testo": "Felice chi ha potuto conoscere le cause delle cose.",
+  "autore": "Virgilio",
+  "fonte": "Georgiche II, 490",
+  "livello": 2
+ },
+ {
+  "id": "me-278",
+  "testo": "È dolce, quando sul vasto mare i venti sconvolgono le acque, guardare da terra la grande fatica di un altro: non perché sia un piacere che qualcuno soffra, ma perché è dolce vedere da quali mali tu sei libero.",
+  "autore": "Lucrezio",
+  "fonte": "La natura delle cose II, 1-4",
+  "livello": 3
+ },
+ {
+  "id": "me-279",
+  "testo": "Sapere di non sapere è il meglio; non sapere e credere di sapere è una malattia.",
+  "autore": "Lao Tzu",
+  "fonte": "Tao Te Ching 71",
+  "livello": 2
+ },
+ {
+  "id": "me-280",
+  "testo": "Nel mezzo dell'inverno ho imparato finalmente che c'era in me un'estate invincibile.",
+  "autore": "Albert Camus",
+  "fonte": "L'estate (1954), «Ritorno a Tipasa»",
+  "livello": 2
+ },
+ {
+  "id": "me-281",
+  "testo": "Anche la lotta verso la cima basta a riempire il cuore di un uomo. Bisogna immaginare Sisifo felice.",
+  "autore": "Albert Camus",
+  "fonte": "Il mito di Sisifo (1942), conclusione",
+  "livello": 3
+ },
+ {
+  "id": "me-282",
+  "testo": "Abbiate pazienza verso tutto ciò che è irrisolto nel vostro cuore e cercate di amare le domande stesse.",
+  "autore": "Rainer Maria Rilke",
+  "fonte": "Lettere a un giovane poeta, lettera del 16 luglio 1903",
+  "livello": 2
+ },
+ {
+  "id": "me-283",
+  "testo": "L'attenzione è la forma più rara e più pura della generosità.",
+  "autore": "Simone Weil",
+  "fonte": "lettera a Joë Bousquet, 13 aprile 1942",
+  "livello": 3
+ },
+ {
+  "id": "me-284",
+  "testo": "Un libro dev'essere l'ascia per il mare gelato dentro di noi.",
+  "autore": "Franz Kafka",
+  "fonte": "lettera a Oskar Pollak, 27 gennaio 1904",
+  "livello": 3
+ },
+ {
+  "id": "me-285",
+  "testo": "Cercare e saper riconoscere chi e cosa, in mezzo all'inferno, non è inferno, e farlo durare, e dargli spazio.",
+  "autore": "Italo Calvino",
+  "fonte": "Le città invisibili (1972), pagina finale",
+  "livello": 3
+ },
+ {
+  "id": "me-286",
+  "testo": "Ciò che non so creare, non lo capisco.",
+  "autore": "Richard Feynman",
+  "fonte": "scritto sulla sua lavagna al Caltech, trovato alla sua morte nel 1988",
+  "livello": 2
+ },
+ {
+  "id": "me-287",
+  "testo": "L'eterno mistero del mondo è la sua comprensibilità.",
+  "autore": "Albert Einstein",
+  "fonte": "«Fisica e realtà» (1936)",
+  "livello": 3
+ },
+ {
+  "id": "me-288",
+  "testo": "La causa fondamentale del problema è che nel mondo moderno gli stupidi sono sicurissimi, mentre gli intelligenti sono pieni di dubbi.",
+  "autore": "Bertrand Russell",
+  "fonte": "«Il trionfo della stupidità» (1933)",
+  "livello": 2
+ },
+ {
+  "id": "me-289",
+  "testo": "Abbiamo due orecchie e una sola bocca per ascoltare di più e parlare di meno.",
+  "autore": "Zenone di Cizio",
+  "fonte": "Diogene Laerzio, Vite dei filosofi VII, 23",
+  "livello": 1
+ },
+ {
+  "id": "me-290",
+  "testo": "Amiamo il bello con semplicità e la sapienza senza mollezza.",
+  "autore": "Tucidide (discorso di Pericle)",
+  "fonte": "La guerra del Peloponneso II, 40",
+  "livello": 3
  }
 ]

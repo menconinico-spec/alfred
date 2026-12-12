@@ -1230,5 +1230,131 @@
   "autore": "Florence Nightingale",
   "fonte": "Cenni sull'assistenza agli ammalati (Notes on Nursing, 1859), cap. 1",
   "livello": 2
+ },
+ {
+  "id": "co-177",
+  "testo": "Mangia cibo. Non troppo. Soprattutto vegetali.",
+  "autore": "Michael Pollan",
+  "fonte": "In difesa del cibo (2008), introduzione",
+  "livello": 1
+ },
+ {
+  "id": "co-178",
+  "testo": "Non mangiare nulla che la tua bisnonna non riconoscerebbe come cibo.",
+  "autore": "Michael Pollan",
+  "fonte": "Le regole del cibo (Food Rules, 2009)",
+  "livello": 1
+ },
+ {
+  "id": "co-179",
+  "testo": "Mangia tutto il cibo spazzatura che vuoi, purché lo cucini tu.",
+  "autore": "Michael Pollan",
+  "fonte": "Le regole del cibo (Food Rules, 2009)",
+  "livello": 1
+ },
+ {
+  "id": "co-180",
+  "testo": "Smetti di mangiare prima di essere sazio.",
+  "autore": "Michael Pollan",
+  "fonte": "Le regole del cibo (Food Rules, 2009)",
+  "livello": 1
+ },
+ {
+  "id": "co-181",
+  "testo": "La salute è uno stato di completo benessere fisico, mentale e sociale, e non semplicemente l'assenza di malattia o di infermità.",
+  "autore": "Organizzazione mondiale della sanità",
+  "fonte": "Costituzione dell'OMS, preambolo (1946)",
+  "livello": 1
+ },
+ {
+  "id": "co-182",
+  "testo": "Tutte le cose sono veleno e nulla è senza veleno: solo la dose fa sì che una cosa non sia un veleno.",
+  "autore": "Paracelso",
+  "fonte": "Sette difese (1538), terza difesa",
+  "livello": 2
+ },
+ {
+  "id": "co-183",
+  "testo": "Mangia poco e cena ancora meno, perché la salute di tutto il corpo si forgia nell'officina dello stomaco.",
+  "autore": "Miguel de Cervantes",
+  "fonte": "Don Chisciotte, parte II, cap. 43 (consigli di don Chisciotte a Sancio)",
+  "livello": 1
+ },
+ {
+  "id": "co-184",
+  "testo": "Sii moderato nel bere, perché il troppo vino non mantiene segreti né rispetta promesse.",
+  "autore": "Miguel de Cervantes",
+  "fonte": "Don Chisciotte, parte II, cap. 43 (consigli di don Chisciotte a Sancio)",
+  "livello": 2
+ },
+ {
+  "id": "co-185",
+  "testo": "Benché io sembri vecchio, sono forte e vigoroso: in gioventù non ho mai messo nel sangue liquori caldi e ribelli.",
+  "autore": "William Shakespeare",
+  "fonte": "Come vi piace II, 3 (parole del vecchio Adamo)",
+  "livello": 2
+ },
+ {
+  "id": "co-186",
+  "testo": "L'unico modo per conservare la salute è mangiare quello che non vuoi, bere quello che non ti piace e fare quello che preferiresti non fare.",
+  "autore": "Mark Twain",
+  "fonte": "Seguendo l'equatore (1897), dal nuovo calendario di Pudd'nhead Wilson",
+  "livello": 1
+ },
+ {
+  "id": "co-187",
+  "testo": "Fra gli esercizi del corpo pratica non quelli che danno forza, ma quelli che danno salute.",
+  "autore": "Isocrate",
+  "fonte": "A Demonico 14",
+  "livello": 2
+ },
+ {
+  "id": "co-188",
+  "testo": "Esercitati nelle fatiche volontarie, per saper sopportare anche quelle che non scegli.",
+  "autore": "Isocrate",
+  "fonte": "A Demonico 21",
+  "livello": 2
+ },
+ {
+  "id": "co-189",
+  "testo": "La disciplina è libertà.",
+  "autore": "Jocko Willink",
+  "fonte": "Discipline Equals Freedom (2017), titolo e tesi del libro",
+  "livello": 1
+ },
+ {
+  "id": "co-190",
+  "testo": "«Senza sforzo» è un mito: ho dovuto lavorare moltissimo per farlo sembrare facile.",
+  "autore": "Roger Federer",
+  "fonte": "discorso al Dartmouth College, 9 giugno 2024",
+  "livello": 1
+ },
+ {
+  "id": "co-191",
+  "testo": "Quando al mattino fai fatica ad alzarti, ricorda che compiere azioni utili agli altri è conforme alla tua natura di uomo, mentre dormire è comune anche agli animali senza ragione.",
+  "autore": "Marco Aurelio",
+  "fonte": "Pensieri VIII, 12",
+  "livello": 2
+ },
+ {
+  "id": "co-192",
+  "testo": "Il suo maestro Leonida gli aveva dato cuochi migliori: per il pranzo una marcia notturna, e per la cena un pranzo frugale.",
+  "autore": "Plutarco (su Alessandro Magno)",
+  "fonte": "Vita di Alessandro 22",
+  "livello": 2
+ },
+ {
+  "id": "co-193",
+  "testo": "Cesare non fece della debolezza del corpo un pretesto per vivere nella mollezza, ma della vita militare una cura: con lunghe marce, cibo semplice, notti all'aperto e fatiche continue combatteva il male e si fortificava.",
+  "autore": "Plutarco (su Giulio Cesare)",
+  "fonte": "Vita di Cesare 17",
+  "livello": 3
+ },
+ {
+  "id": "co-194",
+  "testo": "Evita la carne fritta, che fa arrabbiare il sangue.",
+  "autore": "Satchel Paige",
+  "fonte": "«How to Stay Young», le sue regole pubblicate su Collier's, 13 giugno 1953",
+  "livello": 1
  }
 ]

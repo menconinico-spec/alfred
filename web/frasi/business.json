@@ -1545,5 +1545,229 @@
   "autore": "Proverbio italiano",
   "fonte": "tradizione popolare",
   "livello": 1
+ },
+ {
+  "id": "bu-222",
+  "testo": "Se vuoi avere successo negli affari (e nella vita, a dire il vero), devi creare più di quanto consumi.",
+  "autore": "Jeff Bezos",
+  "fonte": "lettera agli azionisti di Amazon, 2020",
+  "livello": 1
+ },
+ {
+  "id": "bu-223",
+  "testo": "Il mondo cercherà sempre di renderci più ordinari, di metterci in equilibrio con l'ambiente. Servirà uno sforzo continuo, ma possiamo e dobbiamo essere migliori di così.",
+  "autore": "Jeff Bezos",
+  "fonte": "lettera agli azionisti di Amazon, 2020",
+  "livello": 2
+ },
+ {
+  "id": "bu-224",
+  "testo": "Prima spara proiettili, poi palle di cannone.",
+  "autore": "Jim Collins",
+  "fonte": "Great by Choice (2011), con Morten Hansen",
+  "livello": 2
+ },
+ {
+  "id": "bu-225",
+  "testo": "Meglio far innamorare pochi utenti che lasciarne tiepidi molti.",
+  "autore": "Paul Graham",
+  "fonte": "saggio «Startups in 13 Sentences» (2009)",
+  "livello": 1
+ },
+ {
+  "id": "bu-226",
+  "testo": "Offri un servizio clienti sorprendentemente buono.",
+  "autore": "Paul Graham",
+  "fonte": "saggio «Startups in 13 Sentences» (2009)",
+  "livello": 1
+ },
+ {
+  "id": "bu-227",
+  "testo": "Fai crescere ciò che misuri.",
+  "autore": "Paul Graham",
+  "fonte": "saggio «Startups in 13 Sentences» (2009)",
+  "livello": 2
+ },
+ {
+  "id": "bu-228",
+  "testo": "Lancia presto.",
+  "autore": "Paul Graham",
+  "fonte": "saggio «Startups in 13 Sentences» (2009)",
+  "livello": 1
+ },
+ {
+  "id": "bu-229",
+  "testo": "Spendi poco.",
+  "autore": "Paul Graham",
+  "fonte": "saggio «Startups in 13 Sentences» (2009)",
+  "livello": 1
+ },
+ {
+  "id": "bu-230",
+  "testo": "Gli accordi saltano.",
+  "autore": "Paul Graham",
+  "fonte": "saggio «Startups in 13 Sentences» (2009)",
+  "livello": 2
+ },
+ {
+  "id": "bu-231",
+  "testo": "Smetti di dipendere dall'ispezione per ottenere la qualità: costruisci la qualità nel prodotto fin dall'inizio.",
+  "autore": "W. Edwards Deming",
+  "fonte": "Out of the Crisis (1982), terzo dei 14 punti",
+  "livello": 2
+ },
+ {
+  "id": "bu-232",
+  "testo": "Smetti di assegnare gli acquisti in base al solo prezzo.",
+  "autore": "W. Edwards Deming",
+  "fonte": "Out of the Crisis (1982), quarto dei 14 punti",
+  "livello": 2
+ },
+ {
+  "id": "bu-233",
+  "testo": "Crea costanza di propositi verso il miglioramento di prodotti e servizi.",
+  "autore": "W. Edwards Deming",
+  "fonte": "Out of the Crisis (1982), primo dei 14 punti",
+  "livello": 2
+ },
+ {
+  "id": "bu-234",
+  "testo": "In battaglia si usa il metodo ordinario per ingaggiare e lo straordinario per vincere.",
+  "autore": "Sun Tzu",
+  "fonte": "L'arte della guerra V",
+  "livello": 3
+ },
+ {
+  "id": "bu-235",
+  "testo": "La rapidità è l'essenza della guerra: approfitta dell'impreparazione del nemico, passa per vie inattese, attacca dove non si è protetto.",
+  "autore": "Sun Tzu",
+  "fonte": "L'arte della guerra XI",
+  "livello": 2
+ },
+ {
+  "id": "bu-236",
+  "testo": "Bisogna adunque essere golpe a conoscere e' lacci, e lione a sbigottire e' lupi.",
+  "autore": "Niccolò Machiavelli",
+  "fonte": "Il Principe XVIII",
+  "livello": 3
+ },
+ {
+  "id": "bu-237",
+  "testo": "Il successo negli investimenti non viene dal «comprare cose buone», ma dal «comprare bene le cose».",
+  "autore": "Howard Marks",
+  "fonte": "The Most Important Thing (2011)",
+  "livello": 2
+ },
+ {
+  "id": "bu-238",
+  "testo": "Dentro l'edificio non ci sono fatti: esci e va' dai clienti.",
+  "autore": "Steve Blank",
+  "fonte": "The Four Steps to the Epiphany (2005)",
+  "livello": 1
+ },
+ {
+  "id": "bu-239",
+  "testo": "L'unica cosa che conta è arrivare all'adattamento tra prodotto e mercato.",
+  "autore": "Marc Andreessen",
+  "fonte": "«The only thing that matters», blog pmarca, 25 giugno 2007",
+  "livello": 2
+ },
+ {
+  "id": "bu-240",
+  "testo": "Al diavolo, facciamolo!",
+  "autore": "Richard Branson",
+  "fonte": "Screw It, Let's Do It (2006), titolo e tesi del libro",
+  "livello": 1
+ },
+ {
+  "id": "bu-241",
+  "testo": "Lascia che tutti gli altri chiamino folle la tua idea… e tu continua ad andare avanti. Non fermarti. Non pensare nemmeno di fermarti finché non sei arrivato.",
+  "autore": "Phil Knight",
+  "fonte": "Shoe Dog (2016), «Alba»",
+  "livello": 1
+ },
+ {
+  "id": "bu-242",
+  "testo": "Dobbiamo passare dall'essere quelli che sanno tutto all'essere quelli che imparano tutto.",
+  "autore": "Satya Nadella",
+  "fonte": "Hit Refresh (2017)",
+  "livello": 2
+ },
+ {
+  "id": "bu-243",
+  "testo": "Cerca la ricchezza, non il denaro o lo status. La ricchezza sono beni che guadagnano mentre dormi.",
+  "autore": "Naval Ravikant",
+  "fonte": "«How to Get Rich (without getting lucky)», 31 maggio 2018",
+  "livello": 2
+ },
+ {
+  "id": "bu-244",
+  "testo": "Si può fare!",
+  "autore": "Colin Powell",
+  "fonte": "My American Journey (1995), le sue tredici regole",
+  "livello": 1
+ },
+ {
+  "id": "bu-245",
+  "testo": "Controlla le piccole cose.",
+  "autore": "Colin Powell",
+  "fonte": "My American Journey (1995), le sue tredici regole",
+  "livello": 1
+ },
+ {
+  "id": "bu-246",
+  "testo": "Condividi il merito.",
+  "autore": "Colin Powell",
+  "fonte": "My American Journey (1995), le sue tredici regole",
+  "livello": 1
+ },
+ {
+  "id": "bu-247",
+  "testo": "Arrabbiati, poi fattela passare.",
+  "autore": "Colin Powell",
+  "fonte": "My American Journey (1995), le sue tredici regole",
+  "livello": 1
+ },
+ {
+  "id": "bu-248",
+  "testo": "Un ottimismo costante moltiplica le forze.",
+  "autore": "Colin Powell",
+  "fonte": "My American Journey (1995), le sue tredici regole",
+  "livello": 2
+ },
+ {
+  "id": "bu-249",
+  "testo": "Tieni alle persone in modo personale e sfidale in modo diretto.",
+  "autore": "Kim Scott",
+  "fonte": "Radical Candor (2017)",
+  "livello": 2
+ },
+ {
+  "id": "bu-250",
+  "testo": "È meglio essere primi che essere migliori.",
+  "autore": "Al Ries e Jack Trout",
+  "fonte": "Le 22 immutabili leggi del marketing (1993), legge 1, della leadership",
+  "livello": 1
+ },
+ {
+  "id": "bu-251",
+  "testo": "Le ferrovie non hanno smesso di crescere perché fosse diminuito il bisogno di trasportare persone e merci, ma perché si sono pensate nel settore delle ferrovie anziché in quello dei trasporti.",
+  "autore": "Theodore Levitt",
+  "fonte": "«Marketing Myopia», Harvard Business Review, 1960",
+  "livello": 2
+ },
+ {
+  "id": "bu-252",
+  "testo": "Un'ora persa nel collo di bottiglia è un'ora persa per l'intero sistema.",
+  "autore": "Eliyahu Goldratt",
+  "fonte": "L'obiettivo (The Goal, 1984)",
+  "livello": 2
+ },
+ {
+  "id": "bu-253",
+  "testo": "Dimmi come mi misuri e ti dirò come mi comporterò.",
+  "autore": "Eliyahu Goldratt",
+  "fonte": "The Haystack Syndrome (1990)",
+  "livello": 2
  }
 ]
